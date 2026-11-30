@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-11-29T06:05:52-03:00",
- "atualizado_em_texto": "29/11/26 06:05",
+ "atualizado_em": "2026-11-30T06:05:30-03:00",
+ "atualizado_em_texto": "30/11/26 06:05",
  "perfil": {
   "usuario": "pediatraflavia",
-  "seguidores": 1328,
-  "publicacoes": 115
+  "seguidores": 1327,
+  "publicacoes": 117
  },
  "resumo_30d": {
-  "alcance": 1421,
-  "visualizacoes": 2851,
+  "alcance": 1408,
+  "visualizacoes": 2821,
   "contas_engajadas": 132,
-  "alcance_seguidores": 946,
-  "alcance_nao_seguidores": 476,
+  "alcance_seguidores": 936,
+  "alcance_nao_seguidores": 473,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 2595,
-  "visualizacoes": 5627,
-  "contas_engajadas": 225,
-  "alcance_seguidores": 1679,
-  "alcance_nao_seguidores": 917,
+  "alcance": 2623,
+  "visualizacoes": 5694,
+  "contas_engajadas": 227,
+  "alcance_seguidores": 1704,
+  "alcance_nao_seguidores": 920,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 2694,
-  "visualizacoes": 6045,
-  "contas_engajadas": 229,
-  "alcance_seguidores": 1747,
-  "alcance_nao_seguidores": 949,
+  "alcance": 2722,
+  "visualizacoes": 6112,
+  "contas_engajadas": 231,
+  "alcance_seguidores": 1772,
+  "alcance_nao_seguidores": 952,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-03",
-   "alcance": 0,
-   "visualizacoes": 0,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 0,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-04",
    "alcance": 2,
@@ -1644,6 +1635,15 @@
   },
   {
    "data": "2026-11-29",
+   "alcance": 28,
+   "visualizacoes": 67,
+   "contas_engajadas": 2,
+   "alcance_seguidores": 25,
+   "alcance_nao_seguidores": 3,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-11-30",
    "alcance": 0,
    "visualizacoes": 0,
    "contas_engajadas": 0,
@@ -1759,13 +1759,13 @@
    "seguidores": 6
   },
   {
-   "cidade": "Conselheiro Lafaiete",
-   "estado": "Minas Gerais",
+   "cidade": "Cantagalo",
+   "estado": "Rio de Janeiro",
    "seguidores": 6
   },
   {
-   "cidade": "Cantagalo",
-   "estado": "Rio de Janeiro",
+   "cidade": "Conselheiro Lafaiete",
+   "estado": "Minas Gerais",
    "seguidores": 6
   },
   {
@@ -1874,8 +1874,8 @@
    "seguidores": 3
   },
   {
-   "cidade": "Americana",
-   "estado": "São Paulo",
+   "cidade": "Angra dos Reis",
+   "estado": "Rio de Janeiro",
    "seguidores": 2
   }
  ],
@@ -2189,6 +2189,10 @@
   {
    "data": "2026-11-29",
    "seguidores": 1328
+  },
+  {
+   "data": "2026-11-30",
+   "seguidores": 1327
   }
  ],
  "novos_seguidores": [
@@ -2483,26 +2487,26 @@
   {
    "data": "2026-11-28",
    "novos": 0
+  },
+  {
+   "data": "2026-11-29",
+   "novos": 0
   }
  ],
  "crescimento_seguidores": {
   "30d": {
    "horizonte_dias": 30,
-   "seguidores_atual": 1328,
+   "seguidores_atual": 1327,
    "novos_seguidores": 16,
    "dias_com_novos": 30,
-   "data_inicio": "2026-10-30",
-   "seguidores_inicio": 1321,
-   "variacao": 7,
-   "variacao_pct": 0.53,
+   "data_inicio": "2026-10-31",
+   "seguidores_inicio": 1322,
+   "variacao": 5,
+   "variacao_pct": 0.38,
    "dias_com_total": 27,
    "periodo_completo": true,
-   "deixaram_de_seguir_estimado": 9,
+   "deixaram_de_seguir_estimado": 11,
    "serie": [
-    {
-     "data": "2026-10-30",
-     "seguidores": 1321
-    },
     {
      "data": "2026-10-31",
      "seguidores": 1322
@@ -2606,21 +2610,25 @@
     {
      "data": "2026-11-29",
      "seguidores": 1328
+    },
+    {
+     "data": "2026-11-30",
+     "seguidores": 1327
     }
    ]
   },
   "90d": {
    "horizonte_dias": 90,
-   "seguidores_atual": 1328,
+   "seguidores_atual": 1327,
    "novos_seguidores": 30,
-   "dias_com_novos": 73,
+   "dias_com_novos": 74,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
-   "variacao": 3,
-   "variacao_pct": 0.23,
-   "dias_com_total": 41,
+   "variacao": 2,
+   "variacao_pct": 0.15,
+   "dias_com_total": 42,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 18,
+   "deixaram_de_seguir_estimado": 19,
    "serie": [
     {
      "data": "2026-10-16",
@@ -2785,21 +2793,25 @@
     {
      "data": "2026-11-29",
      "seguidores": 1328
+    },
+    {
+     "data": "2026-11-30",
+     "seguidores": 1327
     }
    ]
   },
   "180d": {
    "horizonte_dias": 180,
-   "seguidores_atual": 1328,
+   "seguidores_atual": 1327,
    "novos_seguidores": 30,
-   "dias_com_novos": 73,
+   "dias_com_novos": 74,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
-   "variacao": 3,
-   "variacao_pct": 0.23,
-   "dias_com_total": 41,
+   "variacao": 2,
+   "variacao_pct": 0.15,
+   "dias_com_total": 42,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 18,
+   "deixaram_de_seguir_estimado": 19,
    "serie": [
     {
      "data": "2026-10-16",
@@ -2964,11 +2976,25 @@
     {
      "data": "2026-11-29",
      "seguidores": 1328
+    },
+    {
+     "data": "2026-11-30",
+     "seguidores": 1327
     }
    ]
   }
  },
  "stories": [
+  {
+   "id": "18018554696970180",
+   "data": "2026-11-29",
+   "data_hora": "29/11/26 18:05",
+   "alcance": 10,
+   "visualizacoes": 10,
+   "respostas": 0,
+   "interacoes": 0,
+   "data_hora_iso": "2026-11-29T18:05:15-03:00"
+  },
   {
    "id": "18291186973290453",
    "data": "2026-11-28",
@@ -3336,13 +3362,13 @@
    "formato": "Reels",
    "posts": 32,
    "alcance_medio": 62,
-   "taxa_engajamento": 32.0
+   "taxa_engajamento": 31.9
   },
   {
    "formato": "Carrossel",
-   "posts": 39,
-   "alcance_medio": 37,
-   "taxa_engajamento": 30.4
+   "posts": 40,
+   "alcance_medio": 36,
+   "taxa_engajamento": 30.1
   },
   {
    "formato": "Imagem",
@@ -3500,7 +3526,7 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Pediatra em casa: como funciona a consulta? 🏡🩺",
    "link": "https://www.instagram.com/p/DffrbEXjdCq/",
-   "alcance": 130,
+   "alcance": 131,
    "visualizacoes": 236,
    "curtidas": 7,
    "comentarios": 1,
@@ -3520,16 +3546,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Coceira que piora à noite? 😣 Pode ser escabiose (sarna)!",
    "link": "https://www.instagram.com/reel/Dfr7GgAignI/",
-   "alcance": 118,
-   "visualizacoes": 179,
+   "alcance": 119,
+   "visualizacoes": 180,
    "curtidas": 22,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 22,
-   "taxa_engajamento": 18.6,
-   "reels_tempo_medio_assistido": 12605,
-   "reels_taxa_pulo": 0.44,
+   "taxa_engajamento": 18.5,
+   "reels_tempo_medio_assistido": 12504,
+   "reels_taxa_pulo": 0.444,
    "legenda": "Coceira que piora à noite? 😣 Pode ser escabiose (sarna)!\n\nA escabiose é causada por um ácaro minúsculo que entra na pele e provoca muita coceira. Não tem nada a ver com falta de higiene: qualquer família pode pegar. Ela passa pelo contato prolongado de pele com pele e, com menos frequência, por roupas, toalhas e roupas de cama compartilhadas.\n\nSinais comuns:\n✔️ coceira intensa, pior à noite\n✔️ bolinhas entre os dedos, nos punhos e nas axilas\n✔️ nos bebês: palmas das mãos, plantas dos pés, rosto e couro cabeludo\n\nO tratamento é feito com medicamento receitado pelo pediatra, e todos da casa tratam juntos, no mesmo dia, mesmo quem não tem coceira.\n\nEm casa: lave roupas, toalhas e lençóis com água quente ou passe a ferro, guarde em saco fechado por 7 dias o que não puder ser lavado e mantenha as unhas das crianças bem curtinhas.\n\nSem orientação, não: nada de remédio por conta própria.\n\n⚠️ A coceira pode continuar por algumas semanas depois do tratamento. Procure o pediatra se ela não melhorar ou se aparecerem novas bolinhas.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #escabiose #sarna #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -3555,6 +3581,26 @@
  ],
  "posts": [
   {
+   "id": "18207285292378738",
+   "data": "2026-11-29",
+   "data_hora": "29/11/26 18:04",
+   "formato": "Carrossel",
+   "tipo_instagram": "CAROUSEL_ALBUM",
+   "titulo": "Desfralde: 5 sinais de que é hora 🚽",
+   "link": "https://www.instagram.com/p/DgVwIoCjD06/",
+   "alcance": 10,
+   "visualizacoes": 23,
+   "curtidas": 1,
+   "comentarios": 0,
+   "salvamentos": 0,
+   "compartilhamentos": 0,
+   "interacoes": 1,
+   "taxa_engajamento": 10.0,
+   "reels_tempo_medio_assistido": null,
+   "reels_taxa_pulo": null,
+   "legenda": "Desfralde: 5 sinais de que é hora 🚽\n\n1️⃣ fica seco por 2 horas ou mais\n2️⃣ avisa que fez ou que vai fazer\n3️⃣ mostra interesse pelo banheiro\n4️⃣ tenta tirar a roupa sozinho\n5️⃣ entende pedidos simples\n\nEm geral acontece entre 18 meses e 3 anos, e cada criança tem o seu tempo.\n\nDicas: penico ou redutor sem pressão, elogie as tentativas (escapes são normais!) e lembre que a noite costuma vir depois do dia.\n\nNa dúvida, converse com o pediatra na consulta. 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #desfralde #tirarafralda #desenvolvimentoinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
+  },
+  {
    "id": "18130435291941181",
    "data": "2026-11-28",
    "data_hora": "28/11/26 18:03",
@@ -3562,14 +3608,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Banho depois de comer dá congestão? 🛁 MITO!",
    "link": "https://www.instagram.com/p/DgTLS4IkRY-/",
-   "alcance": 14,
-   "visualizacoes": 32,
+   "alcance": 19,
+   "visualizacoes": 47,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 14.3,
+   "taxa_engajamento": 10.5,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Banho depois de comer dá congestão? 🛁 MITO!\n\nNão existe \"congestão\" causada por banho depois de comer. A criança pode tomar banho e entrar na piscina sem precisar esperar horas.\n\nMas atenção: depois de uma refeição pesada, nadar forte pode dar desconforto. Na dúvida, prefira brincadeiras mais calmas logo após comer.\n\nO que importa de verdade na água:\n✔️ um adulto olhando o tempo todo, sem celular\n✔️ colete adequado: boia não é babá\n✔️ protetor solar, chapéu e muita água\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #mitoouverdade #piscina #segurancanaagua #verao #maternidade #dicasdepediatra"
@@ -3582,16 +3628,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Cólica do bebê: o que ajuda de verdade? 👶",
    "link": "https://www.instagram.com/reel/DgQmiXDBcxV/",
-   "alcance": 16,
-   "visualizacoes": 19,
+   "alcance": 19,
+   "visualizacoes": 22,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 12.5,
-   "reels_tempo_medio_assistido": 4868,
-   "reels_taxa_pulo": 0.667,
+   "taxa_engajamento": 10.5,
+   "reels_tempo_medio_assistido": 4281,
+   "reels_taxa_pulo": 0.722,
    "legenda": "Cólica do bebê: o que ajuda de verdade? 👶\n\nA cólica começa nas primeiras semanas e costuma melhorar até os 3 a 4 meses. O choro é forte e muitas vezes aparece no fim da tarde.\n\nO que ajuda:\n✔️ colo, contato pele a pele e balanço suave\n✔️ massagem na barriga e bicicletinha com as perninhas\n✔️ ambiente calmo, luz baixa e som suave\n\nEvite chás e remédios sem orientação. E cuide de você também: peça ajuda e reveze com alguém. 💛\n\n⚠️ Procure o pediatra se houver febre, vômitos, recusa para mamar, pouco ganho de peso ou choro diferente do habitual, que não acalma.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #colicadobebe #colica #recemnascido #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -3602,14 +3648,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Brotoejas no calor? 🥵 Pode ser miliária!",
    "link": "https://www.instagram.com/p/DgOBwHdCPjA/",
-   "alcance": 16,
-   "visualizacoes": 51,
-   "curtidas": 3,
+   "alcance": 19,
+   "visualizacoes": 55,
+   "curtidas": 4,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 3,
-   "taxa_engajamento": 18.8,
+   "interacoes": 4,
+   "taxa_engajamento": 21.1,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Brotoejas no calor? 🥵 Pode ser miliária!\n\nSão bolinhas causadas pelo suor preso na pele, muito comuns no pescoço, nas costas, no peito e nas dobrinhas dos bebês.\n\nComo aliviar:\n✔️ roupas leves de algodão, sem excesso de camadas\n✔️ banho morno e secar bem as dobrinhas\n✔️ ambiente fresco e ventilado\n\nEvite cremes e óleos grossos na região e remédios ou pomadas por conta própria.\n\n⚠️ Procure o pediatra se vier com febre, se as bolinhas tiverem pus ou ficarem doloridas, ou se não melhorar em 3 a 4 dias mesmo no fresco.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #brotoeja #miliaria #calor #peledobebe #maternidade #dicasdepediatra"
@@ -3622,16 +3668,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Dengue em criança: conheça os sinais de alerta 🦟",
    "link": "https://www.instagram.com/reel/DgLc3NUBpqK/",
-   "alcance": 16,
-   "visualizacoes": 20,
+   "alcance": 18,
+   "visualizacoes": 22,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 12.5,
-   "reels_tempo_medio_assistido": 2238,
-   "reels_taxa_pulo": 0.813,
+   "taxa_engajamento": 11.1,
+   "reels_tempo_medio_assistido": 2222,
+   "reels_taxa_pulo": 0.778,
    "legenda": "Dengue em criança: conheça os sinais de alerta 🦟\n\nSintomas comuns: febre alta de início súbito, dor no corpo, na cabeça e atrás dos olhos e manchas vermelhas na pele.\n\n⚠️ Atenção: os sinais de alarme costumam aparecer quando a febre baixa, entre o 3º e o 7º dia. Não é hora de relaxar!\n\n🚨 Procure atendimento imediatamente se houver:\n✔️ vômitos que não param ou dor de barriga forte\n✔️ sangramento de nariz ou gengiva\n✔️ criança muito sonolenta, irritada ou mole\n✔️ mãos e pés frios, tontura ou pouco xixi\n\nEm casa: muito líquido (água, soro, sucos naturais) e nada de AAS nem anti-inflamatório. Teve febre? Procure avaliação médica.\n\nE não esqueça: elimine água parada e use repelente adequado para a idade.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #dengue #denguenacrianca #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -3882,16 +3928,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Coceira que piora à noite? 😣 Pode ser escabiose (sarna)!",
    "link": "https://www.instagram.com/reel/Dfr7GgAignI/",
-   "alcance": 118,
-   "visualizacoes": 179,
+   "alcance": 119,
+   "visualizacoes": 180,
    "curtidas": 22,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 22,
-   "taxa_engajamento": 18.6,
-   "reels_tempo_medio_assistido": 12605,
-   "reels_taxa_pulo": 0.44,
+   "taxa_engajamento": 18.5,
+   "reels_tempo_medio_assistido": 12504,
+   "reels_taxa_pulo": 0.444,
    "legenda": "Coceira que piora à noite? 😣 Pode ser escabiose (sarna)!\n\nA escabiose é causada por um ácaro minúsculo que entra na pele e provoca muita coceira. Não tem nada a ver com falta de higiene: qualquer família pode pegar. Ela passa pelo contato prolongado de pele com pele e, com menos frequência, por roupas, toalhas e roupas de cama compartilhadas.\n\nSinais comuns:\n✔️ coceira intensa, pior à noite\n✔️ bolinhas entre os dedos, nos punhos e nas axilas\n✔️ nos bebês: palmas das mãos, plantas dos pés, rosto e couro cabeludo\n\nO tratamento é feito com medicamento receitado pelo pediatra, e todos da casa tratam juntos, no mesmo dia, mesmo quem não tem coceira.\n\nEm casa: lave roupas, toalhas e lençóis com água quente ou passe a ferro, guarde em saco fechado por 7 dias o que não puder ser lavado e mantenha as unhas das crianças bem curtinhas.\n\nSem orientação, não: nada de remédio por conta própria.\n\n⚠️ A coceira pode continuar por algumas semanas depois do tratamento. Procure o pediatra se ela não melhorar ou se aparecerem novas bolinhas.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #escabiose #sarna #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -3902,7 +3948,7 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Pediatra em casa: como funciona a consulta? 🏡🩺",
    "link": "https://www.instagram.com/p/DffrbEXjdCq/",
-   "alcance": 130,
+   "alcance": 131,
    "visualizacoes": 236,
    "curtidas": 7,
    "comentarios": 1,
@@ -3962,14 +4008,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Picada de inseto: reação normal ou alergia? 🦟",
    "link": "https://www.instagram.com/p/DfX9GD-DIvF/",
-   "alcance": 32,
+   "alcance": 33,
    "visualizacoes": 69,
    "curtidas": 4,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 4,
-   "taxa_engajamento": 12.5,
+   "taxa_engajamento": 12.1,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Picada de inseto: reação normal ou alergia? 🦟\n\nO estrófulo é uma reação alérgica exagerada à picada de insetos como mosquitos e pulgas, muito comum em crianças pequenas. Aparece como bolinhas avermelhadas e duras, que coçam muito, às vezes com uma bolhinha no meio, em surtos nas áreas expostas.\n\nPicada comum: vermelhidão pequena e coceira leve, que melhoram em 1 a 2 dias.\nEstrófulo: lesões maiores e mais duras, com muita coceira, que duram dias a semanas e surgem novas.\n\nComo cuidar:\n✔️ compressa fria para aliviar a coceira\n✔️ unhas curtas para não coçar e infeccionar\n✔️ banho morno com sabonete suave\n✔️ previna novas picadas: repelente adequado para a idade, telas e mosquiteiro\n\n💊 Antialérgico ou pomada, só com orientação do pediatra.\n\n🚨 Ligue 192 se, depois de uma picada, houver inchaço nos lábios, olhos ou língua, falta de ar ou chiado, ou manchas pelo corpo todo com vômitos, tontura ou desmaio. E procure o pediatra se a picada ficar quente, com pus, se a vermelhidão aumentar ou se vier febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #estrofulo #picadadeinseto #alergia #peledobebe #maedeprimeiraviagem #dicasdepediatra"
@@ -6201,7 +6247,7 @@
    "story_hora": "18h",
    "aprovacao_post": "Aprovado",
    "aprovacao_story": "Aprovado",
-   "situacao": "Agendado"
+   "situacao": "Publicado"
   },
   {
    "id": "2026-11-30-reels-16-chupeta",
@@ -6283,9 +6329,9 @@
   }
  ],
  "resumo_programacao": {
-  "agendados": 7,
+  "agendados": 6,
   "aguardando_aprovacao": 0,
   "sem_conteudo": 0,
-  "publicados": 38
+  "publicados": 39
  }
 }
