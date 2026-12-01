@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-11-30T06:05:30-03:00",
- "atualizado_em_texto": "30/11/26 06:05",
+ "atualizado_em": "2026-12-01T06:05:58-03:00",
+ "atualizado_em_texto": "01/12/26 06:05",
  "perfil": {
   "usuario": "pediatraflavia",
   "seguidores": 1327,
-  "publicacoes": 117
+  "publicacoes": 118
  },
  "resumo_30d": {
-  "alcance": 1408,
-  "visualizacoes": 2821,
-  "contas_engajadas": 132,
-  "alcance_seguidores": 936,
-  "alcance_nao_seguidores": 473,
+  "alcance": 1398,
+  "visualizacoes": 2761,
+  "contas_engajadas": 131,
+  "alcance_seguidores": 916,
+  "alcance_nao_seguidores": 483,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 2623,
-  "visualizacoes": 5694,
-  "contas_engajadas": 227,
-  "alcance_seguidores": 1704,
-  "alcance_nao_seguidores": 920,
+  "alcance": 2653,
+  "visualizacoes": 5750,
+  "contas_engajadas": 230,
+  "alcance_seguidores": 1724,
+  "alcance_nao_seguidores": 930,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 2722,
-  "visualizacoes": 6112,
-  "contas_engajadas": 231,
-  "alcance_seguidores": 1772,
-  "alcance_nao_seguidores": 952,
+  "alcance": 2750,
+  "visualizacoes": 6163,
+  "contas_engajadas": 234,
+  "alcance_seguidores": 1790,
+  "alcance_nao_seguidores": 962,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-04",
-   "alcance": 2,
-   "visualizacoes": 5,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 2,
-   "alcance_nao_seguidores": 0,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-05",
    "alcance": 0,
@@ -1644,6 +1635,15 @@
   },
   {
    "data": "2026-11-30",
+   "alcance": 30,
+   "visualizacoes": 56,
+   "contas_engajadas": 3,
+   "alcance_seguidores": 20,
+   "alcance_nao_seguidores": 10,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-01",
    "alcance": 0,
    "visualizacoes": 0,
    "contas_engajadas": 0,
@@ -1656,22 +1656,22 @@
   {
    "cidade": "Belo Horizonte",
    "estado": "Minas Gerais",
-   "seguidores": 439
+   "seguidores": 437
   },
   {
    "cidade": "Montes Claros",
    "estado": "Minas Gerais",
-   "seguidores": 90
+   "seguidores": 92
   },
   {
    "cidade": "Vespasiano",
    "estado": "Minas Gerais",
-   "seguidores": 78
+   "seguidores": 79
   },
   {
    "cidade": "Contagem",
    "estado": "Minas Gerais",
-   "seguidores": 48
+   "seguidores": 49
   },
   {
    "cidade": "Lagoa Santa",
@@ -1681,7 +1681,7 @@
   {
    "cidade": "Cordeiro",
    "estado": "Rio de Janeiro",
-   "seguidores": 39
+   "seguidores": 38
   },
   {
    "cidade": "São Paulo",
@@ -1721,7 +1721,7 @@
   {
    "cidade": "Santa Luzia",
    "estado": "Minas Gerais",
-   "seguidores": 13
+   "seguidores": 12
   },
   {
    "cidade": "Rio de Janeiro",
@@ -1759,19 +1759,19 @@
    "seguidores": 6
   },
   {
-   "cidade": "Cantagalo",
-   "estado": "Rio de Janeiro",
-   "seguidores": 6
-  },
-  {
    "cidade": "Conselheiro Lafaiete",
    "estado": "Minas Gerais",
    "seguidores": 6
   },
   {
+   "cidade": "Cantagalo",
+   "estado": "Rio de Janeiro",
+   "seguidores": 5
+  },
+  {
    "cidade": "Divinópolis",
    "estado": "Minas Gerais",
-   "seguidores": 5
+   "seguidores": 4
   },
   {
    "cidade": "Brasília",
@@ -1781,6 +1781,11 @@
   {
    "cidade": "Curvelo",
    "estado": "Minas Gerais",
+   "seguidores": 4
+  },
+  {
+   "cidade": "Curitiba",
+   "estado": "Paraná",
    "seguidores": 4
   },
   {
@@ -1811,11 +1816,6 @@
   {
    "cidade": "Teresina",
    "estado": "Piauí",
-   "seguidores": 3
-  },
-  {
-   "cidade": "Capitão Enéas",
-   "estado": "Minas Gerais",
    "seguidores": 3
   },
   {
@@ -1864,18 +1864,18 @@
    "seguidores": 3
   },
   {
-   "cidade": "Curitiba",
-   "estado": "Paraná",
-   "seguidores": 3
-  },
-  {
    "cidade": "Taguatinga",
    "estado": "Federal District",
    "seguidores": 3
   },
   {
-   "cidade": "Angra dos Reis",
-   "estado": "Rio de Janeiro",
+   "cidade": "Coronel Fabriciano",
+   "estado": "Minas Gerais",
+   "seguidores": 2
+  },
+  {
+   "cidade": "Governador Valadares",
+   "estado": "Minas Gerais",
    "seguidores": 2
   }
  ],
@@ -1903,7 +1903,7 @@
   {
    "genero": "Feminino",
    "faixa_etaria": "45-54",
-   "seguidores": 223
+   "seguidores": 224
   },
   {
    "genero": "Feminino",
@@ -1918,7 +1918,7 @@
   {
    "genero": "Masculino",
    "faixa_etaria": "18-24",
-   "seguidores": 7
+   "seguidores": 6
   },
   {
    "genero": "Masculino",
@@ -1968,7 +1968,7 @@
   {
    "genero": "Não informado",
    "faixa_etaria": "45-54",
-   "seguidores": 37
+   "seguidores": 36
   },
   {
    "genero": "Não informado",
@@ -1988,7 +1988,7 @@
   },
   {
    "faixa_etaria": "18-24",
-   "seguidores": 35
+   "seguidores": 34
   },
   {
    "faixa_etaria": "25-34",
@@ -2014,15 +2014,15 @@
  "publico_genero": [
   {
    "genero": "Feminino",
-   "seguidores": 873
+   "seguidores": 874
   },
   {
    "genero": "Masculino",
-   "seguidores": 202
+   "seguidores": 201
   },
   {
    "genero": "Não informado",
-   "seguidores": 213
+   "seguidores": 212
   }
  ],
  "seguidores_historico": [
@@ -2192,6 +2192,10 @@
   },
   {
    "data": "2026-11-30",
+   "seguidores": 1327
+  },
+  {
+   "data": "2026-12-01",
    "seguidores": 1327
   }
  ],
@@ -2491,6 +2495,10 @@
   {
    "data": "2026-11-29",
    "novos": 0
+  },
+  {
+   "data": "2026-11-30",
+   "novos": 0
   }
  ],
  "crescimento_seguidores": {
@@ -2499,18 +2507,14 @@
    "seguidores_atual": 1327,
    "novos_seguidores": 16,
    "dias_com_novos": 30,
-   "data_inicio": "2026-10-31",
-   "seguidores_inicio": 1322,
-   "variacao": 5,
-   "variacao_pct": 0.38,
+   "data_inicio": "2026-11-01",
+   "seguidores_inicio": 1321,
+   "variacao": 6,
+   "variacao_pct": 0.45,
    "dias_com_total": 27,
    "periodo_completo": true,
-   "deixaram_de_seguir_estimado": 11,
+   "deixaram_de_seguir_estimado": 10,
    "serie": [
-    {
-     "data": "2026-10-31",
-     "seguidores": 1322
-    },
     {
      "data": "2026-11-01",
      "seguidores": 1321
@@ -2613,6 +2617,10 @@
     },
     {
      "data": "2026-11-30",
+     "seguidores": 1327
+    },
+    {
+     "data": "2026-12-01",
      "seguidores": 1327
     }
    ]
@@ -2621,12 +2629,12 @@
    "horizonte_dias": 90,
    "seguidores_atual": 1327,
    "novos_seguidores": 30,
-   "dias_com_novos": 74,
+   "dias_com_novos": 75,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 2,
    "variacao_pct": 0.15,
-   "dias_com_total": 42,
+   "dias_com_total": 43,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 19,
    "serie": [
@@ -2796,6 +2804,10 @@
     },
     {
      "data": "2026-11-30",
+     "seguidores": 1327
+    },
+    {
+     "data": "2026-12-01",
      "seguidores": 1327
     }
    ]
@@ -2804,12 +2816,12 @@
    "horizonte_dias": 180,
    "seguidores_atual": 1327,
    "novos_seguidores": 30,
-   "dias_com_novos": 74,
+   "dias_com_novos": 75,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 2,
    "variacao_pct": 0.15,
-   "dias_com_total": 42,
+   "dias_com_total": 43,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 19,
    "serie": [
@@ -2980,11 +2992,25 @@
     {
      "data": "2026-11-30",
      "seguidores": 1327
+    },
+    {
+     "data": "2026-12-01",
+     "seguidores": 1327
     }
    ]
   }
  },
  "stories": [
+  {
+   "id": "18094216988700447",
+   "data": "2026-11-30",
+   "data_hora": "30/11/26 18:05",
+   "alcance": 11,
+   "visualizacoes": 12,
+   "respostas": 1,
+   "interacoes": 1,
+   "data_hora_iso": "2026-11-30T18:05:24-03:00"
+  },
   {
    "id": "18018554696970180",
    "data": "2026-11-29",
@@ -3360,14 +3386,14 @@
  "por_formato": [
   {
    "formato": "Reels",
-   "posts": 32,
-   "alcance_medio": 62,
-   "taxa_engajamento": 31.9
+   "posts": 33,
+   "alcance_medio": 61,
+   "taxa_engajamento": 31.7
   },
   {
    "formato": "Carrossel",
    "posts": 40,
-   "alcance_medio": 36,
+   "alcance_medio": 37,
    "taxa_engajamento": 30.1
   },
   {
@@ -3566,20 +3592,40 @@
    "tipo_instagram": "REELS",
    "titulo": "Prazer, eu sou a Dra. Flávia! 👋🩺",
    "link": "https://www.instagram.com/reel/DgDuf55h4Ck/",
-   "alcance": 110,
-   "visualizacoes": 168,
-   "curtidas": 23,
+   "alcance": 111,
+   "visualizacoes": 169,
+   "curtidas": 24,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 24,
-   "taxa_engajamento": 21.8,
-   "reels_tempo_medio_assistido": 8223,
-   "reels_taxa_pulo": 0.486,
+   "interacoes": 25,
+   "taxa_engajamento": 22.5,
+   "reels_tempo_medio_assistido": 8196,
+   "reels_taxa_pulo": 0.482,
    "legenda": "Prazer, eu sou a Dra. Flávia! 👋🩺\n\nSou pediatra e atendo bebês e crianças no conforto da sua casa, em BH, Lagoa Santa e região. Sem trânsito, sem sala de espera e com o seu filho tranquilo no ambiente dele.\n\nAqui no perfil você encontra:\n✔️ dicas de saúde e cuidados do dia a dia\n✔️ mitos e verdades sobre a infância\n✔️ sinais de alerta: quando procurar o pediatra\n\nMe conta nos comentários: qual assunto você quer ver por aqui? 👇\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Agende sua consulta em casa pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #maedeprimeiraviagem #maternidade #dicasdepediatra"
   }
  ],
  "posts": [
+  {
+   "id": "17962680957257851",
+   "data": "2026-11-30",
+   "data_hora": "30/11/26 18:04",
+   "formato": "Reels",
+   "tipo_instagram": "REELS",
+   "titulo": "Chupeta: quando e como tirar? 👶",
+   "link": "https://www.instagram.com/reel/DgYU67OB7W2/",
+   "alcance": 18,
+   "visualizacoes": 25,
+   "curtidas": 1,
+   "comentarios": 0,
+   "salvamentos": 0,
+   "compartilhamentos": 0,
+   "interacoes": 1,
+   "taxa_engajamento": 5.6,
+   "reels_tempo_medio_assistido": 7359,
+   "reels_taxa_pulo": 0.833,
+   "legenda": "Chupeta: quando e como tirar? 👶\n\nO ideal é tirar até os 2 a 3 anos. Depois disso aumenta o risco de alterar os dentes e a fala.\n\nComo tirar:\n✔️ aos poucos: primeiro deixe só para dormir\n✔️ troque por colo, naninha e rotina\n✔️ converse e envolva a criança na decisão\n\nEvite passar açúcar, mel ou pimenta na chupeta e evite tirar em meio a grandes mudanças, como a chegada de um irmão, o início da escola ou uma mudança de casa.\n\nPaciência: alguns dias de choro são normais. 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #chupeta #tirarachupeta #desenvolvimentoinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
+  },
   {
    "id": "18207285292378738",
    "data": "2026-11-29",
@@ -3588,14 +3634,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Desfralde: 5 sinais de que é hora 🚽",
    "link": "https://www.instagram.com/p/DgVwIoCjD06/",
-   "alcance": 10,
-   "visualizacoes": 23,
-   "curtidas": 1,
+   "alcance": 12,
+   "visualizacoes": 31,
+   "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 1,
-   "taxa_engajamento": 10.0,
+   "interacoes": 2,
+   "taxa_engajamento": 16.7,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Desfralde: 5 sinais de que é hora 🚽\n\n1️⃣ fica seco por 2 horas ou mais\n2️⃣ avisa que fez ou que vai fazer\n3️⃣ mostra interesse pelo banheiro\n4️⃣ tenta tirar a roupa sozinho\n5️⃣ entende pedidos simples\n\nEm geral acontece entre 18 meses e 3 anos, e cada criança tem o seu tempo.\n\nDicas: penico ou redutor sem pressão, elogie as tentativas (escapes são normais!) e lembre que a noite costuma vir depois do dia.\n\nNa dúvida, converse com o pediatra na consulta. 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #desfralde #tirarafralda #desenvolvimentoinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
@@ -3608,14 +3654,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Banho depois de comer dá congestão? 🛁 MITO!",
    "link": "https://www.instagram.com/p/DgTLS4IkRY-/",
-   "alcance": 19,
-   "visualizacoes": 47,
+   "alcance": 20,
+   "visualizacoes": 50,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 10.5,
+   "taxa_engajamento": 10.0,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Banho depois de comer dá congestão? 🛁 MITO!\n\nNão existe \"congestão\" causada por banho depois de comer. A criança pode tomar banho e entrar na piscina sem precisar esperar horas.\n\nMas atenção: depois de uma refeição pesada, nadar forte pode dar desconforto. Na dúvida, prefira brincadeiras mais calmas logo após comer.\n\nO que importa de verdade na água:\n✔️ um adulto olhando o tempo todo, sem celular\n✔️ colete adequado: boia não é babá\n✔️ protetor solar, chapéu e muita água\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #mitoouverdade #piscina #segurancanaagua #verao #maternidade #dicasdepediatra"
@@ -3649,7 +3695,7 @@
    "titulo": "Brotoejas no calor? 🥵 Pode ser miliária!",
    "link": "https://www.instagram.com/p/DgOBwHdCPjA/",
    "alcance": 19,
-   "visualizacoes": 55,
+   "visualizacoes": 56,
    "curtidas": 4,
    "comentarios": 0,
    "salvamentos": 0,
@@ -3728,16 +3774,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Prazer, eu sou a Dra. Flávia! 👋🩺",
    "link": "https://www.instagram.com/reel/DgDuf55h4Ck/",
-   "alcance": 110,
-   "visualizacoes": 168,
-   "curtidas": 23,
+   "alcance": 111,
+   "visualizacoes": 169,
+   "curtidas": 24,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 24,
-   "taxa_engajamento": 21.8,
-   "reels_tempo_medio_assistido": 8223,
-   "reels_taxa_pulo": 0.486,
+   "interacoes": 25,
+   "taxa_engajamento": 22.5,
+   "reels_tempo_medio_assistido": 8196,
+   "reels_taxa_pulo": 0.482,
    "legenda": "Prazer, eu sou a Dra. Flávia! 👋🩺\n\nSou pediatra e atendo bebês e crianças no conforto da sua casa, em BH, Lagoa Santa e região. Sem trânsito, sem sala de espera e com o seu filho tranquilo no ambiente dele.\n\nAqui no perfil você encontra:\n✔️ dicas de saúde e cuidados do dia a dia\n✔️ mitos e verdades sobre a infância\n✔️ sinais de alerta: quando procurar o pediatra\n\nMe conta nos comentários: qual assunto você quer ver por aqui? 👇\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Agende sua consulta em casa pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -5177,7 +5223,7 @@
    "interacoes": 20,
    "taxa_engajamento": 31.7,
    "reels_tempo_medio_assistido": 9270,
-   "reels_taxa_pulo": 0.041,
+   "reels_taxa_pulo": 0.038,
    "legenda": "Você sabia que existe a consulta domiciliar?\n\nBenefícios:\n. Evita a espera em ambientes cheios;\n. Mantém a criança no seu ambiente e rotina;\n. Menos estresse para a criança;\n. Maior comodidade para toda a família.\n\nGostaria de agendar uma consulta domiciliar para seu filho? Basta me chamar no WhatsApp!\n\n#pediatriacomamor #pediatraadomicilio #consultadomiciliar #consultadomiciliarpediatrica #pediatra"
   },
   {
@@ -6260,7 +6306,7 @@
    "story_hora": "18h",
    "aprovacao_post": "Aprovado",
    "aprovacao_story": "Aprovado",
-   "situacao": "Agendado"
+   "situacao": "Publicado"
   },
   {
    "id": "2026-12-01-queimadura-solar",
@@ -6329,9 +6375,9 @@
   }
  ],
  "resumo_programacao": {
-  "agendados": 6,
+  "agendados": 5,
   "aguardando_aprovacao": 0,
   "sem_conteudo": 0,
-  "publicados": 39
+  "publicados": 40
  }
 }
