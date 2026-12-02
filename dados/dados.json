@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-01T06:05:58-03:00",
- "atualizado_em_texto": "01/12/26 06:05",
+ "atualizado_em": "2026-12-02T06:05:45-03:00",
+ "atualizado_em_texto": "02/12/26 06:05",
  "perfil": {
   "usuario": "pediatraflavia",
-  "seguidores": 1327,
-  "publicacoes": 118
+  "seguidores": 1328,
+  "publicacoes": 120
  },
  "resumo_30d": {
-  "alcance": 1398,
-  "visualizacoes": 2761,
-  "contas_engajadas": 131,
-  "alcance_seguidores": 916,
-  "alcance_nao_seguidores": 483,
+  "alcance": 1493,
+  "visualizacoes": 3004,
+  "contas_engajadas": 136,
+  "alcance_seguidores": 957,
+  "alcance_nao_seguidores": 538,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 2653,
-  "visualizacoes": 5750,
-  "contas_engajadas": 230,
-  "alcance_seguidores": 1724,
-  "alcance_nao_seguidores": 930,
+  "alcance": 2786,
+  "visualizacoes": 6078,
+  "contas_engajadas": 235,
+  "alcance_seguidores": 1802,
+  "alcance_nao_seguidores": 986,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 2750,
-  "visualizacoes": 6163,
-  "contas_engajadas": 234,
-  "alcance_seguidores": 1790,
-  "alcance_nao_seguidores": 962,
+  "alcance": 2883,
+  "visualizacoes": 6491,
+  "contas_engajadas": 239,
+  "alcance_seguidores": 1868,
+  "alcance_nao_seguidores": 1018,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-05",
-   "alcance": 0,
-   "visualizacoes": 0,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 0,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-06",
    "alcance": 0,
@@ -1644,10 +1635,19 @@
   },
   {
    "data": "2026-12-01",
-   "alcance": 0,
-   "visualizacoes": 0,
+   "alcance": 132,
+   "visualizacoes": 327,
+   "contas_engajadas": 5,
+   "alcance_seguidores": 77,
+   "alcance_nao_seguidores": 56,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-02",
+   "alcance": 1,
+   "visualizacoes": 1,
    "contas_engajadas": 0,
-   "alcance_seguidores": 0,
+   "alcance_seguidores": 1,
    "alcance_nao_seguidores": 0,
    "cliques_link_perfil": 0
   }
@@ -1656,7 +1656,7 @@
   {
    "cidade": "Belo Horizonte",
    "estado": "Minas Gerais",
-   "seguidores": 437
+   "seguidores": 436
   },
   {
    "cidade": "Montes Claros",
@@ -1869,12 +1869,12 @@
    "seguidores": 3
   },
   {
-   "cidade": "Coronel Fabriciano",
-   "estado": "Minas Gerais",
+   "cidade": "Americana",
+   "estado": "São Paulo",
    "seguidores": 2
   },
   {
-   "cidade": "Governador Valadares",
+   "cidade": "Capitão Enéas",
    "estado": "Minas Gerais",
    "seguidores": 2
   }
@@ -1893,7 +1893,7 @@
   {
    "genero": "Feminino",
    "faixa_etaria": "25-34",
-   "seguidores": 142
+   "seguidores": 141
   },
   {
    "genero": "Feminino",
@@ -1992,7 +1992,7 @@
   },
   {
    "faixa_etaria": "25-34",
-   "seguidores": 236
+   "seguidores": 235
   },
   {
    "faixa_etaria": "35-44",
@@ -2014,7 +2014,7 @@
  "publico_genero": [
   {
    "genero": "Feminino",
-   "seguidores": 874
+   "seguidores": 873
   },
   {
    "genero": "Masculino",
@@ -2197,6 +2197,10 @@
   {
    "data": "2026-12-01",
    "seguidores": 1327
+  },
+  {
+   "data": "2026-12-02",
+   "seguidores": 1328
   }
  ],
  "novos_seguidores": [
@@ -2499,26 +2503,26 @@
   {
    "data": "2026-11-30",
    "novos": 0
+  },
+  {
+   "data": "2026-12-01",
+   "novos": 0
   }
  ],
  "crescimento_seguidores": {
   "30d": {
    "horizonte_dias": 30,
-   "seguidores_atual": 1327,
-   "novos_seguidores": 16,
+   "seguidores_atual": 1328,
+   "novos_seguidores": 15,
    "dias_com_novos": 30,
-   "data_inicio": "2026-11-01",
-   "seguidores_inicio": 1321,
+   "data_inicio": "2026-11-02",
+   "seguidores_inicio": 1322,
    "variacao": 6,
    "variacao_pct": 0.45,
    "dias_com_total": 27,
    "periodo_completo": true,
-   "deixaram_de_seguir_estimado": 10,
+   "deixaram_de_seguir_estimado": 9,
    "serie": [
-    {
-     "data": "2026-11-01",
-     "seguidores": 1321
-    },
     {
      "data": "2026-11-02",
      "seguidores": 1322
@@ -2622,21 +2626,25 @@
     {
      "data": "2026-12-01",
      "seguidores": 1327
+    },
+    {
+     "data": "2026-12-02",
+     "seguidores": 1328
     }
    ]
   },
   "90d": {
    "horizonte_dias": 90,
-   "seguidores_atual": 1327,
+   "seguidores_atual": 1328,
    "novos_seguidores": 30,
-   "dias_com_novos": 75,
+   "dias_com_novos": 76,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
-   "variacao": 2,
-   "variacao_pct": 0.15,
-   "dias_com_total": 43,
+   "variacao": 3,
+   "variacao_pct": 0.23,
+   "dias_com_total": 44,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 19,
+   "deixaram_de_seguir_estimado": 18,
    "serie": [
     {
      "data": "2026-10-16",
@@ -2809,21 +2817,25 @@
     {
      "data": "2026-12-01",
      "seguidores": 1327
+    },
+    {
+     "data": "2026-12-02",
+     "seguidores": 1328
     }
    ]
   },
   "180d": {
    "horizonte_dias": 180,
-   "seguidores_atual": 1327,
+   "seguidores_atual": 1328,
    "novos_seguidores": 30,
-   "dias_com_novos": 75,
+   "dias_com_novos": 76,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
-   "variacao": 2,
-   "variacao_pct": 0.15,
-   "dias_com_total": 43,
+   "variacao": 3,
+   "variacao_pct": 0.23,
+   "dias_com_total": 44,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 19,
+   "deixaram_de_seguir_estimado": 18,
    "serie": [
     {
      "data": "2026-10-16",
@@ -2996,11 +3008,35 @@
     {
      "data": "2026-12-01",
      "seguidores": 1327
+    },
+    {
+     "data": "2026-12-02",
+     "seguidores": 1328
     }
    ]
   }
  },
  "stories": [
+  {
+   "id": "17905887510378548",
+   "data": "2026-12-01",
+   "data_hora": "01/12/26 18:04",
+   "alcance": 34,
+   "visualizacoes": 37,
+   "respostas": 0,
+   "interacoes": 1,
+   "data_hora_iso": "2026-12-01T18:04:35-03:00"
+  },
+  {
+   "id": "18153138505536557",
+   "data": "2026-12-01",
+   "data_hora": "01/12/26 07:44",
+   "alcance": 123,
+   "visualizacoes": 165,
+   "respostas": 0,
+   "interacoes": 5,
+   "data_hora_iso": "2026-12-01T07:44:46-03:00"
+  },
   {
    "id": "18094216988700447",
    "data": "2026-11-30",
@@ -3388,19 +3424,19 @@
    "formato": "Reels",
    "posts": 33,
    "alcance_medio": 61,
-   "taxa_engajamento": 31.7
+   "taxa_engajamento": 31.5
   },
   {
    "formato": "Carrossel",
-   "posts": 40,
-   "alcance_medio": 37,
-   "taxa_engajamento": 30.1
+   "posts": 41,
+   "alcance_medio": 36,
+   "taxa_engajamento": 29.6
   },
   {
    "formato": "Imagem",
    "posts": 36,
    "alcance_medio": 18,
-   "taxa_engajamento": 121.4
+   "taxa_engajamento": 120.2
   }
  ],
  "melhores_posts": [
@@ -3592,20 +3628,40 @@
    "tipo_instagram": "REELS",
    "titulo": "Prazer, eu sou a Dra. Flávia! 👋🩺",
    "link": "https://www.instagram.com/reel/DgDuf55h4Ck/",
-   "alcance": 111,
-   "visualizacoes": 169,
+   "alcance": 112,
+   "visualizacoes": 171,
    "curtidas": 24,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 25,
-   "taxa_engajamento": 22.5,
-   "reels_tempo_medio_assistido": 8196,
-   "reels_taxa_pulo": 0.482,
+   "taxa_engajamento": 22.3,
+   "reels_tempo_medio_assistido": 8266,
+   "reels_taxa_pulo": 0.478,
    "legenda": "Prazer, eu sou a Dra. Flávia! 👋🩺\n\nSou pediatra e atendo bebês e crianças no conforto da sua casa, em BH, Lagoa Santa e região. Sem trânsito, sem sala de espera e com o seu filho tranquilo no ambiente dele.\n\nAqui no perfil você encontra:\n✔️ dicas de saúde e cuidados do dia a dia\n✔️ mitos e verdades sobre a infância\n✔️ sinais de alerta: quando procurar o pediatra\n\nMe conta nos comentários: qual assunto você quer ver por aqui? 👇\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Agende sua consulta em casa pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #maedeprimeiraviagem #maternidade #dicasdepediatra"
   }
  ],
  "posts": [
+  {
+   "id": "17983077093132526",
+   "data": "2026-12-01",
+   "data_hora": "01/12/26 18:03",
+   "formato": "Carrossel",
+   "tipo_instagram": "CAROUSEL_ALBUM",
+   "titulo": "Queimadura de sol na criança: o que fazer? ☀️ Dezembro Laranja é o mês de prevenção do câncer de pele.",
+   "link": "https://www.instagram.com/p/Dga5pSmDPFX/",
+   "alcance": 11,
+   "visualizacoes": 20,
+   "curtidas": 0,
+   "comentarios": 0,
+   "salvamentos": 0,
+   "compartilhamentos": 0,
+   "interacoes": 0,
+   "taxa_engajamento": 0.0,
+   "reels_tempo_medio_assistido": null,
+   "reels_taxa_pulo": null,
+   "legenda": "Queimadura de sol na criança: o que fazer? ☀️ Dezembro Laranja é o mês de prevenção do câncer de pele.\n\nNa hora:\n✔️ saia do sol e vá para a sombra\n✔️ compressas frias e banho em água fresca\n✔️ ofereça bastante líquido\n\nNão faça: manteiga, pasta de dente ou receitas caseiras, e não estoure as bolhas.\n\n⚠️ Procure o pediatra se for um bebê com menos de 1 ano, se houver bolhas grandes ou em área extensa, ou febre, calafrios, vômitos ou criança muito abatida.\n\nPrevina: protetor a partir dos 6 meses, reaplicado a cada 2 horas, chapéu, roupa com proteção UV, sombra e nada de sol das 10h às 16h.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #dezembrolaranja #queimadurasolar #protetorsolar #verao #maternidade #dicasdepediatra"
+  },
   {
    "id": "17962680957257851",
    "data": "2026-11-30",
@@ -3614,16 +3670,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Chupeta: quando e como tirar? 👶",
    "link": "https://www.instagram.com/reel/DgYU67OB7W2/",
-   "alcance": 18,
-   "visualizacoes": 25,
-   "curtidas": 1,
+   "alcance": 25,
+   "visualizacoes": 33,
+   "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 1,
-   "taxa_engajamento": 5.6,
-   "reels_tempo_medio_assistido": 7359,
-   "reels_taxa_pulo": 0.833,
+   "interacoes": 2,
+   "taxa_engajamento": 8.0,
+   "reels_tempo_medio_assistido": 7001,
+   "reels_taxa_pulo": 0.8,
    "legenda": "Chupeta: quando e como tirar? 👶\n\nO ideal é tirar até os 2 a 3 anos. Depois disso aumenta o risco de alterar os dentes e a fala.\n\nComo tirar:\n✔️ aos poucos: primeiro deixe só para dormir\n✔️ troque por colo, naninha e rotina\n✔️ converse e envolva a criança na decisão\n\nEvite passar açúcar, mel ou pimenta na chupeta e evite tirar em meio a grandes mudanças, como a chegada de um irmão, o início da escola ou uma mudança de casa.\n\nPaciência: alguns dias de choro são normais. 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #chupeta #tirarachupeta #desenvolvimentoinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -3634,14 +3690,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Desfralde: 5 sinais de que é hora 🚽",
    "link": "https://www.instagram.com/p/DgVwIoCjD06/",
-   "alcance": 12,
-   "visualizacoes": 31,
+   "alcance": 13,
+   "visualizacoes": 35,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 16.7,
+   "taxa_engajamento": 15.4,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Desfralde: 5 sinais de que é hora 🚽\n\n1️⃣ fica seco por 2 horas ou mais\n2️⃣ avisa que fez ou que vai fazer\n3️⃣ mostra interesse pelo banheiro\n4️⃣ tenta tirar a roupa sozinho\n5️⃣ entende pedidos simples\n\nEm geral acontece entre 18 meses e 3 anos, e cada criança tem o seu tempo.\n\nDicas: penico ou redutor sem pressão, elogie as tentativas (escapes são normais!) e lembre que a noite costuma vir depois do dia.\n\nNa dúvida, converse com o pediatra na consulta. 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #desfralde #tirarafralda #desenvolvimentoinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
@@ -3654,14 +3710,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Banho depois de comer dá congestão? 🛁 MITO!",
    "link": "https://www.instagram.com/p/DgTLS4IkRY-/",
-   "alcance": 20,
-   "visualizacoes": 50,
+   "alcance": 22,
+   "visualizacoes": 52,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 10.0,
+   "taxa_engajamento": 9.1,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Banho depois de comer dá congestão? 🛁 MITO!\n\nNão existe \"congestão\" causada por banho depois de comer. A criança pode tomar banho e entrar na piscina sem precisar esperar horas.\n\nMas atenção: depois de uma refeição pesada, nadar forte pode dar desconforto. Na dúvida, prefira brincadeiras mais calmas logo após comer.\n\nO que importa de verdade na água:\n✔️ um adulto olhando o tempo todo, sem celular\n✔️ colete adequado: boia não é babá\n✔️ protetor solar, chapéu e muita água\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #mitoouverdade #piscina #segurancanaagua #verao #maternidade #dicasdepediatra"
@@ -3674,16 +3730,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Cólica do bebê: o que ajuda de verdade? 👶",
    "link": "https://www.instagram.com/reel/DgQmiXDBcxV/",
-   "alcance": 19,
-   "visualizacoes": 22,
+   "alcance": 20,
+   "visualizacoes": 24,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 10.5,
-   "reels_tempo_medio_assistido": 4281,
-   "reels_taxa_pulo": 0.722,
+   "taxa_engajamento": 10.0,
+   "reels_tempo_medio_assistido": 4113,
+   "reels_taxa_pulo": 0.737,
    "legenda": "Cólica do bebê: o que ajuda de verdade? 👶\n\nA cólica começa nas primeiras semanas e costuma melhorar até os 3 a 4 meses. O choro é forte e muitas vezes aparece no fim da tarde.\n\nO que ajuda:\n✔️ colo, contato pele a pele e balanço suave\n✔️ massagem na barriga e bicicletinha com as perninhas\n✔️ ambiente calmo, luz baixa e som suave\n\nEvite chás e remédios sem orientação. E cuide de você também: peça ajuda e reveze com alguém. 💛\n\n⚠️ Procure o pediatra se houver febre, vômitos, recusa para mamar, pouco ganho de peso ou choro diferente do habitual, que não acalma.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #colicadobebe #colica #recemnascido #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -3695,7 +3751,7 @@
    "titulo": "Brotoejas no calor? 🥵 Pode ser miliária!",
    "link": "https://www.instagram.com/p/DgOBwHdCPjA/",
    "alcance": 19,
-   "visualizacoes": 56,
+   "visualizacoes": 57,
    "curtidas": 4,
    "comentarios": 0,
    "salvamentos": 0,
@@ -3722,7 +3778,7 @@
    "compartilhamentos": 0,
    "interacoes": 2,
    "taxa_engajamento": 11.1,
-   "reels_tempo_medio_assistido": 2222,
+   "reels_tempo_medio_assistido": 2365,
    "reels_taxa_pulo": 0.778,
    "legenda": "Dengue em criança: conheça os sinais de alerta 🦟\n\nSintomas comuns: febre alta de início súbito, dor no corpo, na cabeça e atrás dos olhos e manchas vermelhas na pele.\n\n⚠️ Atenção: os sinais de alarme costumam aparecer quando a febre baixa, entre o 3º e o 7º dia. Não é hora de relaxar!\n\n🚨 Procure atendimento imediatamente se houver:\n✔️ vômitos que não param ou dor de barriga forte\n✔️ sangramento de nariz ou gengiva\n✔️ criança muito sonolenta, irritada ou mole\n✔️ mãos e pés frios, tontura ou pouco xixi\n\nEm casa: muito líquido (água, soro, sucos naturais) e nada de AAS nem anti-inflamatório. Teve febre? Procure avaliação médica.\n\nE não esqueça: elimine água parada e use repelente adequado para a idade.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #dengue #denguenacrianca #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
@@ -3774,16 +3830,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Prazer, eu sou a Dra. Flávia! 👋🩺",
    "link": "https://www.instagram.com/reel/DgDuf55h4Ck/",
-   "alcance": 111,
-   "visualizacoes": 169,
+   "alcance": 112,
+   "visualizacoes": 171,
    "curtidas": 24,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 25,
-   "taxa_engajamento": 22.5,
-   "reels_tempo_medio_assistido": 8196,
-   "reels_taxa_pulo": 0.482,
+   "taxa_engajamento": 22.3,
+   "reels_tempo_medio_assistido": 8266,
+   "reels_taxa_pulo": 0.478,
    "legenda": "Prazer, eu sou a Dra. Flávia! 👋🩺\n\nSou pediatra e atendo bebês e crianças no conforto da sua casa, em BH, Lagoa Santa e região. Sem trânsito, sem sala de espera e com o seu filho tranquilo no ambiente dele.\n\nAqui no perfil você encontra:\n✔️ dicas de saúde e cuidados do dia a dia\n✔️ mitos e verdades sobre a infância\n✔️ sinais de alerta: quando procurar o pediatra\n\nMe conta nos comentários: qual assunto você quer ver por aqui? 👇\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Agende sua consulta em casa pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -4394,14 +4450,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Febre às 2h da manhã e aquela dúvida: corro pro pronto-socorro ou dá pra esperar? 🌡️",
    "link": "https://www.instagram.com/p/DeiUbARiEMF/",
-   "alcance": 90,
+   "alcance": 91,
    "visualizacoes": 260,
    "curtidas": 11,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 11,
-   "taxa_engajamento": 12.2,
+   "taxa_engajamento": 12.1,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Febre às 2h da manhã e aquela dúvida: corro pro pronto-socorro ou dá pra esperar? 🌡️\n\nFebre é um sinal de defesa do corpo, e na maioria das vezes pode ser acompanhada em casa. Mas alguns sinais pedem atendimento imediato, e saber reconhecê-los traz mais segurança para toda a família.\n\nNeste post separei o que observar em 3 níveis:\n🔴 quando ir ao pronto-socorro agora\n🟡 quando procurar avaliação em até 24 horas\n🟢 quando dá para observar em casa\n\nLembre-se: mais importante que o número no termômetro é como a criança está.\n\n📌 Salve para consultar quando precisar e envie para quem também cuida do seu filho.\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #febreinfantil #febrenobebe #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
@@ -4754,14 +4810,14 @@
    "tipo_instagram": "IMAGE",
    "titulo": "🌸 Feliz dia da Mulher! 🌸",
    "link": "https://www.instagram.com/p/CpiC_S5OWbh/",
-   "alcance": 38,
+   "alcance": 39,
    "visualizacoes": 0,
    "curtidas": 16,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 16,
-   "taxa_engajamento": 42.1,
+   "taxa_engajamento": 41.0,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "🌸 Feliz dia da Mulher! 🌸"
@@ -4774,14 +4830,14 @@
    "tipo_instagram": "IMAGE",
    "titulo": "Essa é a dúvida de muitas mamães!",
    "link": "https://www.instagram.com/p/CpLPRItvRIo/",
-   "alcance": 36,
+   "alcance": 37,
    "visualizacoes": 0,
    "curtidas": 12,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 12,
-   "taxa_engajamento": 33.3,
+   "taxa_engajamento": 32.4,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Essa é a dúvida de muitas mamães!\n\nO sonho de toda mãe é que o seu bebê durma a noite toda! Mas quando isso realmente acontece, vem aquela pergunta inevitável: acordar ou não acordar o bebê para mamar?\n\nSe o bebê for um recém-nascido, no começo é natural que ele acorde sozinho várias vezes durante a noite para mamar. Isso porque os bebês comportam apenas um pequeno volume no seu estômago, e isso faz com que ele sinta fome num intervalo menor e acabe acordando mais vezes.\n\nMas e se o bebê não acordar sozinho?\n\nSe ele está se desenvolvendo corretamente e com o ganho de peso como o esperado, não é necessário acordá-lo a cada 3 horas para mamar de madrugada. Já nos casos em que o bebê apresenta baixo ganho de peso, ou nasceu com baixo peso, ou prematuro ou tem risco de hipoglicemia, é importante que você se informe com o pediatra dele para ter a orientação adequada individualizada para o seu filho.  \n\nQuando o bebê cresce, por volta dos 3 meses de idade, a necessidade de mamar em intervalos pequenos vai aos poucos diminuindo. Com isso, não há nada de errado em um bebê dormir por mais horas seguidas durante a noite! \n\nMas e aí? Preciso acordar o bebê para mamar? Depende da idade do pequeno, de seu desenvolvimento e das recomendações do pediatra após avaliar individualmente cada bebê!   Mas se seu bebê já for maiorzinho, não tem essa necessidade. Pode dormir tranquila! Aproveita!\n\nQue tal marcar nesse post uma mamãe que precisa saber disso?"
@@ -4794,14 +4850,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "A dermatite atópica é uma doença crônica influenciada por fatores diversos. A criança que a apresenta necessita de cuida",
    "link": "https://www.instagram.com/p/CpBQDVbv0pm/",
-   "alcance": 17,
+   "alcance": 18,
    "visualizacoes": 0,
    "curtidas": 10,
    "comentarios": 0,
    "salvamentos": 1,
    "compartilhamentos": 0,
    "interacoes": 11,
-   "taxa_engajamento": 64.7,
+   "taxa_engajamento": 61.1,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "A dermatite atópica é uma doença crônica influenciada por fatores diversos. A criança que a apresenta necessita de cuidados para um melhor controle da doença. Dentre eles:\n\n. Banhos rápidos;\n. Evitar muitos banhos por dia;\n. Não esfregar a pele com bucha;\n. Usar gel lavante (mais suave que sabonete);\n. Aplicar bastante creme hidratante após o banho;\n. Usar roupas de tecido natural, como o algodão.\n\nMedicamentos prescritos pelo pediatra devem ser utilizados nas crises, em associação com a hidratação intensiva da pele.\n\nComo está o controle da dermatite do seu filho?\n\n#dermatiteatopica #peledobebe #peledacrianca #pediatra"
@@ -4814,14 +4870,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "O bebê nasce e todos já querem logo ir visitar. Mas vamos com calma!",
    "link": "https://www.instagram.com/p/Co2sE0Wvol6/",
-   "alcance": 12,
+   "alcance": 13,
    "visualizacoes": 0,
    "curtidas": 15,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 15,
-   "taxa_engajamento": 125.0,
+   "taxa_engajamento": 115.4,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "O bebê nasce e todos já querem logo ir visitar. Mas vamos com calma!\n\nMuitos não sabem que os primeiros dias de vida nem sempre é o melhor momento de receber visitas. No primeiro mês, o bebê está se acostumando com a vida fora da barriga da mamãe e os pais estão se acostumando com a nova rotina e privação de sono.\n\nAs visitas que enchem o quarto da maternidade ou a casa do bebê podem deixá-lo irritado, causando choro e perturbação no sono.\n\nNesse momento a mãe precisa muito descansar, principalmente enquanto o recém-nascido dorme! E enquanto a mamãe amamenta, o pai descansa para revezar nos cuidados com o bebê durante o dia e a noite.\n\nAlém disso, muitas pessoas acham que uma simples gripe não seria motivo para deixar de visitar o recém-nascido. Porém, uma simples gripe para você pode ser um problemão para o bebê que acabou de chegar, podendo levá-lo até à internação. Então se estiver com qualquer sintoma, não visite um recém-nascido!\n\nDivulgue essa informação e me conta nos comentários: como foi com você, recebeu visitas?\n\n#pediatra ##recémnascido #newborn #saude"
@@ -4834,16 +4890,16 @@
    "tipo_instagram": "REELS",
    "titulo": "A lavagem nasal com soro fisiológico faz parte do tratamento da rinite, gripe, resfriado e sinusite.",
    "link": "https://www.instagram.com/reel/CovAvp-LgWG/",
-   "alcance": 15,
-   "visualizacoes": 623,
+   "alcance": 16,
+   "visualizacoes": 624,
    "curtidas": 43,
    "comentarios": 4,
    "salvamentos": 4,
    "compartilhamentos": 0,
    "interacoes": 51,
-   "taxa_engajamento": 340.0,
-   "reels_tempo_medio_assistido": 13813,
-   "reels_taxa_pulo": 0.011,
+   "taxa_engajamento": 318.8,
+   "reels_tempo_medio_assistido": 13792,
+   "reels_taxa_pulo": 0.013,
    "legenda": "A lavagem nasal com soro fisiológico faz parte do tratamento da rinite, gripe, resfriado e sinusite.\n\nAprenda como fazê-la corretamente e envie o vídeo para outra mamãe para ela aprender também!"
   },
   {
@@ -4854,14 +4910,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "E para as mamães, muita disposição! 😅👇",
    "link": "https://www.instagram.com/p/Coh5LXPyVwF/",
-   "alcance": 9,
+   "alcance": 10,
    "visualizacoes": 0,
    "curtidas": 11,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 11,
-   "taxa_engajamento": 122.2,
+   "taxa_engajamento": 110.0,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "E para as mamães, muita disposição! 😅👇\n\nVão levar as crianças para se divertirem em algum bloquinho?\n\nNão se esqueçam de fazer esse check-list:\n. Roupa leve para o calor;\n. Água para manter uma boa hidratação;\n. Protetor solar e boné/ chapéu para não se queimar;\n. Frutas e lanches, pois às vezes não é fácil encontrar algo que a criança possa comer no meio da folia;\n. Identificação com o nome da criança, nomes dos pais e o número do celular, assim fica mais fácil se por acaso se perderem.\n\nAgora me contem: pra qual bloquinho infantil vocês estão indo? Deixem dicas nos comentários e divirtam-se!"
@@ -4874,14 +4930,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "O tipo mais comum de alergia à picada de inseto é o Prurigo Estrófulo, que geralmente aparece no primeiro ou segundo ano",
    "link": "https://www.instagram.com/p/CoaTm73yyJA/",
-   "alcance": 16,
+   "alcance": 17,
    "visualizacoes": 0,
    "curtidas": 17,
    "comentarios": 0,
    "salvamentos": 5,
    "compartilhamentos": 0,
    "interacoes": 22,
-   "taxa_engajamento": 137.5,
+   "taxa_engajamento": 129.4,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "O tipo mais comum de alergia à picada de inseto é o Prurigo Estrófulo, que geralmente aparece no primeiro ou segundo ano de vida e melhora por volta dos 10 anos.\n\nJá a Anafilaxia, mais rara, pode ocorrer em qualquer idade e pode ser fatal.\n\nO diagnóstico é clínico, feito através da história e sintomas que o paciente apresentou. Caso ocorra reação, procure saber qual foi o inseto causador e anote os sintomas apresentados. Também podem ser feitos testes alérgicos laboratoriais ou na pele. \n\nMarque uma amiga aqui para que ela saiba o que fazer! 👇"
@@ -4894,14 +4950,14 @@
    "tipo_instagram": "IMAGE",
    "titulo": "A Síndrome da Creche é como chamamos as infecções de repetição que as crianças de até 3 anos pegam durante o primeiro an",
    "link": "https://www.instagram.com/p/CoH2Cz1uFjM/",
-   "alcance": 10,
+   "alcance": 11,
    "visualizacoes": 0,
    "curtidas": 10,
    "comentarios": 1,
    "salvamentos": 3,
    "compartilhamentos": 0,
    "interacoes": 14,
-   "taxa_engajamento": 140.0,
+   "taxa_engajamento": 127.3,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "A Síndrome da Creche é como chamamos as infecções de repetição que as crianças de até 3 anos pegam durante o primeiro ano de escola.\n\nO primeiro ano de escolinha é o pior de todos, sem dúvida! E isso acontece, pois os bebês ainda estão com o sistema imunológico em formação, então falta maturidade dele para combater os vírus e bactérias.\n\nQuando a criança começa a frequentar a creche ou escola, entra em contato com outras crianças e consequentemente com uma grande variedade de agentes infecciosos. Quando uma adoece, passa para as demais. \n\nAs infecções mais comuns nesse primeiro ano são: gripe, resfriado, otite, gastroenterite, bronquiolite, faringite e estomatite. São as famosas \"escolites\".\n\nAdoecer faz parte do desenvolvimento do sistema imunológico. Ele precisa entrar em contato com os vírus e bactérias para produzir anticorpos para combatê-los! Por isso as vacinas são tão importantes, nelas o agente infeccioso já vem morto ou atenuado, não causa a doença e ativa nosso sistema imunológico para produzir anticorpos contra aquele determinado agente.\n\nSão esperadas 10 a 12 infecções virais por ano em crianças que frequentam a escola! É muito, mas isso não significa que seu filho tenha baixa imunidade! \n\nE o que fazer para minimizar essas infecções?\n. Manter a vacinação em dia;\n. Não enviar a criança ainda doente para escola;\n. Manter alimentação saudável e variada;\n. Deixar a criança brincar ao ar livre e ter contato com a natureza;\n. Promover atividade física diária;\n. Rotina de sono adequada e\n. Acompanhamento de rotina com pediatra.\n\nJá que o ano letivo está recomeçando, compartilhe com uma mamãe para que ela possa se informar também!"
@@ -4914,14 +4970,14 @@
    "tipo_instagram": "IMAGE",
    "titulo": "Você sabia que um dos pontos mais importantes da introdução alimentar do bebê é que ele entre em contato com as diversas",
    "link": "https://www.instagram.com/p/Cn2YQ38ORBA/",
-   "alcance": 14,
+   "alcance": 15,
    "visualizacoes": 0,
    "curtidas": 10,
    "comentarios": 0,
    "salvamentos": 1,
    "compartilhamentos": 0,
    "interacoes": 11,
-   "taxa_engajamento": 78.6,
+   "taxa_engajamento": 73.3,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Você sabia que um dos pontos mais importantes da introdução alimentar do bebê é que ele entre em contato com as diversas texturas dos mais variados alimentos? Mas quando estes são colocados na redinha, o bebê perde a oportunidade de adquirir este aprendizado.\n\nA redinha/ chupeta de alimentação:\n\n. Impede a criança de conhecer a verdadeira textura do alimento;\n. Atrapalha a aceitação de novos alimentos;\n. Aumenta o risco de contaminação;\n. Retém as fibras das frutas;\n. Aumenta as chances de constipação intestinal.\n\nQue tal deixar o bebê livre para explorar os alimentos? Faz uma bagunça, mas é muito importante para o desenvolvimento dele e para uma boa aceitação dos alimentos!"
@@ -4934,14 +4990,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Saiba disso antes de oferecer chupeta ao seu bebê!",
    "link": "https://www.instagram.com/p/CnvYT7gtmXr/",
-   "alcance": 15,
+   "alcance": 16,
    "visualizacoes": 0,
    "curtidas": 13,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 13,
-   "taxa_engajamento": 86.7,
+   "taxa_engajamento": 81.2,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Saiba disso antes de oferecer chupeta ao seu bebê!\n\n#bebê #pediatra #pediatrabh"
@@ -4954,16 +5010,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Após tantos casos de gastroenterite nos últimos dias, fiz esse post para as famílias saberem quais são os sinais de peri",
    "link": "https://www.instagram.com/reel/CnkI-ZYKneG/",
-   "alcance": 10,
-   "visualizacoes": 518,
+   "alcance": 11,
+   "visualizacoes": 519,
    "curtidas": 10,
    "comentarios": 0,
    "salvamentos": 1,
    "compartilhamentos": 0,
    "interacoes": 11,
-   "taxa_engajamento": 110.0,
-   "reels_tempo_medio_assistido": 5309,
-   "reels_taxa_pulo": 0.01,
+   "taxa_engajamento": 100.0,
+   "reels_tempo_medio_assistido": 5299,
+   "reels_taxa_pulo": 0.012,
    "legenda": "Após tantos casos de gastroenterite nos últimos dias, fiz esse post para as famílias saberem quais são os sinais de perigo e quando é necessário levar a criança ao pronto atendimento.\n\nLembrando sempre que o mais importante nos casos de diarreia e vômito é manter a criança bem hidratada, aumentando o volume de líquidos ingeridos, com soro de reidratação oral, sucos naturais, chás e sopas.\n\n#gastroenterite #desidratação #pediatra #pediatrabh"
   },
   {
@@ -4974,14 +5030,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Ofereça o sono quando o bebê estiver com sono!",
    "link": "https://www.instagram.com/p/CncCqDOO6sI/",
-   "alcance": 9,
+   "alcance": 10,
    "visualizacoes": 0,
    "curtidas": 12,
    "comentarios": 1,
    "salvamentos": 1,
    "compartilhamentos": 0,
    "interacoes": 14,
-   "taxa_engajamento": 155.6,
+   "taxa_engajamento": 140.0,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Ofereça o sono quando o bebê estiver com sono!\n\n#sonoinfantil #bebê #pediatra #pediatrabh"
@@ -4994,16 +5050,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Do Story para o Feed, pois o tema merece!",
    "link": "https://www.instagram.com/reel/CnUSUTEB-Qu/",
-   "alcance": 10,
-   "visualizacoes": 179,
+   "alcance": 11,
+   "visualizacoes": 180,
    "curtidas": 8,
    "comentarios": 0,
    "salvamentos": 2,
    "compartilhamentos": 0,
    "interacoes": 10,
-   "taxa_engajamento": 100.0,
-   "reels_tempo_medio_assistido": 8344,
-   "reels_taxa_pulo": 0.039,
+   "taxa_engajamento": 90.9,
+   "reels_tempo_medio_assistido": 8305,
+   "reels_taxa_pulo": 0.044,
    "legenda": "Do Story para o Feed, pois o tema merece!\n\n#sonoinfantil #pediatra #bebes"
   },
   {
@@ -5014,14 +5070,14 @@
    "tipo_instagram": "IMAGE",
    "titulo": "As boias e coletes de espuma expandida são os mais seguros pois:",
    "link": "https://www.instagram.com/p/CnKxoAZOuHf/",
-   "alcance": 8,
+   "alcance": 9,
    "visualizacoes": 0,
    "curtidas": 7,
    "comentarios": 0,
    "salvamentos": 1,
    "compartilhamentos": 0,
    "interacoes": 8,
-   "taxa_engajamento": 100.0,
+   "taxa_engajamento": 88.9,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "As boias e coletes de espuma expandida são os mais seguros pois:\n\n. Mantém sempre a cabeça fora da água \n. Não furam\n. São difíceis de serem retirados\n. Não prejudicam o equilíbrio \n. Permitem movimentos livres\n\nAo comprar, deve ser observado sempre a faixa de peso indicada para cada boia/colete.\n\nE atenção: mesmo que a criança esteja com o acessório, ainda é necessário um adulto responsável e sóbrio mantendo-se à distância de um braço da criança, para que seja possível rápido socorro em caso de falha do dispositivo."
@@ -5034,14 +5090,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Confira mais uma dica das férias com as crianças!",
    "link": "https://www.instagram.com/p/Cm_t22PuYjv/",
-   "alcance": 25,
+   "alcance": 26,
    "visualizacoes": 0,
    "curtidas": 13,
    "comentarios": 0,
    "salvamentos": 2,
    "compartilhamentos": 0,
    "interacoes": 15,
-   "taxa_engajamento": 60.0,
+   "taxa_engajamento": 57.7,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Confira mais uma dica das férias com as crianças!\n\nÉ melhor ter as coisas mais importantes à mão, do que sair para procurar um lugar onde comprá-las em uma cidade desconhecida.\n\nSalve esse post para consultar na hora de arrumar as malas!"
@@ -5054,15 +5110,15 @@
    "tipo_instagram": "REELS",
    "titulo": "Que Deus abençoe nosso novo ano! Que 2023 seja incrível como esse ano foi!",
    "link": "https://www.instagram.com/reel/Cm1mH5dhbO_/",
-   "alcance": 49,
-   "visualizacoes": 673,
+   "alcance": 50,
+   "visualizacoes": 674,
    "curtidas": 33,
    "comentarios": 2,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 35,
-   "taxa_engajamento": 71.4,
-   "reels_tempo_medio_assistido": 8944,
+   "taxa_engajamento": 70.0,
+   "reels_tempo_medio_assistido": 8956,
    "reels_taxa_pulo": 0.022,
    "legenda": "Que Deus abençoe nosso novo ano! Que 2023 seja incrível como esse ano foi!"
   },
@@ -5094,14 +5150,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Vamos tornar as férias escolares mais divertidas para as crianças e mais leves para as mamães!",
    "link": "https://www.instagram.com/p/CmZ5dxVuvAF/",
-   "alcance": 11,
+   "alcance": 12,
    "visualizacoes": 0,
    "curtidas": 11,
    "comentarios": 0,
    "salvamentos": 1,
    "compartilhamentos": 0,
    "interacoes": 12,
-   "taxa_engajamento": 109.1,
+   "taxa_engajamento": 100.0,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Vamos tornar as férias escolares mais divertidas para as crianças e mais leves para as mamães!\n\n#brincadeiras #feriasescolares #criancasemtela #pediatra"
@@ -5114,14 +5170,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Fiquem atentos! Medidas preventivas podem evitar 90% dos acidentes domésticos!",
    "link": "https://www.instagram.com/p/CmM-SpuuMIH/",
-   "alcance": 10,
+   "alcance": 11,
    "visualizacoes": 0,
    "curtidas": 11,
    "comentarios": 0,
    "salvamentos": 1,
    "compartilhamentos": 0,
    "interacoes": 12,
-   "taxa_engajamento": 120.0,
+   "taxa_engajamento": 109.1,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Fiquem atentos! Medidas preventivas podem evitar 90% dos acidentes domésticos!\n\nOs períodos em que o número de acidentes aumenta são nas férias escolares, nos finais de semana e no verão, mais comumente no final da tarde e começo da noite.\n\nAs quedas representam a maioria dos acidentes, seguidas pelas queimaduras.\n\nA cozinha e o banheiro são os ambientes com maior frequência de acidentes e onde ocorrem as lesões mais graves.\n\nPrevenir é sempre a melhor medida!\n\n#acidentesdomesticos #crianças #pediatra"
@@ -5134,16 +5190,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Gostou da dica? Compartilhe com uma mamãe de primeira viagem! ",
    "link": "https://www.instagram.com/reel/CmCGeK9tTNt/",
-   "alcance": 7,
-   "visualizacoes": 744,
+   "alcance": 8,
+   "visualizacoes": 745,
    "curtidas": 11,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 12,
-   "taxa_engajamento": 171.4,
-   "reels_tempo_medio_assistido": 6933,
-   "reels_taxa_pulo": 0.011,
+   "taxa_engajamento": 150.0,
+   "reels_tempo_medio_assistido": 6924,
+   "reels_taxa_pulo": 0.012,
    "legenda": "Gostou da dica? Compartilhe com uma mamãe de primeira viagem! \n\n#dicasmaternidade #bebe #pediatra"
   },
   {
@@ -5154,14 +5210,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "A crise febril é uma situação que gera ansiedade e insegurança nas mamães e papais.",
    "link": "https://www.instagram.com/p/Cl39U5lsEF6/",
-   "alcance": 17,
+   "alcance": 18,
    "visualizacoes": 0,
    "curtidas": 17,
    "comentarios": 1,
    "salvamentos": 3,
    "compartilhamentos": 0,
    "interacoes": 21,
-   "taxa_engajamento": 123.5,
+   "taxa_engajamento": 116.7,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "A crise febril é uma situação que gera ansiedade e insegurança nas mamães e papais.\n\nPossui um excelente prognóstico e evolução benigna. O maior risco para essas crianças é a recorrência.\n\nA primeira conduta ao final da crise é avaliar e identificar o processo infeccioso que está causando a febre.\n\nEmbora os antitérmicos possam melhorar o conforto da criança, eles não atuam na prevenção de crises subsequentes.\n\nO uso de medicação para prevenção de novas crises deve ser individualizado, uma vez que essas medicações possuem potenciais efeitos colaterais.\n\nFicou alguma dúvida? Pode me perguntar nos comentários!\n\n#crisefebril #convulsaofebril #bebes #crianças #pediatra"
@@ -5174,14 +5230,14 @@
    "tipo_instagram": "REELS",
    "titulo": "Não normalize o atraso na fala. Não fique esperando a sua criança falar “no tempo dela”. Se você achar que ela tem um at",
    "link": "https://www.instagram.com/reel/ClxGDjRrZVA/",
-   "alcance": 6,
+   "alcance": 7,
    "visualizacoes": 627,
    "curtidas": 15,
    "comentarios": 0,
    "salvamentos": 1,
    "compartilhamentos": 0,
    "interacoes": 16,
-   "taxa_engajamento": 266.7,
+   "taxa_engajamento": 228.6,
    "reels_tempo_medio_assistido": 8547,
    "reels_taxa_pulo": 0.011,
    "legenda": "Não normalize o atraso na fala. Não fique esperando a sua criança falar “no tempo dela”. Se você achar que ela tem um atraso, marque já uma avaliação com uma pediatra e uma fonoaudióloga!\n\n#atrasonafala #bebes #crianças #desenvolvimentoinfantil #pediatra"
@@ -5194,14 +5250,14 @@
    "tipo_instagram": "REELS",
    "titulo": "Como estão sendo os saltos por aí? Conta pra mim nos comentários!",
    "link": "https://www.instagram.com/reel/CllrdBLp4-E/",
-   "alcance": 11,
+   "alcance": 12,
    "visualizacoes": 10830,
    "curtidas": 246,
    "comentarios": 7,
    "salvamentos": 16,
    "compartilhamentos": 0,
    "interacoes": 269,
-   "taxa_engajamento": 2445.5,
+   "taxa_engajamento": 2241.7,
    "reels_tempo_medio_assistido": 12809,
    "reels_taxa_pulo": 0.001,
    "legenda": "Como estão sendo os saltos por aí? Conta pra mim nos comentários!\n\n#saltosdedesenvolvimento #bebes #pediatra #desenvolvimentoinfantil"
@@ -5214,15 +5270,15 @@
    "tipo_instagram": "REELS",
    "titulo": "Você sabia que existe a consulta domiciliar?",
    "link": "https://www.instagram.com/reel/ClfECrjPPKN/",
-   "alcance": 63,
-   "visualizacoes": 607,
+   "alcance": 64,
+   "visualizacoes": 608,
    "curtidas": 17,
    "comentarios": 2,
    "salvamentos": 1,
    "compartilhamentos": 0,
    "interacoes": 20,
-   "taxa_engajamento": 31.7,
-   "reels_tempo_medio_assistido": 9270,
+   "taxa_engajamento": 31.2,
+   "reels_tempo_medio_assistido": 9288,
    "reels_taxa_pulo": 0.038,
    "legenda": "Você sabia que existe a consulta domiciliar?\n\nBenefícios:\n. Evita a espera em ambientes cheios;\n. Mantém a criança no seu ambiente e rotina;\n. Menos estresse para a criança;\n. Maior comodidade para toda a família.\n\nGostaria de agendar uma consulta domiciliar para seu filho? Basta me chamar no WhatsApp!\n\n#pediatriacomamor #pediatraadomicilio #consultadomiciliar #consultadomiciliarpediatrica #pediatra"
   },
@@ -5234,14 +5290,14 @@
    "tipo_instagram": "IMAGE",
    "titulo": "❄️ Como congelar?",
    "link": "https://www.instagram.com/p/ClUBCA6r7rx/",
-   "alcance": 13,
+   "alcance": 14,
    "visualizacoes": 0,
    "curtidas": 16,
    "comentarios": 0,
    "salvamentos": 6,
    "compartilhamentos": 0,
    "interacoes": 22,
-   "taxa_engajamento": 169.2,
+   "taxa_engajamento": 157.1,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "❄️ Como congelar?\n\nO leite materno pode ser mantido na geladeira por 12 horas ou no congelador/freezer por 15 dias.\n⁠\n⁠Após fazer a ordenha do seu leite, armazene preferencialmente em saquinhos com fecho hermético próprios para guardar leite (como os da foto) ou em frascos de vidro com tampa. Deixe um espaço de dois dedos antes da boca do frasco, pois o leite se expande ao congelar.⁠\n⁠\n🔥 Como descongelar?⁠\n⁠\n⁠O leite deve ser aquecido em banho-maria com o fogo já desligado. Aqueça a água até começarem a formar bolhinhas. Coloque o frasco fechado dentro do recipiente com a água quente. Agite de vez em quando para descongelar completamente.⁠\n⁠\n⁠🚨 Atenção! Não descongele em temperatura ambiente, ou esquente diretamente no fogão ou micro-ondas e nem use o leite em receitas que vão ao forno.⁠\n⁠\n💕 Gostou das dicas? Marque aqui uma mamãe que também vai gostar!"
@@ -5254,14 +5310,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Porque devemos esperar os 6 meses de idade para iniciar a introdução alimentar?",
    "link": "https://www.instagram.com/p/ClB_03_PfTk/",
-   "alcance": 9,
+   "alcance": 10,
    "visualizacoes": 0,
    "curtidas": 17,
    "comentarios": 0,
    "salvamentos": 2,
    "compartilhamentos": 0,
    "interacoes": 19,
-   "taxa_engajamento": 211.1,
+   "taxa_engajamento": 190.0,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Porque devemos esperar os 6 meses de idade para iniciar a introdução alimentar?\n\nA partir dos seis meses o bebê:\n. Sustenta a cabeça e tronco;\n. Senta-se sozinho ou com o mínimo de apoio;\n. Perde o reflexo de esticar a língua para mamar (protrusão da língua), o que faria com que ele empurrasse a comida para fora da boca;\n. Passa a ser mais curioso;\n. Abre a boca mais facilmente para provar os alimentos;\n. Apresenta enzimas intestinais mais eficazes para digerir novos alimentos;\n. Apresenta flora intestinal já estabelecida, o que reduz o risco de infecções;\n. Apresenta menor risco de desenvolver alergia alimentar, pois o sistema imunológico já está pronto para entrar em contato com novas proteínas.\n\nEntão tenha paciência e aguarde o tempo certo do seu bebê!"
@@ -5274,14 +5330,14 @@
    "tipo_instagram": "IMAGE",
    "titulo": "A cólica do lactente é a causa de desespero de muitas mamães e papais. É muito difícil ver o seu filho chorar e não pode",
    "link": "https://www.instagram.com/p/CktlJ10Otk2/",
-   "alcance": 7,
+   "alcance": 8,
    "visualizacoes": 0,
    "curtidas": 14,
    "comentarios": 2,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 16,
-   "taxa_engajamento": 228.6,
+   "taxa_engajamento": 200.0,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "A cólica do lactente é a causa de desespero de muitas mamães e papais. É muito difícil ver o seu filho chorar e não poder resolver o problema!\n\nA cólica do bebê é causada pela imaturidade intestinal. Ou seja, é o intestino do bebê que ainda está se adaptando.\n\nPodemos instituir medidas para diminuir o choro e deixar o bebê mais confortável:\n. Pegar o bebê no colo (contato direto da barriga do bebê com a barriga do cuidador); \n. Enrolar o bebê em uma manta ou cobertor;\n. Flexionar as coxas do bebê sobre a barriga;\n. Dar um banho morno;\n. Reduzir estímulos para o bebê (evitar locais com muito barulho ou excesso de pessoas);\n. Procurar um ambiente tranquilo, podendo ser usada música ambiente suave; \n. Não utilizar chás, trocar marcas de leite ou usar medicamentos sem a orientação do Pediatra; \n\nA boa noticia é que na maioria dos casos as cólicas desaparecem após os 3 meses de vida. \n\nEntão tenha calma, pois isso vai passar!\n\n#colicalactente #pediatrabh #pediatralagoasanta"
@@ -6319,7 +6375,7 @@
    "story_hora": "18h",
    "aprovacao_post": "Aprovado",
    "aprovacao_story": "Aprovado",
-   "situacao": "Agendado"
+   "situacao": "Publicado"
   },
   {
    "id": "2026-12-02-reels-17-tosse",
@@ -6375,9 +6431,9 @@
   }
  ],
  "resumo_programacao": {
-  "agendados": 5,
+  "agendados": 4,
   "aguardando_aprovacao": 0,
   "sem_conteudo": 0,
-  "publicados": 40
+  "publicados": 41
  }
 }
