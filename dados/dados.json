@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-04T06:05:08-03:00",
- "atualizado_em_texto": "04/12/26 06:05",
+ "atualizado_em": "2026-12-05T06:05:24-03:00",
+ "atualizado_em_texto": "05/12/26 06:05",
  "perfil": {
   "usuario": "pediatraflavia",
   "seguidores": 1328,
-  "publicacoes": 123
+  "publicacoes": 124
  },
  "resumo_30d": {
-  "alcance": 1453,
-  "visualizacoes": 2921,
+  "alcance": 1437,
+  "visualizacoes": 2899,
   "contas_engajadas": 131,
-  "alcance_seguidores": 912,
-  "alcance_nao_seguidores": 543,
+  "alcance_seguidores": 900,
+  "alcance_nao_seguidores": 539,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 2841,
-  "visualizacoes": 6162,
-  "contas_engajadas": 236,
-  "alcance_seguidores": 1844,
+  "alcance": 2860,
+  "visualizacoes": 6199,
+  "contas_engajadas": 239,
+  "alcance_seguidores": 1863,
   "alcance_nao_seguidores": 999,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 2939,
-  "visualizacoes": 6606,
-  "contas_engajadas": 240,
-  "alcance_seguidores": 1910,
-  "alcance_nao_seguidores": 1032,
+  "alcance": 2960,
+  "visualizacoes": 6654,
+  "contas_engajadas": 243,
+  "alcance_seguidores": 1929,
+  "alcance_nao_seguidores": 1034,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-08",
-   "alcance": 0,
-   "visualizacoes": 0,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 0,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-09",
    "alcance": 2,
@@ -1644,10 +1635,19 @@
   },
   {
    "data": "2026-12-04",
-   "alcance": 1,
-   "visualizacoes": 3,
+   "alcance": 22,
+   "visualizacoes": 51,
+   "contas_engajadas": 3,
+   "alcance_seguidores": 20,
+   "alcance_nao_seguidores": 2,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-05",
+   "alcance": 0,
+   "visualizacoes": 0,
    "contas_engajadas": 0,
-   "alcance_seguidores": 1,
+   "alcance_seguidores": 0,
    "alcance_nao_seguidores": 0,
    "cliques_link_perfil": 0
   }
@@ -1656,12 +1656,12 @@
   {
    "cidade": "Belo Horizonte",
    "estado": "Minas Gerais",
-   "seguidores": 441
+   "seguidores": 446
   },
   {
    "cidade": "Montes Claros",
    "estado": "Minas Gerais",
-   "seguidores": 93
+   "seguidores": 89
   },
   {
    "cidade": "Vespasiano",
@@ -1671,7 +1671,7 @@
   {
    "cidade": "Contagem",
    "estado": "Minas Gerais",
-   "seguidores": 51
+   "seguidores": 49
   },
   {
    "cidade": "Lagoa Santa",
@@ -1691,7 +1691,7 @@
   {
    "cidade": "Ribeirão das Neves",
    "estado": "Minas Gerais",
-   "seguidores": 23
+   "seguidores": 21
   },
   {
    "cidade": "Pará",
@@ -1739,13 +1739,13 @@
    "seguidores": 8
   },
   {
-   "cidade": "Fortaleza",
-   "estado": "Ceará",
+   "cidade": "Goiânia",
+   "estado": "Goiás",
    "seguidores": 8
   },
   {
-   "cidade": "Goiânia",
-   "estado": "Goiás",
+   "cidade": "Fortaleza",
+   "estado": "Ceará",
    "seguidores": 8
   },
   {
@@ -1819,6 +1819,11 @@
    "seguidores": 3
   },
   {
+   "cidade": "Capitão Enéas",
+   "estado": "Minas Gerais",
+   "seguidores": 3
+  },
+  {
    "cidade": "São João del Rei",
    "estado": "Minas Gerais",
    "seguidores": 3
@@ -1869,13 +1874,8 @@
    "seguidores": 3
   },
   {
-   "cidade": "Cabo Frio",
-   "estado": "Rio de Janeiro",
-   "seguidores": 2
-  },
-  {
-   "cidade": "Manaus",
-   "estado": "Amazonas",
+   "cidade": "Taiobeiras",
+   "estado": "Minas Gerais",
    "seguidores": 2
   }
  ],
@@ -1893,12 +1893,12 @@
   {
    "genero": "Feminino",
    "faixa_etaria": "25-34",
-   "seguidores": 142
+   "seguidores": 143
   },
   {
    "genero": "Feminino",
    "faixa_etaria": "35-44",
-   "seguidores": 385
+   "seguidores": 384
   },
   {
    "genero": "Feminino",
@@ -1923,7 +1923,7 @@
   {
    "genero": "Masculino",
    "faixa_etaria": "25-34",
-   "seguidores": 32
+   "seguidores": 31
   },
   {
    "genero": "Masculino",
@@ -1996,7 +1996,7 @@
   },
   {
    "faixa_etaria": "35-44",
-   "seguidores": 551
+   "seguidores": 550
   },
   {
    "faixa_etaria": "45-54",
@@ -2018,7 +2018,7 @@
   },
   {
    "genero": "Masculino",
-   "seguidores": 202
+   "seguidores": 201
   },
   {
    "genero": "Não informado",
@@ -2208,6 +2208,10 @@
   },
   {
    "data": "2026-12-04",
+   "seguidores": 1328
+  },
+  {
+   "data": "2026-12-05",
    "seguidores": 1328
   }
  ],
@@ -2523,6 +2527,10 @@
   {
    "data": "2026-12-03",
    "novos": 0
+  },
+  {
+   "data": "2026-12-04",
+   "novos": 0
   }
  ],
  "crescimento_seguidores": {
@@ -2535,7 +2543,7 @@
    "seguidores_inicio": 1323,
    "variacao": 5,
    "variacao_pct": 0.38,
-   "dias_com_total": 27,
+   "dias_com_total": 28,
    "periodo_completo": true,
    "deixaram_de_seguir_estimado": 11,
    "serie": [
@@ -2646,6 +2654,10 @@
     {
      "data": "2026-12-04",
      "seguidores": 1328
+    },
+    {
+     "data": "2026-12-05",
+     "seguidores": 1328
     }
    ]
   },
@@ -2653,12 +2665,12 @@
    "horizonte_dias": 90,
    "seguidores_atual": 1328,
    "novos_seguidores": 33,
-   "dias_com_novos": 78,
+   "dias_com_novos": 79,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 3,
    "variacao_pct": 0.23,
-   "dias_com_total": 46,
+   "dias_com_total": 47,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 21,
    "serie": [
@@ -2844,6 +2856,10 @@
     },
     {
      "data": "2026-12-04",
+     "seguidores": 1328
+    },
+    {
+     "data": "2026-12-05",
      "seguidores": 1328
     }
    ]
@@ -2852,12 +2868,12 @@
    "horizonte_dias": 180,
    "seguidores_atual": 1328,
    "novos_seguidores": 33,
-   "dias_com_novos": 78,
+   "dias_com_novos": 79,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 3,
    "variacao_pct": 0.23,
-   "dias_com_total": 46,
+   "dias_com_total": 47,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 21,
    "serie": [
@@ -3044,11 +3060,25 @@
     {
      "data": "2026-12-04",
      "seguidores": 1328
+    },
+    {
+     "data": "2026-12-05",
+     "seguidores": 1328
     }
    ]
   }
  },
  "stories": [
+  {
+   "id": "17948703903376235",
+   "data": "2026-12-04",
+   "data_hora": "04/12/26 18:03",
+   "alcance": 6,
+   "visualizacoes": 6,
+   "respostas": 0,
+   "interacoes": 0,
+   "data_hora_iso": "2026-12-04T18:03:44-03:00"
+  },
   {
    "id": "18129203968937076",
    "data": "2026-12-03",
@@ -3474,15 +3504,15 @@
  "por_formato": [
   {
    "formato": "Reels",
-   "posts": 34,
-   "alcance_medio": 60,
-   "taxa_engajamento": 31.3
+   "posts": 35,
+   "alcance_medio": 59,
+   "taxa_engajamento": 31.2
   },
   {
    "formato": "Carrossel",
    "posts": 42,
    "alcance_medio": 36,
-   "taxa_engajamento": 29.3
+   "taxa_engajamento": 29.4
   },
   {
    "formato": "Imagem",
@@ -3680,20 +3710,40 @@
    "tipo_instagram": "REELS",
    "titulo": "Prazer, eu sou a Dra. Flávia! 👋🩺",
    "link": "https://www.instagram.com/reel/DgDuf55h4Ck/",
-   "alcance": 115,
-   "visualizacoes": 176,
+   "alcance": 116,
+   "visualizacoes": 177,
    "curtidas": 24,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 25,
-   "taxa_engajamento": 21.7,
-   "reels_tempo_medio_assistido": 8101,
-   "reels_taxa_pulo": 0.491,
+   "taxa_engajamento": 21.6,
+   "reels_tempo_medio_assistido": 8056,
+   "reels_taxa_pulo": 0.496,
    "legenda": "Prazer, eu sou a Dra. Flávia! 👋🩺\n\nSou pediatra e atendo bebês e crianças no conforto da sua casa, em BH, Lagoa Santa e região. Sem trânsito, sem sala de espera e com o seu filho tranquilo no ambiente dele.\n\nAqui no perfil você encontra:\n✔️ dicas de saúde e cuidados do dia a dia\n✔️ mitos e verdades sobre a infância\n✔️ sinais de alerta: quando procurar o pediatra\n\nMe conta nos comentários: qual assunto você quer ver por aqui? 👇\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Agende sua consulta em casa pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #maedeprimeiraviagem #maternidade #dicasdepediatra"
   }
  ],
  "posts": [
+  {
+   "id": "18140659546660676",
+   "data": "2026-12-04",
+   "data_hora": "04/12/26 18:03",
+   "formato": "Reels",
+   "tipo_instagram": "REELS",
+   "titulo": "Febre: como medir a temperatura do jeito certo? 🌡️",
+   "link": "https://www.instagram.com/reel/Dgin_cfqolj/",
+   "alcance": 12,
+   "visualizacoes": 17,
+   "curtidas": 1,
+   "comentarios": 0,
+   "salvamentos": 0,
+   "compartilhamentos": 0,
+   "interacoes": 1,
+   "taxa_engajamento": 8.3,
+   "reels_tempo_medio_assistido": 4915,
+   "reels_taxa_pulo": 0.833,
+   "legenda": "Febre: como medir a temperatura do jeito certo? 🌡️\n\nUse termômetro digital (nada de mercúrio). Mão na testa não é confiável!\n\nPasso a passo:\n✔️ seque a axila\n✔️ mantenha o braço junto ao corpo até o termômetro apitar\n✔️ não meça logo depois do banho ou com a criança muito agasalhada\n\nÉ febre quando a temperatura na axila chega a 37,8 °C ou mais.\n\n⚠️ Procure atendimento se for um bebê com menos de 3 meses com febre, se a febre durar mais de 3 dias ou se a criança estiver abatida, mesmo sem febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #febre #termometro #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
+  },
   {
    "id": "17946429666387702",
    "data": "2026-12-03",
@@ -3702,14 +3752,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Doença mãos-pés-boca: sinais e cuidados ✋🦶👄",
    "link": "https://www.instagram.com/p/DggDQoqkQmX/",
-   "alcance": 11,
-   "visualizacoes": 29,
-   "curtidas": 0,
+   "alcance": 16,
+   "visualizacoes": 45,
+   "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 0,
-   "taxa_engajamento": 0.0,
+   "interacoes": 3,
+   "taxa_engajamento": 18.8,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Doença mãos-pés-boca: sinais e cuidados ✋🦶👄\n\nÉ uma virose comum em crianças pequenas, principalmente em creches. Passa por contato, saliva, secreções e fezes.\n\nSinais:\n✔️ febre e mal-estar\n✔️ aftas na boca, que doem para comer\n✔️ bolinhas nas mãos, nos pés e no bumbum\n\nCuidados: alimentos frios e pastosos, muita hidratação e mãos bem lavadas, inclusive depois de trocar fraldas. A volta à creche deve ser combinada com o pediatra.\n\n⚠️ Procure o pediatra se a criança não conseguir beber, fizer pouco xixi, tiver febre por mais de 3 dias ou estiver muito sonolenta ou irritada.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maospesboca #virose #creche #saudeinfantil #maternidade #dicasdepediatra"
@@ -3922,16 +3972,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Prazer, eu sou a Dra. Flávia! 👋🩺",
    "link": "https://www.instagram.com/reel/DgDuf55h4Ck/",
-   "alcance": 115,
-   "visualizacoes": 176,
+   "alcance": 116,
+   "visualizacoes": 177,
    "curtidas": 24,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 25,
-   "taxa_engajamento": 21.7,
-   "reels_tempo_medio_assistido": 8101,
-   "reels_taxa_pulo": 0.491,
+   "taxa_engajamento": 21.6,
+   "reels_tempo_medio_assistido": 8056,
+   "reels_taxa_pulo": 0.496,
    "legenda": "Prazer, eu sou a Dra. Flávia! 👋🩺\n\nSou pediatra e atendo bebês e crianças no conforto da sua casa, em BH, Lagoa Santa e região. Sem trânsito, sem sala de espera e com o seu filho tranquilo no ambiente dele.\n\nAqui no perfil você encontra:\n✔️ dicas de saúde e cuidados do dia a dia\n✔️ mitos e verdades sobre a infância\n✔️ sinais de alerta: quando procurar o pediatra\n\nMe conta nos comentários: qual assunto você quer ver por aqui? 👇\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Agende sua consulta em casa pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -3982,16 +4032,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Dor de ouvido à noite? 👂 Pode ser otite!",
    "link": "https://www.instagram.com/reel/Df8AMUoONMz/",
-   "alcance": 26,
-   "visualizacoes": 32,
+   "alcance": 27,
+   "visualizacoes": 33,
    "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 11.5,
-   "reels_tempo_medio_assistido": 5363,
-   "reels_taxa_pulo": 0.741,
+   "taxa_engajamento": 11.1,
+   "reels_tempo_medio_assistido": 5792,
+   "reels_taxa_pulo": 0.714,
    "legenda": "Dor de ouvido à noite? 👂 Pode ser otite!\n\nA otite média costuma aparecer depois de um resfriado: a secreção fica presa atrás do tímpano. Quando a criança deita, a pressão aumenta e a dor piora, por isso ela acorda chorando.\n\nSinais comuns:\n✔️ mão na orelha ou puxa a orelha\n✔️ choro e irritação, principalmente ao deitar\n✔️ febre\n✔️ bebê que recusa mamar, porque sugar dói\n\nEnquanto isso: analgésico na dose orientada pelo pediatra e cabeceira um pouco mais alta. Nada de cotonete, óleo ou gotas caseiras no ouvido.\n\nE nem toda otite precisa de antibiótico! Muitas melhoram sozinhas. Quem decide é o pediatra, examinando o ouvido.\n\n⚠️ Procure o pediatra se for um bebê com menos de 6 meses, se a dor ou a febre não melhorarem em 48 horas, se sair secreção do ouvido ou se houver inchaço atrás da orelha.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #otite #dordeouvido #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -6506,7 +6556,7 @@
    "story_hora": "18h",
    "aprovacao_post": "Aprovado",
    "aprovacao_story": "Aprovado",
-   "situacao": "Agendado"
+   "situacao": "Publicado"
   },
   {
    "id": "2026-12-05-festas-engasgo",
@@ -6523,9 +6573,9 @@
   }
  ],
  "resumo_programacao": {
-  "agendados": 2,
+  "agendados": 1,
   "aguardando_aprovacao": 0,
   "sem_conteudo": 0,
-  "publicados": 43
+  "publicados": 44
  }
 }
