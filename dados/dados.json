@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-05T06:05:24-03:00",
- "atualizado_em_texto": "05/12/26 06:05",
+ "atualizado_em": "2026-12-06T06:05:15-03:00",
+ "atualizado_em_texto": "06/12/26 06:05",
  "perfil": {
   "usuario": "pediatraflavia",
   "seguidores": 1328,
-  "publicacoes": 124
+  "publicacoes": 126
  },
  "resumo_30d": {
-  "alcance": 1437,
-  "visualizacoes": 2899,
-  "contas_engajadas": 131,
-  "alcance_seguidores": 900,
-  "alcance_nao_seguidores": 539,
+  "alcance": 1520,
+  "visualizacoes": 2972,
+  "contas_engajadas": 128,
+  "alcance_seguidores": 885,
+  "alcance_nao_seguidores": 637,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 2860,
-  "visualizacoes": 6199,
+  "alcance": 2983,
+  "visualizacoes": 6339,
   "contas_engajadas": 239,
-  "alcance_seguidores": 1863,
-  "alcance_nao_seguidores": 999,
+  "alcance_seguidores": 1882,
+  "alcance_nao_seguidores": 1103,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 2960,
-  "visualizacoes": 6654,
+  "alcance": 3081,
+  "visualizacoes": 6764,
   "contas_engajadas": 243,
-  "alcance_seguidores": 1929,
-  "alcance_nao_seguidores": 1034,
+  "alcance_seguidores": 1948,
+  "alcance_nao_seguidores": 1136,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-09",
-   "alcance": 2,
-   "visualizacoes": 30,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 2,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-10",
    "alcance": 0,
@@ -1644,6 +1635,15 @@
   },
   {
    "data": "2026-12-05",
+   "alcance": 123,
+   "visualizacoes": 140,
+   "contas_engajadas": 0,
+   "alcance_seguidores": 19,
+   "alcance_nao_seguidores": 104,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-06",
    "alcance": 0,
    "visualizacoes": 0,
    "contas_engajadas": 0,
@@ -1656,7 +1656,7 @@
   {
    "cidade": "Belo Horizonte",
    "estado": "Minas Gerais",
-   "seguidores": 446
+   "seguidores": 443
   },
   {
    "cidade": "Montes Claros",
@@ -1671,7 +1671,7 @@
   {
    "cidade": "Contagem",
    "estado": "Minas Gerais",
-   "seguidores": 49
+   "seguidores": 50
   },
   {
    "cidade": "Lagoa Santa",
@@ -1681,17 +1681,17 @@
   {
    "cidade": "Cordeiro",
    "estado": "Rio de Janeiro",
-   "seguidores": 39
+   "seguidores": 38
   },
   {
    "cidade": "São Paulo",
    "estado": "São Paulo",
-   "seguidores": 35
+   "seguidores": 37
   },
   {
    "cidade": "Ribeirão das Neves",
    "estado": "Minas Gerais",
-   "seguidores": 21
+   "seguidores": 22
   },
   {
    "cidade": "Pará",
@@ -1701,7 +1701,7 @@
   {
    "cidade": "Nova Lima",
    "estado": "Minas Gerais",
-   "seguidores": 17
+   "seguidores": 18
   },
   {
    "cidade": "Betim",
@@ -1749,6 +1749,11 @@
    "seguidores": 8
   },
   {
+   "cidade": "Cantagalo",
+   "estado": "Rio de Janeiro",
+   "seguidores": 7
+  },
+  {
    "cidade": "Uberlândia",
    "estado": "Minas Gerais",
    "seguidores": 6
@@ -1756,11 +1761,6 @@
   {
    "cidade": "Sete Lagoas",
    "estado": "Minas Gerais",
-   "seguidores": 6
-  },
-  {
-   "cidade": "Cantagalo",
-   "estado": "Rio de Janeiro",
    "seguidores": 6
   },
   {
@@ -1874,7 +1874,7 @@
    "seguidores": 3
   },
   {
-   "cidade": "Taiobeiras",
+   "cidade": "Patos de Minas",
    "estado": "Minas Gerais",
    "seguidores": 2
   }
@@ -1903,12 +1903,12 @@
   {
    "genero": "Feminino",
    "faixa_etaria": "45-54",
-   "seguidores": 225
+   "seguidores": 224
   },
   {
    "genero": "Feminino",
    "faixa_etaria": "55-64",
-   "seguidores": 68
+   "seguidores": 69
   },
   {
    "genero": "Feminino",
@@ -1923,7 +1923,7 @@
   {
    "genero": "Masculino",
    "faixa_etaria": "25-34",
-   "seguidores": 31
+   "seguidores": 32
   },
   {
    "genero": "Masculino",
@@ -1958,7 +1958,7 @@
   {
    "genero": "Não informado",
    "faixa_etaria": "25-34",
-   "seguidores": 62
+   "seguidores": 61
   },
   {
    "genero": "Não informado",
@@ -2000,11 +2000,11 @@
   },
   {
    "faixa_etaria": "45-54",
-   "seguidores": 322
+   "seguidores": 321
   },
   {
    "faixa_etaria": "55-64",
-   "seguidores": 90
+   "seguidores": 91
   },
   {
    "faixa_etaria": "65+",
@@ -2018,11 +2018,11 @@
   },
   {
    "genero": "Masculino",
-   "seguidores": 201
+   "seguidores": 202
   },
   {
    "genero": "Não informado",
-   "seguidores": 212
+   "seguidores": 211
   }
  ],
  "seguidores_historico": [
@@ -2212,6 +2212,10 @@
   },
   {
    "data": "2026-12-05",
+   "seguidores": 1328
+  },
+  {
+   "data": "2026-12-06",
    "seguidores": 1328
   }
  ],
@@ -2531,6 +2535,10 @@
   {
    "data": "2026-12-04",
    "novos": 0
+  },
+  {
+   "data": "2026-12-05",
+   "novos": 0
   }
  ],
  "crescimento_seguidores": {
@@ -2539,7 +2547,7 @@
    "seguidores_atual": 1328,
    "novos_seguidores": 16,
    "dias_com_novos": 30,
-   "data_inicio": "2026-11-05",
+   "data_inicio": "2026-11-06",
    "seguidores_inicio": 1323,
    "variacao": 5,
    "variacao_pct": 0.38,
@@ -2548,10 +2556,6 @@
    "deixaram_de_seguir_estimado": 11,
    "serie": [
     {
-     "data": "2026-11-05",
-     "seguidores": 1323
-    },
-    {
      "data": "2026-11-06",
      "seguidores": 1323
     },
@@ -2657,6 +2661,10 @@
     },
     {
      "data": "2026-12-05",
+     "seguidores": 1328
+    },
+    {
+     "data": "2026-12-06",
      "seguidores": 1328
     }
    ]
@@ -2665,12 +2673,12 @@
    "horizonte_dias": 90,
    "seguidores_atual": 1328,
    "novos_seguidores": 33,
-   "dias_com_novos": 79,
+   "dias_com_novos": 80,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 3,
    "variacao_pct": 0.23,
-   "dias_com_total": 47,
+   "dias_com_total": 48,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 21,
    "serie": [
@@ -2860,6 +2868,10 @@
     },
     {
      "data": "2026-12-05",
+     "seguidores": 1328
+    },
+    {
+     "data": "2026-12-06",
      "seguidores": 1328
     }
    ]
@@ -2868,12 +2880,12 @@
    "horizonte_dias": 180,
    "seguidores_atual": 1328,
    "novos_seguidores": 33,
-   "dias_com_novos": 79,
+   "dias_com_novos": 80,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 3,
    "variacao_pct": 0.23,
-   "dias_com_total": 47,
+   "dias_com_total": 48,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 21,
    "serie": [
@@ -3064,11 +3076,25 @@
     {
      "data": "2026-12-05",
      "seguidores": 1328
+    },
+    {
+     "data": "2026-12-06",
+     "seguidores": 1328
     }
    ]
   }
  },
  "stories": [
+  {
+   "id": "18116181668179388",
+   "data": "2026-12-05",
+   "data_hora": "05/12/26 18:03",
+   "alcance": 5,
+   "visualizacoes": 5,
+   "respostas": 0,
+   "interacoes": 0,
+   "data_hora_iso": "2026-12-05T18:03:33-03:00"
+  },
   {
    "id": "17948703903376235",
    "data": "2026-12-04",
@@ -3505,14 +3531,14 @@
   {
    "formato": "Reels",
    "posts": 35,
-   "alcance_medio": 59,
-   "taxa_engajamento": 31.2
+   "alcance_medio": 62,
+   "taxa_engajamento": 29.6
   },
   {
    "formato": "Carrossel",
-   "posts": 42,
+   "posts": 43,
    "alcance_medio": 36,
-   "taxa_engajamento": 29.4
+   "taxa_engajamento": 29.1
   },
   {
    "formato": "Imagem",
@@ -3703,27 +3729,47 @@
    "legenda": "Coceira que piora à noite? 😣 Pode ser escabiose (sarna)!\n\nA escabiose é causada por um ácaro minúsculo que entra na pele e provoca muita coceira. Não tem nada a ver com falta de higiene: qualquer família pode pegar. Ela passa pelo contato prolongado de pele com pele e, com menos frequência, por roupas, toalhas e roupas de cama compartilhadas.\n\nSinais comuns:\n✔️ coceira intensa, pior à noite\n✔️ bolinhas entre os dedos, nos punhos e nas axilas\n✔️ nos bebês: palmas das mãos, plantas dos pés, rosto e couro cabeludo\n\nO tratamento é feito com medicamento receitado pelo pediatra, e todos da casa tratam juntos, no mesmo dia, mesmo quem não tem coceira.\n\nEm casa: lave roupas, toalhas e lençóis com água quente ou passe a ferro, guarde em saco fechado por 7 dias o que não puder ser lavado e mantenha as unhas das crianças bem curtinhas.\n\nSem orientação, não: nada de remédio por conta própria.\n\n⚠️ A coceira pode continuar por algumas semanas depois do tratamento. Procure o pediatra se ela não melhorar ou se aparecerem novas bolinhas.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #escabiose #sarna #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
-   "id": "18113876990226522",
-   "data": "2026-11-22",
-   "data_hora": "22/11/26 18:03",
+   "id": "18140659546660676",
+   "data": "2026-12-04",
+   "data_hora": "04/12/26 18:03",
    "formato": "Reels",
    "tipo_instagram": "REELS",
-   "titulo": "Prazer, eu sou a Dra. Flávia! 👋🩺",
-   "link": "https://www.instagram.com/reel/DgDuf55h4Ck/",
-   "alcance": 116,
-   "visualizacoes": 177,
-   "curtidas": 24,
-   "comentarios": 1,
+   "titulo": "Febre: como medir a temperatura do jeito certo? 🌡️",
+   "link": "https://www.instagram.com/reel/Dgin_cfqolj/",
+   "alcance": 118,
+   "visualizacoes": 123,
+   "curtidas": 1,
+   "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 25,
-   "taxa_engajamento": 21.6,
-   "reels_tempo_medio_assistido": 8056,
-   "reels_taxa_pulo": 0.496,
-   "legenda": "Prazer, eu sou a Dra. Flávia! 👋🩺\n\nSou pediatra e atendo bebês e crianças no conforto da sua casa, em BH, Lagoa Santa e região. Sem trânsito, sem sala de espera e com o seu filho tranquilo no ambiente dele.\n\nAqui no perfil você encontra:\n✔️ dicas de saúde e cuidados do dia a dia\n✔️ mitos e verdades sobre a infância\n✔️ sinais de alerta: quando procurar o pediatra\n\nMe conta nos comentários: qual assunto você quer ver por aqui? 👇\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Agende sua consulta em casa pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #maedeprimeiraviagem #maternidade #dicasdepediatra"
+   "interacoes": 1,
+   "taxa_engajamento": 0.8,
+   "reels_tempo_medio_assistido": 1479,
+   "reels_taxa_pulo": 0.974,
+   "legenda": "Febre: como medir a temperatura do jeito certo? 🌡️\n\nUse termômetro digital (nada de mercúrio). Mão na testa não é confiável!\n\nPasso a passo:\n✔️ seque a axila\n✔️ mantenha o braço junto ao corpo até o termômetro apitar\n✔️ não meça logo depois do banho ou com a criança muito agasalhada\n\nÉ febre quando a temperatura na axila chega a 37,8 °C ou mais.\n\n⚠️ Procure atendimento se for um bebê com menos de 3 meses com febre, se a febre durar mais de 3 dias ou se a criança estiver abatida, mesmo sem febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #febre #termometro #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   }
  ],
  "posts": [
+  {
+   "id": "18103725425561441",
+   "data": "2026-12-05",
+   "data_hora": "05/12/26 18:03",
+   "formato": "Carrossel",
+   "tipo_instagram": "CAROUSEL_ALBUM",
+   "titulo": "Ceia de fim de ano: cuidado com o engasgo! 🎄",
+   "link": "https://www.instagram.com/p/DglM0M0jrsr/",
+   "alcance": 14,
+   "visualizacoes": 22,
+   "curtidas": 0,
+   "comentarios": 0,
+   "salvamentos": 0,
+   "compartilhamentos": 0,
+   "interacoes": 0,
+   "taxa_engajamento": 0.0,
+   "reels_tempo_medio_assistido": null,
+   "reels_taxa_pulo": null,
+   "legenda": "Ceia de fim de ano: cuidado com o engasgo! 🎄\n\nAlimentos de risco antes dos 4 anos:\n⚠️ uva e tomate-cereja inteiros\n⚠️ castanhas, nozes e amendoim\n⚠️ pipoca e balas duras\n⚠️ salsicha em rodelas\n\nComo oferecer:\n✔️ corte uva e salsicha no comprido, em pedaços pequenos\n✔️ criança sentada, sem correr comendo\n✔️ sempre com um adulto por perto\n\nNa festa, deixe os petiscos longe do alcance dos pequenos. Engasgo grave? Ligue 192 e faça a manobra certa para a idade (veja o nosso Reels sobre engasgo no perfil).\n\n📌 Salve e envie para quem vai estar na ceia com as crianças!\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #engasgo #natal #segurancainfantil #festasdefimdeano #maternidade #dicasdepediatra"
+  },
   {
    "id": "18140659546660676",
    "data": "2026-12-04",
@@ -3732,16 +3778,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Febre: como medir a temperatura do jeito certo? 🌡️",
    "link": "https://www.instagram.com/reel/Dgin_cfqolj/",
-   "alcance": 12,
-   "visualizacoes": 17,
+   "alcance": 118,
+   "visualizacoes": 123,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
-   "taxa_engajamento": 8.3,
-   "reels_tempo_medio_assistido": 4915,
-   "reels_taxa_pulo": 0.833,
+   "taxa_engajamento": 0.8,
+   "reels_tempo_medio_assistido": 1479,
+   "reels_taxa_pulo": 0.974,
    "legenda": "Febre: como medir a temperatura do jeito certo? 🌡️\n\nUse termômetro digital (nada de mercúrio). Mão na testa não é confiável!\n\nPasso a passo:\n✔️ seque a axila\n✔️ mantenha o braço junto ao corpo até o termômetro apitar\n✔️ não meça logo depois do banho ou com a criança muito agasalhada\n\nÉ febre quando a temperatura na axila chega a 37,8 °C ou mais.\n\n⚠️ Procure atendimento se for um bebê com menos de 3 meses com febre, se a febre durar mais de 3 dias ou se a criança estiver abatida, mesmo sem febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #febre #termometro #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -3752,14 +3798,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Doença mãos-pés-boca: sinais e cuidados ✋🦶👄",
    "link": "https://www.instagram.com/p/DggDQoqkQmX/",
-   "alcance": 16,
-   "visualizacoes": 45,
+   "alcance": 17,
+   "visualizacoes": 47,
    "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 18.8,
+   "taxa_engajamento": 17.6,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Doença mãos-pés-boca: sinais e cuidados ✋🦶👄\n\nÉ uma virose comum em crianças pequenas, principalmente em creches. Passa por contato, saliva, secreções e fezes.\n\nSinais:\n✔️ febre e mal-estar\n✔️ aftas na boca, que doem para comer\n✔️ bolinhas nas mãos, nos pés e no bumbum\n\nCuidados: alimentos frios e pastosos, muita hidratação e mãos bem lavadas, inclusive depois de trocar fraldas. A volta à creche deve ser combinada com o pediatra.\n\n⚠️ Procure o pediatra se a criança não conseguir beber, fizer pouco xixi, tiver febre por mais de 3 dias ou estiver muito sonolenta ou irritada.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maospesboca #virose #creche #saudeinfantil #maternidade #dicasdepediatra"
@@ -3772,16 +3818,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Tosse na criança: quando se preocupar? 😷",
    "link": "https://www.instagram.com/reel/DgdegBwOK-S/",
-   "alcance": 14,
-   "visualizacoes": 16,
+   "alcance": 15,
+   "visualizacoes": 17,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
-   "taxa_engajamento": 7.1,
-   "reels_tempo_medio_assistido": 3906,
-   "reels_taxa_pulo": 0.857,
+   "taxa_engajamento": 6.7,
+   "reels_tempo_medio_assistido": 3721,
+   "reels_taxa_pulo": 0.867,
    "legenda": "Tosse na criança: quando se preocupar? 😷\n\nA tosse é uma defesa do corpo: ajuda a limpar as vias respiratórias. Depois de um resfriado, ela pode durar de 2 a 3 semanas.\n\nO que ajuda:\n✔️ lavagem nasal com soro\n✔️ muita água ao longo do dia\n✔️ mel, só depois de 1 ano\n✔️ xarope para tosse, só com orientação\n\n🚨 Procure atendimento se houver respiração rápida, costelas afundando ao respirar, lábios arroxeados, chiado no peito, febre por mais de 3 dias ou se for um bebê com menos de 3 meses.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #tosse #resfriado #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -3852,14 +3898,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Banho depois de comer dá congestão? 🛁 MITO!",
    "link": "https://www.instagram.com/p/DgTLS4IkRY-/",
-   "alcance": 24,
-   "visualizacoes": 59,
+   "alcance": 25,
+   "visualizacoes": 60,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 8.3,
+   "taxa_engajamento": 8.0,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Banho depois de comer dá congestão? 🛁 MITO!\n\nNão existe \"congestão\" causada por banho depois de comer. A criança pode tomar banho e entrar na piscina sem precisar esperar horas.\n\nMas atenção: depois de uma refeição pesada, nadar forte pode dar desconforto. Na dúvida, prefira brincadeiras mais calmas logo após comer.\n\nO que importa de verdade na água:\n✔️ um adulto olhando o tempo todo, sem celular\n✔️ colete adequado: boia não é babá\n✔️ protetor solar, chapéu e muita água\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #mitoouverdade #piscina #segurancanaagua #verao #maternidade #dicasdepediatra"
@@ -6569,13 +6615,13 @@
    "story_hora": "18h",
    "aprovacao_post": "Aprovado",
    "aprovacao_story": "Aprovado",
-   "situacao": "Agendado"
+   "situacao": "Publicado"
   }
  ],
  "resumo_programacao": {
-  "agendados": 1,
+  "agendados": 0,
   "aguardando_aprovacao": 0,
   "sem_conteudo": 0,
-  "publicados": 44
+  "publicados": 45
  }
 }
