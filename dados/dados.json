@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-06T06:05:15-03:00",
- "atualizado_em_texto": "06/12/26 06:05",
+ "atualizado_em": "2026-12-07T06:06:18-03:00",
+ "atualizado_em_texto": "07/12/26 06:06",
  "perfil": {
   "usuario": "pediatraflavia",
   "seguidores": 1328,
   "publicacoes": 126
  },
  "resumo_30d": {
-  "alcance": 1520,
-  "visualizacoes": 2972,
-  "contas_engajadas": 128,
-  "alcance_seguidores": 885,
-  "alcance_nao_seguidores": 637,
+  "alcance": 1385,
+  "visualizacoes": 2812,
+  "contas_engajadas": 127,
+  "alcance_seguidores": 864,
+  "alcance_nao_seguidores": 523,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 2983,
-  "visualizacoes": 6339,
-  "contas_engajadas": 239,
-  "alcance_seguidores": 1882,
-  "alcance_nao_seguidores": 1103,
+  "alcance": 2999,
+  "visualizacoes": 6375,
+  "contas_engajadas": 240,
+  "alcance_seguidores": 1893,
+  "alcance_nao_seguidores": 1108,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 3081,
-  "visualizacoes": 6764,
-  "contas_engajadas": 243,
-  "alcance_seguidores": 1948,
-  "alcance_nao_seguidores": 1136,
+  "alcance": 3097,
+  "visualizacoes": 6800,
+  "contas_engajadas": 244,
+  "alcance_seguidores": 1959,
+  "alcance_nao_seguidores": 1141,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-10",
-   "alcance": 0,
-   "visualizacoes": 0,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 0,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-11",
    "alcance": 0,
@@ -1635,15 +1626,24 @@
   },
   {
    "data": "2026-12-05",
-   "alcance": 123,
-   "visualizacoes": 140,
+   "alcance": 125,
+   "visualizacoes": 141,
    "contas_engajadas": 0,
    "alcance_seguidores": 19,
-   "alcance_nao_seguidores": 104,
+   "alcance_nao_seguidores": 106,
    "cliques_link_perfil": 0
   },
   {
    "data": "2026-12-06",
+   "alcance": 14,
+   "visualizacoes": 35,
+   "contas_engajadas": 1,
+   "alcance_seguidores": 11,
+   "alcance_nao_seguidores": 3,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-07",
    "alcance": 0,
    "visualizacoes": 0,
    "contas_engajadas": 0,
@@ -1874,8 +1874,8 @@
    "seguidores": 3
   },
   {
-   "cidade": "Patos de Minas",
-   "estado": "Minas Gerais",
+   "cidade": "Guarulhos",
+   "estado": "São Paulo",
    "seguidores": 2
   }
  ],
@@ -1923,17 +1923,17 @@
   {
    "genero": "Masculino",
    "faixa_etaria": "25-34",
-   "seguidores": 32
+   "seguidores": 34
   },
   {
    "genero": "Masculino",
    "faixa_etaria": "35-44",
-   "seguidores": 80
+   "seguidores": 79
   },
   {
    "genero": "Masculino",
    "faixa_etaria": "45-54",
-   "seguidores": 61
+   "seguidores": 60
   },
   {
    "genero": "Masculino",
@@ -1992,15 +1992,15 @@
   },
   {
    "faixa_etaria": "25-34",
-   "seguidores": 236
+   "seguidores": 238
   },
   {
    "faixa_etaria": "35-44",
-   "seguidores": 550
+   "seguidores": 549
   },
   {
    "faixa_etaria": "45-54",
-   "seguidores": 321
+   "seguidores": 320
   },
   {
    "faixa_etaria": "55-64",
@@ -2216,6 +2216,10 @@
   },
   {
    "data": "2026-12-06",
+   "seguidores": 1328
+  },
+  {
+   "data": "2026-12-07",
    "seguidores": 1328
   }
  ],
@@ -2539,6 +2543,10 @@
   {
    "data": "2026-12-05",
    "novos": 0
+  },
+  {
+   "data": "2026-12-06",
+   "novos": 0
   }
  ],
  "crescimento_seguidores": {
@@ -2547,18 +2555,14 @@
    "seguidores_atual": 1328,
    "novos_seguidores": 16,
    "dias_com_novos": 30,
-   "data_inicio": "2026-11-06",
-   "seguidores_inicio": 1323,
-   "variacao": 5,
-   "variacao_pct": 0.38,
+   "data_inicio": "2026-11-09",
+   "seguidores_inicio": 1324,
+   "variacao": 4,
+   "variacao_pct": 0.3,
    "dias_com_total": 28,
-   "periodo_completo": true,
-   "deixaram_de_seguir_estimado": 11,
+   "periodo_completo": false,
+   "deixaram_de_seguir_estimado": 10,
    "serie": [
-    {
-     "data": "2026-11-06",
-     "seguidores": 1323
-    },
     {
      "data": "2026-11-09",
      "seguidores": 1324
@@ -2665,6 +2669,10 @@
     },
     {
      "data": "2026-12-06",
+     "seguidores": 1328
+    },
+    {
+     "data": "2026-12-07",
      "seguidores": 1328
     }
    ]
@@ -2673,12 +2681,12 @@
    "horizonte_dias": 90,
    "seguidores_atual": 1328,
    "novos_seguidores": 33,
-   "dias_com_novos": 80,
+   "dias_com_novos": 81,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 3,
    "variacao_pct": 0.23,
-   "dias_com_total": 48,
+   "dias_com_total": 49,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 21,
    "serie": [
@@ -2872,6 +2880,10 @@
     },
     {
      "data": "2026-12-06",
+     "seguidores": 1328
+    },
+    {
+     "data": "2026-12-07",
      "seguidores": 1328
     }
    ]
@@ -2880,12 +2892,12 @@
    "horizonte_dias": 180,
    "seguidores_atual": 1328,
    "novos_seguidores": 33,
-   "dias_com_novos": 80,
+   "dias_com_novos": 81,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 3,
    "variacao_pct": 0.23,
-   "dias_com_total": 48,
+   "dias_com_total": 49,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 21,
    "serie": [
@@ -3079,6 +3091,10 @@
     },
     {
      "data": "2026-12-06",
+     "seguidores": 1328
+    },
+    {
+     "data": "2026-12-07",
      "seguidores": 1328
     }
    ]
@@ -3532,13 +3548,13 @@
    "formato": "Reels",
    "posts": 35,
    "alcance_medio": 62,
-   "taxa_engajamento": 29.6
+   "taxa_engajamento": 29.5
   },
   {
    "formato": "Carrossel",
    "posts": 43,
    "alcance_medio": 36,
-   "taxa_engajamento": 29.1
+   "taxa_engajamento": 29.0
   },
   {
    "formato": "Imagem",
@@ -3709,6 +3725,26 @@
    "legenda": "Pediatra em casa: como funciona a consulta? 🏡🩺\n\nÉ a consulta pediátrica completa, só que no conforto da sua casa, sem trânsito, sem sala de espera e com o bebê tranquilo no ambiente dele.\n\nNa consulta:\n✔️ exame físico completo, com calma\n✔️ avaliação do crescimento (peso, altura e perímetro da cabeça)\n✔️ acompanhamento do desenvolvimento\n✔️ tempo para todas as dúvidas: amamentação, sono, alimentação e vacinas\n\nIdeal para a primeira consulta do recém-nascido, a puericultura de rotina, a amamentação e as mudanças de fase, como a introdução alimentar.\n\n📲 Para agendar, é só chamar no WhatsApp (link na bio) e escolher o melhor dia e horário. Atendo em BH, Lagoa Santa e região.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #recemnascido #maedeprimeiraviagem #maternidade"
   },
   {
+   "id": "18140659546660676",
+   "data": "2026-12-04",
+   "data_hora": "04/12/26 18:03",
+   "formato": "Reels",
+   "tipo_instagram": "REELS",
+   "titulo": "Febre: como medir a temperatura do jeito certo? 🌡️",
+   "link": "https://www.instagram.com/reel/Dgin_cfqolj/",
+   "alcance": 121,
+   "visualizacoes": 125,
+   "curtidas": 1,
+   "comentarios": 0,
+   "salvamentos": 0,
+   "compartilhamentos": 0,
+   "interacoes": 1,
+   "taxa_engajamento": 0.8,
+   "reels_tempo_medio_assistido": 1474,
+   "reels_taxa_pulo": 0.974,
+   "legenda": "Febre: como medir a temperatura do jeito certo? 🌡️\n\nUse termômetro digital (nada de mercúrio). Mão na testa não é confiável!\n\nPasso a passo:\n✔️ seque a axila\n✔️ mantenha o braço junto ao corpo até o termômetro apitar\n✔️ não meça logo depois do banho ou com a criança muito agasalhada\n\nÉ febre quando a temperatura na axila chega a 37,8 °C ou mais.\n\n⚠️ Procure atendimento se for um bebê com menos de 3 meses com febre, se a febre durar mais de 3 dias ou se a criança estiver abatida, mesmo sem febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #febre #termometro #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
+  },
+  {
    "id": "18438869860197680",
    "data": "2026-11-13",
    "data_hora": "13/11/26 12:12",
@@ -3727,26 +3763,6 @@
    "reels_tempo_medio_assistido": 12504,
    "reels_taxa_pulo": 0.444,
    "legenda": "Coceira que piora à noite? 😣 Pode ser escabiose (sarna)!\n\nA escabiose é causada por um ácaro minúsculo que entra na pele e provoca muita coceira. Não tem nada a ver com falta de higiene: qualquer família pode pegar. Ela passa pelo contato prolongado de pele com pele e, com menos frequência, por roupas, toalhas e roupas de cama compartilhadas.\n\nSinais comuns:\n✔️ coceira intensa, pior à noite\n✔️ bolinhas entre os dedos, nos punhos e nas axilas\n✔️ nos bebês: palmas das mãos, plantas dos pés, rosto e couro cabeludo\n\nO tratamento é feito com medicamento receitado pelo pediatra, e todos da casa tratam juntos, no mesmo dia, mesmo quem não tem coceira.\n\nEm casa: lave roupas, toalhas e lençóis com água quente ou passe a ferro, guarde em saco fechado por 7 dias o que não puder ser lavado e mantenha as unhas das crianças bem curtinhas.\n\nSem orientação, não: nada de remédio por conta própria.\n\n⚠️ A coceira pode continuar por algumas semanas depois do tratamento. Procure o pediatra se ela não melhorar ou se aparecerem novas bolinhas.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #escabiose #sarna #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
-  },
-  {
-   "id": "18140659546660676",
-   "data": "2026-12-04",
-   "data_hora": "04/12/26 18:03",
-   "formato": "Reels",
-   "tipo_instagram": "REELS",
-   "titulo": "Febre: como medir a temperatura do jeito certo? 🌡️",
-   "link": "https://www.instagram.com/reel/Dgin_cfqolj/",
-   "alcance": 118,
-   "visualizacoes": 123,
-   "curtidas": 1,
-   "comentarios": 0,
-   "salvamentos": 0,
-   "compartilhamentos": 0,
-   "interacoes": 1,
-   "taxa_engajamento": 0.8,
-   "reels_tempo_medio_assistido": 1479,
-   "reels_taxa_pulo": 0.974,
-   "legenda": "Febre: como medir a temperatura do jeito certo? 🌡️\n\nUse termômetro digital (nada de mercúrio). Mão na testa não é confiável!\n\nPasso a passo:\n✔️ seque a axila\n✔️ mantenha o braço junto ao corpo até o termômetro apitar\n✔️ não meça logo depois do banho ou com a criança muito agasalhada\n\nÉ febre quando a temperatura na axila chega a 37,8 °C ou mais.\n\n⚠️ Procure atendimento se for um bebê com menos de 3 meses com febre, se a febre durar mais de 3 dias ou se a criança estiver abatida, mesmo sem febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #febre #termometro #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   }
  ],
  "posts": [
@@ -3758,14 +3774,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Ceia de fim de ano: cuidado com o engasgo! 🎄",
    "link": "https://www.instagram.com/p/DglM0M0jrsr/",
-   "alcance": 14,
-   "visualizacoes": 22,
-   "curtidas": 0,
+   "alcance": 18,
+   "visualizacoes": 40,
+   "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 0,
-   "taxa_engajamento": 0.0,
+   "interacoes": 1,
+   "taxa_engajamento": 5.6,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Ceia de fim de ano: cuidado com o engasgo! 🎄\n\nAlimentos de risco antes dos 4 anos:\n⚠️ uva e tomate-cereja inteiros\n⚠️ castanhas, nozes e amendoim\n⚠️ pipoca e balas duras\n⚠️ salsicha em rodelas\n\nComo oferecer:\n✔️ corte uva e salsicha no comprido, em pedaços pequenos\n✔️ criança sentada, sem correr comendo\n✔️ sempre com um adulto por perto\n\nNa festa, deixe os petiscos longe do alcance dos pequenos. Engasgo grave? Ligue 192 e faça a manobra certa para a idade (veja o nosso Reels sobre engasgo no perfil).\n\n📌 Salve e envie para quem vai estar na ceia com as crianças!\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #engasgo #natal #segurancainfantil #festasdefimdeano #maternidade #dicasdepediatra"
@@ -3778,15 +3794,15 @@
    "tipo_instagram": "REELS",
    "titulo": "Febre: como medir a temperatura do jeito certo? 🌡️",
    "link": "https://www.instagram.com/reel/Dgin_cfqolj/",
-   "alcance": 118,
-   "visualizacoes": 123,
+   "alcance": 121,
+   "visualizacoes": 125,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
    "taxa_engajamento": 0.8,
-   "reels_tempo_medio_assistido": 1479,
+   "reels_tempo_medio_assistido": 1474,
    "reels_taxa_pulo": 0.974,
    "legenda": "Febre: como medir a temperatura do jeito certo? 🌡️\n\nUse termômetro digital (nada de mercúrio). Mão na testa não é confiável!\n\nPasso a passo:\n✔️ seque a axila\n✔️ mantenha o braço junto ao corpo até o termômetro apitar\n✔️ não meça logo depois do banho ou com a criança muito agasalhada\n\nÉ febre quando a temperatura na axila chega a 37,8 °C ou mais.\n\n⚠️ Procure atendimento se for um bebê com menos de 3 meses com febre, se a febre durar mais de 3 dias ou se a criança estiver abatida, mesmo sem febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #febre #termometro #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
@@ -3858,16 +3874,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Chupeta: quando e como tirar? 👶",
    "link": "https://www.instagram.com/reel/DgYU67OB7W2/",
-   "alcance": 25,
-   "visualizacoes": 33,
+   "alcance": 26,
+   "visualizacoes": 34,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 8.0,
-   "reels_tempo_medio_assistido": 7001,
-   "reels_taxa_pulo": 0.8,
+   "taxa_engajamento": 7.7,
+   "reels_tempo_medio_assistido": 7760,
+   "reels_taxa_pulo": 0.769,
    "legenda": "Chupeta: quando e como tirar? 👶\n\nO ideal é tirar até os 2 a 3 anos. Depois disso aumenta o risco de alterar os dentes e a fala.\n\nComo tirar:\n✔️ aos poucos: primeiro deixe só para dormir\n✔️ troque por colo, naninha e rotina\n✔️ converse e envolva a criança na decisão\n\nEvite passar açúcar, mel ou pimenta na chupeta e evite tirar em meio a grandes mudanças, como a chegada de um irmão, o início da escola ou uma mudança de casa.\n\nPaciência: alguns dias de choro são normais. 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #chupeta #tirarachupeta #desenvolvimentoinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -3898,14 +3914,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Banho depois de comer dá congestão? 🛁 MITO!",
    "link": "https://www.instagram.com/p/DgTLS4IkRY-/",
-   "alcance": 25,
-   "visualizacoes": 60,
+   "alcance": 26,
+   "visualizacoes": 63,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 8.0,
+   "taxa_engajamento": 7.7,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Banho depois de comer dá congestão? 🛁 MITO!\n\nNão existe \"congestão\" causada por banho depois de comer. A criança pode tomar banho e entrar na piscina sem precisar esperar horas.\n\nMas atenção: depois de uma refeição pesada, nadar forte pode dar desconforto. Na dúvida, prefira brincadeiras mais calmas logo após comer.\n\nO que importa de verdade na água:\n✔️ um adulto olhando o tempo todo, sem celular\n✔️ colete adequado: boia não é babá\n✔️ protetor solar, chapéu e muita água\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #mitoouverdade #piscina #segurancanaagua #verao #maternidade #dicasdepediatra"
@@ -5440,12 +5456,12 @@
    "link": "https://www.instagram.com/reel/CllrdBLp4-E/",
    "alcance": 12,
    "visualizacoes": 10830,
-   "curtidas": 246,
+   "curtidas": 245,
    "comentarios": 7,
    "salvamentos": 16,
    "compartilhamentos": 0,
-   "interacoes": 269,
-   "taxa_engajamento": 2241.7,
+   "interacoes": 268,
+   "taxa_engajamento": 2233.3,
    "reels_tempo_medio_assistido": 12809,
    "reels_taxa_pulo": 0.001,
    "legenda": "Como estão sendo os saltos por aí? Conta pra mim nos comentários!\n\n#saltosdedesenvolvimento #bebes #pediatra #desenvolvimentoinfantil"
