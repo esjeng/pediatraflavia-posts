@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-07T06:06:18-03:00",
- "atualizado_em_texto": "07/12/26 06:06",
+ "atualizado_em": "2026-12-08T06:05:14-03:00",
+ "atualizado_em_texto": "08/12/26 06:05",
  "perfil": {
   "usuario": "pediatraflavia",
-  "seguidores": 1328,
+  "seguidores": 1329,
   "publicacoes": 126
  },
  "resumo_30d": {
-  "alcance": 1385,
-  "visualizacoes": 2812,
-  "contas_engajadas": 127,
-  "alcance_seguidores": 864,
-  "alcance_nao_seguidores": 523,
+  "alcance": 1351,
+  "visualizacoes": 2711,
+  "contas_engajadas": 122,
+  "alcance_seguidores": 831,
+  "alcance_nao_seguidores": 522,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 2999,
-  "visualizacoes": 6375,
-  "contas_engajadas": 240,
-  "alcance_seguidores": 1893,
-  "alcance_nao_seguidores": 1108,
+  "alcance": 3002,
+  "visualizacoes": 6383,
+  "contas_engajadas": 241,
+  "alcance_seguidores": 1895,
+  "alcance_nao_seguidores": 1109,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 3097,
-  "visualizacoes": 6800,
-  "contas_engajadas": 244,
-  "alcance_seguidores": 1959,
-  "alcance_nao_seguidores": 1141,
+  "alcance": 3100,
+  "visualizacoes": 6808,
+  "contas_engajadas": 245,
+  "alcance_seguidores": 1961,
+  "alcance_nao_seguidores": 1142,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-11",
-   "alcance": 0,
-   "visualizacoes": 0,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 0,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-12",
    "alcance": 0,
@@ -1644,6 +1635,15 @@
   },
   {
    "data": "2026-12-07",
+   "alcance": 3,
+   "visualizacoes": 8,
+   "contas_engajadas": 1,
+   "alcance_seguidores": 2,
+   "alcance_nao_seguidores": 1,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-08",
    "alcance": 0,
    "visualizacoes": 0,
    "contas_engajadas": 0,
@@ -1656,7 +1656,7 @@
   {
    "cidade": "Belo Horizonte",
    "estado": "Minas Gerais",
-   "seguidores": 443
+   "seguidores": 445
   },
   {
    "cidade": "Montes Claros",
@@ -1666,12 +1666,12 @@
   {
    "cidade": "Vespasiano",
    "estado": "Minas Gerais",
-   "seguidores": 79
+   "seguidores": 78
   },
   {
    "cidade": "Contagem",
    "estado": "Minas Gerais",
-   "seguidores": 50
+   "seguidores": 49
   },
   {
    "cidade": "Lagoa Santa",
@@ -1691,12 +1691,12 @@
   {
    "cidade": "Ribeirão das Neves",
    "estado": "Minas Gerais",
-   "seguidores": 22
+   "seguidores": 21
   },
   {
    "cidade": "Pará",
    "estado": "Minas Gerais",
-   "seguidores": 20
+   "seguidores": 19
   },
   {
    "cidade": "Nova Lima",
@@ -1707,6 +1707,11 @@
    "cidade": "Betim",
    "estado": "Minas Gerais",
    "seguidores": 15
+  },
+  {
+   "cidade": "São José da Lapa",
+   "estado": "Minas Gerais",
+   "seguidores": 12
   },
   {
    "cidade": "Pedro Leopoldo",
@@ -1721,11 +1726,6 @@
   {
    "cidade": "Rio de Janeiro",
    "estado": "Rio de Janeiro",
-   "seguidores": 11
-  },
-  {
-   "cidade": "São José da Lapa",
-   "estado": "Minas Gerais",
    "seguidores": 11
   },
   {
@@ -1787,6 +1787,11 @@
    "cidade": "Curitiba",
    "estado": "Paraná",
    "seguidores": 4
+  },
+  {
+   "cidade": "São Lourenço",
+   "estado": "Minas Gerais",
+   "seguidores": 3
   },
   {
    "cidade": "São José dos Campos",
@@ -1872,11 +1877,6 @@
    "cidade": "Taguatinga",
    "estado": "Federal District",
    "seguidores": 3
-  },
-  {
-   "cidade": "Guarulhos",
-   "estado": "São Paulo",
-   "seguidores": 2
   }
  ],
  "publico_genero_idade": [
@@ -1918,7 +1918,7 @@
   {
    "genero": "Masculino",
    "faixa_etaria": "18-24",
-   "seguidores": 6
+   "seguidores": 7
   },
   {
    "genero": "Masculino",
@@ -1988,7 +1988,7 @@
   },
   {
    "faixa_etaria": "18-24",
-   "seguidores": 34
+   "seguidores": 35
   },
   {
    "faixa_etaria": "25-34",
@@ -2018,7 +2018,7 @@
   },
   {
    "genero": "Masculino",
-   "seguidores": 202
+   "seguidores": 203
   },
   {
    "genero": "Não informado",
@@ -2221,6 +2221,10 @@
   {
    "data": "2026-12-07",
    "seguidores": 1328
+  },
+  {
+   "data": "2026-12-08",
+   "seguidores": 1329
   }
  ],
  "novos_seguidores": [
@@ -2546,21 +2550,25 @@
   },
   {
    "data": "2026-12-06",
+   "novos": 1
+  },
+  {
+   "data": "2026-12-07",
    "novos": 0
   }
  ],
  "crescimento_seguidores": {
   "30d": {
    "horizonte_dias": 30,
-   "seguidores_atual": 1328,
+   "seguidores_atual": 1329,
    "novos_seguidores": 16,
    "dias_com_novos": 30,
    "data_inicio": "2026-11-09",
    "seguidores_inicio": 1324,
-   "variacao": 4,
-   "variacao_pct": 0.3,
-   "dias_com_total": 28,
-   "periodo_completo": false,
+   "variacao": 5,
+   "variacao_pct": 0.38,
+   "dias_com_total": 29,
+   "periodo_completo": true,
    "deixaram_de_seguir_estimado": 10,
    "serie": [
     {
@@ -2674,19 +2682,23 @@
     {
      "data": "2026-12-07",
      "seguidores": 1328
+    },
+    {
+     "data": "2026-12-08",
+     "seguidores": 1329
     }
    ]
   },
   "90d": {
    "horizonte_dias": 90,
-   "seguidores_atual": 1328,
-   "novos_seguidores": 33,
-   "dias_com_novos": 81,
+   "seguidores_atual": 1329,
+   "novos_seguidores": 34,
+   "dias_com_novos": 82,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
-   "variacao": 3,
-   "variacao_pct": 0.23,
-   "dias_com_total": 49,
+   "variacao": 4,
+   "variacao_pct": 0.3,
+   "dias_com_total": 50,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 21,
    "serie": [
@@ -2885,19 +2897,23 @@
     {
      "data": "2026-12-07",
      "seguidores": 1328
+    },
+    {
+     "data": "2026-12-08",
+     "seguidores": 1329
     }
    ]
   },
   "180d": {
    "horizonte_dias": 180,
-   "seguidores_atual": 1328,
-   "novos_seguidores": 33,
-   "dias_com_novos": 81,
+   "seguidores_atual": 1329,
+   "novos_seguidores": 34,
+   "dias_com_novos": 82,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
-   "variacao": 3,
-   "variacao_pct": 0.23,
-   "dias_com_total": 49,
+   "variacao": 4,
+   "variacao_pct": 0.3,
+   "dias_com_total": 50,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 21,
    "serie": [
@@ -3096,6 +3112,10 @@
     {
      "data": "2026-12-07",
      "seguidores": 1328
+    },
+    {
+     "data": "2026-12-08",
+     "seguidores": 1329
     }
    ]
   }
@@ -3548,13 +3568,13 @@
    "formato": "Reels",
    "posts": 35,
    "alcance_medio": 62,
-   "taxa_engajamento": 29.5
+   "taxa_engajamento": 29.4
   },
   {
    "formato": "Carrossel",
    "posts": 43,
    "alcance_medio": 36,
-   "taxa_engajamento": 29.0
+   "taxa_engajamento": 29.1
   },
   {
    "formato": "Imagem",
@@ -3732,8 +3752,8 @@
    "tipo_instagram": "REELS",
    "titulo": "Febre: como medir a temperatura do jeito certo? 🌡️",
    "link": "https://www.instagram.com/reel/Dgin_cfqolj/",
-   "alcance": 121,
-   "visualizacoes": 125,
+   "alcance": 122,
+   "visualizacoes": 126,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
@@ -3741,7 +3761,7 @@
    "interacoes": 1,
    "taxa_engajamento": 0.8,
    "reels_tempo_medio_assistido": 1474,
-   "reels_taxa_pulo": 0.974,
+   "reels_taxa_pulo": 0.975,
    "legenda": "Febre: como medir a temperatura do jeito certo? 🌡️\n\nUse termômetro digital (nada de mercúrio). Mão na testa não é confiável!\n\nPasso a passo:\n✔️ seque a axila\n✔️ mantenha o braço junto ao corpo até o termômetro apitar\n✔️ não meça logo depois do banho ou com a criança muito agasalhada\n\nÉ febre quando a temperatura na axila chega a 37,8 °C ou mais.\n\n⚠️ Procure atendimento se for um bebê com menos de 3 meses com febre, se a febre durar mais de 3 dias ou se a criança estiver abatida, mesmo sem febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #febre #termometro #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -3774,14 +3794,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Ceia de fim de ano: cuidado com o engasgo! 🎄",
    "link": "https://www.instagram.com/p/DglM0M0jrsr/",
-   "alcance": 18,
-   "visualizacoes": 40,
-   "curtidas": 1,
+   "alcance": 19,
+   "visualizacoes": 41,
+   "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 1,
-   "taxa_engajamento": 5.6,
+   "interacoes": 2,
+   "taxa_engajamento": 10.5,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Ceia de fim de ano: cuidado com o engasgo! 🎄\n\nAlimentos de risco antes dos 4 anos:\n⚠️ uva e tomate-cereja inteiros\n⚠️ castanhas, nozes e amendoim\n⚠️ pipoca e balas duras\n⚠️ salsicha em rodelas\n\nComo oferecer:\n✔️ corte uva e salsicha no comprido, em pedaços pequenos\n✔️ criança sentada, sem correr comendo\n✔️ sempre com um adulto por perto\n\nNa festa, deixe os petiscos longe do alcance dos pequenos. Engasgo grave? Ligue 192 e faça a manobra certa para a idade (veja o nosso Reels sobre engasgo no perfil).\n\n📌 Salve e envie para quem vai estar na ceia com as crianças!\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #engasgo #natal #segurancainfantil #festasdefimdeano #maternidade #dicasdepediatra"
@@ -3794,8 +3814,8 @@
    "tipo_instagram": "REELS",
    "titulo": "Febre: como medir a temperatura do jeito certo? 🌡️",
    "link": "https://www.instagram.com/reel/Dgin_cfqolj/",
-   "alcance": 121,
-   "visualizacoes": 125,
+   "alcance": 122,
+   "visualizacoes": 126,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
@@ -3803,7 +3823,7 @@
    "interacoes": 1,
    "taxa_engajamento": 0.8,
    "reels_tempo_medio_assistido": 1474,
-   "reels_taxa_pulo": 0.974,
+   "reels_taxa_pulo": 0.975,
    "legenda": "Febre: como medir a temperatura do jeito certo? 🌡️\n\nUse termômetro digital (nada de mercúrio). Mão na testa não é confiável!\n\nPasso a passo:\n✔️ seque a axila\n✔️ mantenha o braço junto ao corpo até o termômetro apitar\n✔️ não meça logo depois do banho ou com a criança muito agasalhada\n\nÉ febre quando a temperatura na axila chega a 37,8 °C ou mais.\n\n⚠️ Procure atendimento se for um bebê com menos de 3 meses com febre, se a febre durar mais de 3 dias ou se a criança estiver abatida, mesmo sem febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #febre #termometro #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -3834,16 +3854,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Tosse na criança: quando se preocupar? 😷",
    "link": "https://www.instagram.com/reel/DgdegBwOK-S/",
-   "alcance": 15,
-   "visualizacoes": 17,
+   "alcance": 17,
+   "visualizacoes": 22,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
-   "taxa_engajamento": 6.7,
-   "reels_tempo_medio_assistido": 3721,
-   "reels_taxa_pulo": 0.867,
+   "taxa_engajamento": 5.9,
+   "reels_tempo_medio_assistido": 3572,
+   "reels_taxa_pulo": 0.833,
    "legenda": "Tosse na criança: quando se preocupar? 😷\n\nA tosse é uma defesa do corpo: ajuda a limpar as vias respiratórias. Depois de um resfriado, ela pode durar de 2 a 3 semanas.\n\nO que ajuda:\n✔️ lavagem nasal com soro\n✔️ muita água ao longo do dia\n✔️ mel, só depois de 1 ano\n✔️ xarope para tosse, só com orientação\n\n🚨 Procure atendimento se houver respiração rápida, costelas afundando ao respirar, lábios arroxeados, chiado no peito, febre por mais de 3 dias ou se for um bebê com menos de 3 meses.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #tosse #resfriado #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -4034,16 +4054,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Prazer, eu sou a Dra. Flávia! 👋🩺",
    "link": "https://www.instagram.com/reel/DgDuf55h4Ck/",
-   "alcance": 116,
-   "visualizacoes": 177,
+   "alcance": 117,
+   "visualizacoes": 178,
    "curtidas": 24,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 25,
-   "taxa_engajamento": 21.6,
-   "reels_tempo_medio_assistido": 8056,
-   "reels_taxa_pulo": 0.496,
+   "taxa_engajamento": 21.4,
+   "reels_tempo_medio_assistido": 8015,
+   "reels_taxa_pulo": 0.5,
    "legenda": "Prazer, eu sou a Dra. Flávia! 👋🩺\n\nSou pediatra e atendo bebês e crianças no conforto da sua casa, em BH, Lagoa Santa e região. Sem trânsito, sem sala de espera e com o seu filho tranquilo no ambiente dele.\n\nAqui no perfil você encontra:\n✔️ dicas de saúde e cuidados do dia a dia\n✔️ mitos e verdades sobre a infância\n✔️ sinais de alerta: quando procurar o pediatra\n\nMe conta nos comentários: qual assunto você quer ver por aqui? 👇\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Agende sua consulta em casa pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
