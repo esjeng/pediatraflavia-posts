@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-11T06:13:16-03:00",
- "atualizado_em_texto": "11/12/26 06:13",
+ "atualizado_em": "2026-12-12T06:05:06-03:00",
+ "atualizado_em_texto": "12/12/26 06:05",
  "perfil": {
   "usuario": "pediatraflavia",
   "seguidores": 1331,
   "publicacoes": 126
  },
  "resumo_30d": {
-  "alcance": 1247,
-  "visualizacoes": 2572,
-  "contas_engajadas": 120,
-  "alcance_seguidores": 802,
-  "alcance_nao_seguidores": 447,
+  "alcance": 1242,
+  "visualizacoes": 2582,
+  "contas_engajadas": 119,
+  "alcance_seguidores": 793,
+  "alcance_nao_seguidores": 451,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 3017,
-  "visualizacoes": 6424,
+  "alcance": 3021,
+  "visualizacoes": 6453,
   "contas_engajadas": 243,
   "alcance_seguidores": 1902,
-  "alcance_nao_seguidores": 1117,
+  "alcance_nao_seguidores": 1121,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 3117,
-  "visualizacoes": 6848,
+  "alcance": 3122,
+  "visualizacoes": 6877,
   "contas_engajadas": 247,
   "alcance_seguidores": 1968,
-  "alcance_nao_seguidores": 1152,
+  "alcance_nao_seguidores": 1157,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-15",
-   "alcance": 0,
-   "visualizacoes": 0,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 0,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-16",
    "alcance": 0,
@@ -1644,11 +1635,20 @@
   },
   {
    "data": "2026-12-11",
-   "alcance": 0,
-   "visualizacoes": 0,
+   "alcance": 4,
+   "visualizacoes": 7,
    "contas_engajadas": 0,
    "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 0,
+   "alcance_nao_seguidores": 4,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-12",
+   "alcance": 1,
+   "visualizacoes": 22,
+   "contas_engajadas": 0,
+   "alcance_seguidores": 0,
+   "alcance_nao_seguidores": 1,
    "cliques_link_perfil": 0
   }
  ],
@@ -1666,7 +1666,7 @@
   {
    "cidade": "Vespasiano",
    "estado": "Minas Gerais",
-   "seguidores": 80
+   "seguidores": 79
   },
   {
    "cidade": "Contagem",
@@ -1686,7 +1686,7 @@
   {
    "cidade": "São Paulo",
    "estado": "São Paulo",
-   "seguidores": 37
+   "seguidores": 36
   },
   {
    "cidade": "Ribeirão das Neves",
@@ -1694,14 +1694,14 @@
    "seguidores": 20
   },
   {
-   "cidade": "Pará",
+   "cidade": "Nova Lima",
    "estado": "Minas Gerais",
    "seguidores": 19
   },
   {
-   "cidade": "Nova Lima",
+   "cidade": "Pará",
    "estado": "Minas Gerais",
-   "seguidores": 18
+   "seguidores": 19
   },
   {
    "cidade": "Betim",
@@ -1719,13 +1719,13 @@
    "seguidores": 12
   },
   {
-   "cidade": "Rio de Janeiro",
-   "estado": "Rio de Janeiro",
-   "seguidores": 11
-  },
-  {
    "cidade": "Pedro Leopoldo",
    "estado": "Minas Gerais",
+   "seguidores": 12
+  },
+  {
+   "cidade": "Rio de Janeiro",
+   "estado": "Rio de Janeiro",
    "seguidores": 11
   },
   {
@@ -1774,6 +1774,11 @@
    "seguidores": 4
   },
   {
+   "cidade": "Matozinhos",
+   "estado": "Minas Gerais",
+   "seguidores": 4
+  },
+  {
    "cidade": "Brasília",
    "estado": "Federal District",
    "seguidores": 4
@@ -1796,11 +1801,6 @@
   {
    "cidade": "São José dos Campos",
    "estado": "São Paulo",
-   "seguidores": 3
-  },
-  {
-   "cidade": "Matozinhos",
-   "estado": "Minas Gerais",
    "seguidores": 3
   },
   {
@@ -1869,13 +1869,13 @@
    "seguidores": 3
   },
   {
-   "cidade": "Taguatinga",
-   "estado": "Federal District",
+   "cidade": "São Joaquim de Bicas",
+   "estado": "Minas Gerais",
    "seguidores": 3
   },
   {
-   "cidade": "São Joaquim de Bicas",
-   "estado": "Minas Gerais",
+   "cidade": "Taguatinga",
+   "estado": "Federal District",
    "seguidores": 3
   }
  ],
@@ -1893,7 +1893,7 @@
   {
    "genero": "Feminino",
    "faixa_etaria": "25-34",
-   "seguidores": 144
+   "seguidores": 145
   },
   {
    "genero": "Feminino",
@@ -1992,7 +1992,7 @@
   },
   {
    "faixa_etaria": "25-34",
-   "seguidores": 239
+   "seguidores": 240
   },
   {
    "faixa_etaria": "35-44",
@@ -2014,7 +2014,7 @@
  "publico_genero": [
   {
    "genero": "Feminino",
-   "seguidores": 876
+   "seguidores": 877
   },
   {
    "genero": "Masculino",
@@ -2236,6 +2236,10 @@
   },
   {
    "data": "2026-12-11",
+   "seguidores": 1331
+  },
+  {
+   "data": "2026-12-12",
    "seguidores": 1331
   }
  ],
@@ -2578,6 +2582,10 @@
   },
   {
    "data": "2026-12-10",
+   "novos": 1
+  },
+  {
+   "data": "2026-12-11",
    "novos": 0
   }
  ],
@@ -2585,20 +2593,16 @@
   "30d": {
    "horizonte_dias": 30,
    "seguidores_atual": 1331,
-   "novos_seguidores": 14,
+   "novos_seguidores": 13,
    "dias_com_novos": 30,
-   "data_inicio": "2026-11-11",
-   "seguidores_inicio": 1325,
-   "variacao": 6,
-   "variacao_pct": 0.45,
+   "data_inicio": "2026-11-13",
+   "seguidores_inicio": 1326,
+   "variacao": 5,
+   "variacao_pct": 0.38,
    "dias_com_total": 30,
    "periodo_completo": true,
-   "deixaram_de_seguir_estimado": 8,
+   "deixaram_de_seguir_estimado": 7,
    "serie": [
-    {
-     "data": "2026-11-11",
-     "seguidores": 1325
-    },
     {
      "data": "2026-11-13",
      "seguidores": 1326
@@ -2713,6 +2717,10 @@
     },
     {
      "data": "2026-12-11",
+     "seguidores": 1331
+    },
+    {
+     "data": "2026-12-12",
      "seguidores": 1331
     }
    ]
@@ -2720,15 +2728,15 @@
   "90d": {
    "horizonte_dias": 90,
    "seguidores_atual": 1331,
-   "novos_seguidores": 35,
-   "dias_com_novos": 85,
+   "novos_seguidores": 36,
+   "dias_com_novos": 86,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 6,
    "variacao_pct": 0.45,
-   "dias_com_total": 53,
+   "dias_com_total": 54,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 20,
+   "deixaram_de_seguir_estimado": 21,
    "serie": [
     {
      "data": "2026-10-16",
@@ -2941,21 +2949,25 @@
     {
      "data": "2026-12-11",
      "seguidores": 1331
+    },
+    {
+     "data": "2026-12-12",
+     "seguidores": 1331
     }
    ]
   },
   "180d": {
    "horizonte_dias": 180,
    "seguidores_atual": 1331,
-   "novos_seguidores": 35,
-   "dias_com_novos": 85,
+   "novos_seguidores": 36,
+   "dias_com_novos": 86,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 6,
    "variacao_pct": 0.45,
-   "dias_com_total": 53,
+   "dias_com_total": 54,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 20,
+   "deixaram_de_seguir_estimado": 21,
    "serie": [
     {
      "data": "2026-10-16",
@@ -3167,6 +3179,10 @@
     },
     {
      "data": "2026-12-11",
+     "seguidores": 1331
+    },
+    {
+     "data": "2026-12-12",
      "seguidores": 1331
     }
    ]
@@ -3620,7 +3636,7 @@
    "formato": "Reels",
    "posts": 35,
    "alcance_medio": 62,
-   "taxa_engajamento": 29.3
+   "taxa_engajamento": 29.2
   },
   {
    "formato": "Carrossel",
@@ -3632,7 +3648,7 @@
    "formato": "Imagem",
    "posts": 36,
    "alcance_medio": 18,
-   "taxa_engajamento": 122.2
+   "taxa_engajamento": 122.0
   }
  ],
  "melhores_posts": [
@@ -3645,14 +3661,14 @@
    "titulo": "Cuidar de uma criança doente já é um momento delicado.",
    "link": "https://www.instagram.com/reel/DXsP7eAAZaO/",
    "alcance": 512,
-   "visualizacoes": 737,
+   "visualizacoes": 738,
    "curtidas": 8,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 4,
    "interacoes": 12,
    "taxa_engajamento": 2.3,
-   "reels_tempo_medio_assistido": 5191,
+   "reels_tempo_medio_assistido": 5185,
    "reels_taxa_pulo": 0.789,
    "legenda": "Cuidar de uma criança doente já é um momento delicado.\n\nO ambiente onde esse cuidado acontece faz toda a diferença.\n\nO atendimento pediátrico domiciliar permite que seu filho seja avaliado com calma, no lugar onde ele se sente mais seguro: em casa.\n\nMais do que praticidade, é sobre oferecer um cuidado mais atento, mais tranquilo e realmente individualizado.\n\n📲 Agendamentos pelo WhatsApp \n (31) 97125-1555"
   },
@@ -3804,8 +3820,8 @@
    "tipo_instagram": "REELS",
    "titulo": "Febre: como medir a temperatura do jeito certo? 🌡️",
    "link": "https://www.instagram.com/reel/Dgin_cfqolj/",
-   "alcance": 126,
-   "visualizacoes": 133,
+   "alcance": 127,
+   "visualizacoes": 134,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
@@ -3813,7 +3829,7 @@
    "interacoes": 1,
    "taxa_engajamento": 0.8,
    "reels_tempo_medio_assistido": 2491,
-   "reels_taxa_pulo": 0.951,
+   "reels_taxa_pulo": 0.952,
    "legenda": "Febre: como medir a temperatura do jeito certo? 🌡️\n\nUse termômetro digital (nada de mercúrio). Mão na testa não é confiável!\n\nPasso a passo:\n✔️ seque a axila\n✔️ mantenha o braço junto ao corpo até o termômetro apitar\n✔️ não meça logo depois do banho ou com a criança muito agasalhada\n\nÉ febre quando a temperatura na axila chega a 37,8 °C ou mais.\n\n⚠️ Procure atendimento se for um bebê com menos de 3 meses com febre, se a febre durar mais de 3 dias ou se a criança estiver abatida, mesmo sem febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #febre #termometro #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -3846,14 +3862,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Ceia de fim de ano: cuidado com o engasgo! 🎄",
    "link": "https://www.instagram.com/p/DglM0M0jrsr/",
-   "alcance": 24,
-   "visualizacoes": 50,
+   "alcance": 25,
+   "visualizacoes": 51,
    "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 12.5,
+   "taxa_engajamento": 12.0,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Ceia de fim de ano: cuidado com o engasgo! 🎄\n\nAlimentos de risco antes dos 4 anos:\n⚠️ uva e tomate-cereja inteiros\n⚠️ castanhas, nozes e amendoim\n⚠️ pipoca e balas duras\n⚠️ salsicha em rodelas\n\nComo oferecer:\n✔️ corte uva e salsicha no comprido, em pedaços pequenos\n✔️ criança sentada, sem correr comendo\n✔️ sempre com um adulto por perto\n\nNa festa, deixe os petiscos longe do alcance dos pequenos. Engasgo grave? Ligue 192 e faça a manobra certa para a idade (veja o nosso Reels sobre engasgo no perfil).\n\n📌 Salve e envie para quem vai estar na ceia com as crianças!\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #engasgo #natal #segurancainfantil #festasdefimdeano #maternidade #dicasdepediatra"
@@ -3866,8 +3882,8 @@
    "tipo_instagram": "REELS",
    "titulo": "Febre: como medir a temperatura do jeito certo? 🌡️",
    "link": "https://www.instagram.com/reel/Dgin_cfqolj/",
-   "alcance": 126,
-   "visualizacoes": 133,
+   "alcance": 127,
+   "visualizacoes": 134,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
@@ -3875,7 +3891,7 @@
    "interacoes": 1,
    "taxa_engajamento": 0.8,
    "reels_tempo_medio_assistido": 2491,
-   "reels_taxa_pulo": 0.951,
+   "reels_taxa_pulo": 0.952,
    "legenda": "Febre: como medir a temperatura do jeito certo? 🌡️\n\nUse termômetro digital (nada de mercúrio). Mão na testa não é confiável!\n\nPasso a passo:\n✔️ seque a axila\n✔️ mantenha o braço junto ao corpo até o termômetro apitar\n✔️ não meça logo depois do banho ou com a criança muito agasalhada\n\nÉ febre quando a temperatura na axila chega a 37,8 °C ou mais.\n\n⚠️ Procure atendimento se for um bebê com menos de 3 meses com febre, se a febre durar mais de 3 dias ou se a criança estiver abatida, mesmo sem febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #febre #termometro #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -3886,14 +3902,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Doença mãos-pés-boca: sinais e cuidados ✋🦶👄",
    "link": "https://www.instagram.com/p/DggDQoqkQmX/",
-   "alcance": 21,
-   "visualizacoes": 57,
+   "alcance": 22,
+   "visualizacoes": 58,
    "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 14.3,
+   "taxa_engajamento": 13.6,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Doença mãos-pés-boca: sinais e cuidados ✋🦶👄\n\nÉ uma virose comum em crianças pequenas, principalmente em creches. Passa por contato, saliva, secreções e fezes.\n\nSinais:\n✔️ febre e mal-estar\n✔️ aftas na boca, que doem para comer\n✔️ bolinhas nas mãos, nos pés e no bumbum\n\nCuidados: alimentos frios e pastosos, muita hidratação e mãos bem lavadas, inclusive depois de trocar fraldas. A volta à creche deve ser combinada com o pediatra.\n\n⚠️ Procure o pediatra se a criança não conseguir beber, fizer pouco xixi, tiver febre por mais de 3 dias ou estiver muito sonolenta ou irritada.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maospesboca #virose #creche #saudeinfantil #maternidade #dicasdepediatra"
@@ -3906,16 +3922,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Tosse na criança: quando se preocupar? 😷",
    "link": "https://www.instagram.com/reel/DgdegBwOK-S/",
-   "alcance": 19,
-   "visualizacoes": 27,
+   "alcance": 20,
+   "visualizacoes": 29,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
-   "taxa_engajamento": 5.3,
-   "reels_tempo_medio_assistido": 5917,
-   "reels_taxa_pulo": 0.8,
+   "taxa_engajamento": 5.0,
+   "reels_tempo_medio_assistido": 8404,
+   "reels_taxa_pulo": 0.762,
    "legenda": "Tosse na criança: quando se preocupar? 😷\n\nA tosse é uma defesa do corpo: ajuda a limpar as vias respiratórias. Depois de um resfriado, ela pode durar de 2 a 3 semanas.\n\nO que ajuda:\n✔️ lavagem nasal com soro\n✔️ muita água ao longo do dia\n✔️ mel, só depois de 1 ano\n✔️ xarope para tosse, só com orientação\n\n🚨 Procure atendimento se houver respiração rápida, costelas afundando ao respirar, lábios arroxeados, chiado no peito, febre por mais de 3 dias ou se for um bebê com menos de 3 meses.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #tosse #resfriado #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -3946,16 +3962,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Chupeta: quando e como tirar? 👶",
    "link": "https://www.instagram.com/reel/DgYU67OB7W2/",
-   "alcance": 28,
-   "visualizacoes": 35,
+   "alcance": 29,
+   "visualizacoes": 36,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 7.1,
-   "reels_tempo_medio_assistido": 7506,
-   "reels_taxa_pulo": 0.778,
+   "taxa_engajamento": 6.9,
+   "reels_tempo_medio_assistido": 7395,
+   "reels_taxa_pulo": 0.75,
    "legenda": "Chupeta: quando e como tirar? 👶\n\nO ideal é tirar até os 2 a 3 anos. Depois disso aumenta o risco de alterar os dentes e a fala.\n\nComo tirar:\n✔️ aos poucos: primeiro deixe só para dormir\n✔️ troque por colo, naninha e rotina\n✔️ converse e envolva a criança na decisão\n\nEvite passar açúcar, mel ou pimenta na chupeta e evite tirar em meio a grandes mudanças, como a chegada de um irmão, o início da escola ou uma mudança de casa.\n\nPaciência: alguns dias de choro são normais. 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #chupeta #tirarachupeta #desenvolvimentoinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -3986,14 +4002,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Banho depois de comer dá congestão? 🛁 MITO!",
    "link": "https://www.instagram.com/p/DgTLS4IkRY-/",
-   "alcance": 27,
-   "visualizacoes": 66,
+   "alcance": 28,
+   "visualizacoes": 67,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 1,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 11.1,
+   "taxa_engajamento": 10.7,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Banho depois de comer dá congestão? 🛁 MITO!\n\nNão existe \"congestão\" causada por banho depois de comer. A criança pode tomar banho e entrar na piscina sem precisar esperar horas.\n\nMas atenção: depois de uma refeição pesada, nadar forte pode dar desconforto. Na dúvida, prefira brincadeiras mais calmas logo após comer.\n\nO que importa de verdade na água:\n✔️ um adulto olhando o tempo todo, sem celular\n✔️ colete adequado: boia não é babá\n✔️ protetor solar, chapéu e muita água\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #mitoouverdade #piscina #segurancanaagua #verao #maternidade #dicasdepediatra"
@@ -4007,15 +4023,15 @@
    "titulo": "Cólica do bebê: o que ajuda de verdade? 👶",
    "link": "https://www.instagram.com/reel/DgQmiXDBcxV/",
    "alcance": 21,
-   "visualizacoes": 24,
+   "visualizacoes": 25,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
    "taxa_engajamento": 9.5,
-   "reels_tempo_medio_assistido": 4113,
-   "reels_taxa_pulo": 0.737,
+   "reels_tempo_medio_assistido": 3985,
+   "reels_taxa_pulo": 0.75,
    "legenda": "Cólica do bebê: o que ajuda de verdade? 👶\n\nA cólica começa nas primeiras semanas e costuma melhorar até os 3 a 4 meses. O choro é forte e muitas vezes aparece no fim da tarde.\n\nO que ajuda:\n✔️ colo, contato pele a pele e balanço suave\n✔️ massagem na barriga e bicicletinha com as perninhas\n✔️ ambiente calmo, luz baixa e som suave\n\nEvite chás e remédios sem orientação. E cuide de você também: peça ajuda e reveze com alguém. 💛\n\n⚠️ Procure o pediatra se houver febre, vômitos, recusa para mamar, pouco ganho de peso ou choro diferente do habitual, que não acalma.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #colicadobebe #colica #recemnascido #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -4047,7 +4063,7 @@
    "titulo": "Dengue em criança: conheça os sinais de alerta 🦟",
    "link": "https://www.instagram.com/reel/DgLc3NUBpqK/",
    "alcance": 19,
-   "visualizacoes": 23,
+   "visualizacoes": 24,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
@@ -4055,7 +4071,7 @@
    "interacoes": 2,
    "taxa_engajamento": 10.5,
    "reels_tempo_medio_assistido": 2290,
-   "reels_taxa_pulo": 0.789,
+   "reels_taxa_pulo": 0.75,
    "legenda": "Dengue em criança: conheça os sinais de alerta 🦟\n\nSintomas comuns: febre alta de início súbito, dor no corpo, na cabeça e atrás dos olhos e manchas vermelhas na pele.\n\n⚠️ Atenção: os sinais de alarme costumam aparecer quando a febre baixa, entre o 3º e o 7º dia. Não é hora de relaxar!\n\n🚨 Procure atendimento imediatamente se houver:\n✔️ vômitos que não param ou dor de barriga forte\n✔️ sangramento de nariz ou gengiva\n✔️ criança muito sonolenta, irritada ou mole\n✔️ mãos e pés frios, tontura ou pouco xixi\n\nEm casa: muito líquido (água, soro, sucos naturais) e nada de AAS nem anti-inflamatório. Teve febre? Procure avaliação médica.\n\nE não esqueça: elimine água parada e use repelente adequado para a idade.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #dengue #denguenacrianca #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -4086,16 +4102,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Convulsão com febre: o que fazer? 🚨 Salve este vídeo!",
    "link": "https://www.instagram.com/reel/DgGTUexTMTu/",
-   "alcance": 31,
-   "visualizacoes": 43,
+   "alcance": 32,
+   "visualizacoes": 45,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
-   "taxa_engajamento": 3.2,
-   "reels_tempo_medio_assistido": 2698,
-   "reels_taxa_pulo": 0.879,
+   "taxa_engajamento": 3.1,
+   "reels_tempo_medio_assistido": 4147,
+   "reels_taxa_pulo": 0.853,
    "legenda": "Convulsão com febre: o que fazer? 🚨 Salve este vídeo!\n\nA convulsão febril acontece com a febre e é mais comum entre 6 meses e 5 anos. Assusta muito, mas costuma passar sozinha em poucos minutos.\n\nDurante a crise:\n✔️ deite a criança de lado, em lugar seguro\n✔️ marque o tempo da crise\n✔️ nada na boca e não segure os movimentos\n\nNão faça: banho frio, álcool no corpo ou dar líquido e remédio pela boca durante a crise.\n\n🚨 Ligue 192 se a crise durar mais de 5 minutos, se houver dificuldade para respirar ou lábios arroxeados, ou se a criança não acordar bem depois.\n\nToda primeira crise precisa de avaliação médica. Converse com o pediatra sobre como controlar a febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #convulsaofebril #febre #primeirossocorros #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -4106,16 +4122,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Prazer, eu sou a Dra. Flávia! 👋🩺",
    "link": "https://www.instagram.com/reel/DgDuf55h4Ck/",
-   "alcance": 119,
-   "visualizacoes": 180,
+   "alcance": 120,
+   "visualizacoes": 183,
    "curtidas": 24,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 25,
-   "taxa_engajamento": 21.0,
-   "reels_tempo_medio_assistido": 8115,
-   "reels_taxa_pulo": 0.492,
+   "taxa_engajamento": 20.8,
+   "reels_tempo_medio_assistido": 8023,
+   "reels_taxa_pulo": 0.5,
    "legenda": "Prazer, eu sou a Dra. Flávia! 👋🩺\n\nSou pediatra e atendo bebês e crianças no conforto da sua casa, em BH, Lagoa Santa e região. Sem trânsito, sem sala de espera e com o seu filho tranquilo no ambiente dele.\n\nAqui no perfil você encontra:\n✔️ dicas de saúde e cuidados do dia a dia\n✔️ mitos e verdades sobre a infância\n✔️ sinais de alerta: quando procurar o pediatra\n\nMe conta nos comentários: qual assunto você quer ver por aqui? 👇\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Agende sua consulta em casa pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -4807,14 +4823,14 @@
    "titulo": "Cuidar de uma criança doente já é um momento delicado.",
    "link": "https://www.instagram.com/reel/DXsP7eAAZaO/",
    "alcance": 512,
-   "visualizacoes": 737,
+   "visualizacoes": 738,
    "curtidas": 8,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 4,
    "interacoes": 12,
    "taxa_engajamento": 2.3,
-   "reels_tempo_medio_assistido": 5191,
+   "reels_tempo_medio_assistido": 5185,
    "reels_taxa_pulo": 0.789,
    "legenda": "Cuidar de uma criança doente já é um momento delicado.\n\nO ambiente onde esse cuidado acontece faz toda a diferença.\n\nO atendimento pediátrico domiciliar permite que seu filho seja avaliado com calma, no lugar onde ele se sente mais seguro: em casa.\n\nMais do que praticidade, é sobre oferecer um cuidado mais atento, mais tranquilo e realmente individualizado.\n\n📲 Agendamentos pelo WhatsApp \n (31) 97125-1555"
   },
@@ -5866,14 +5882,14 @@
    "tipo_instagram": "IMAGE",
    "titulo": "Uma breve explicação sobre a importância de se colocar os bebês de bruços, quando acordados e supervisionados por um adu",
    "link": "https://www.instagram.com/p/BeBUnmoA-vl/",
-   "alcance": 6,
+   "alcance": 7,
    "visualizacoes": 0,
    "curtidas": 36,
    "comentarios": 7,
    "salvamentos": 1,
    "compartilhamentos": 0,
    "interacoes": 44,
-   "taxa_engajamento": 733.3,
+   "taxa_engajamento": 628.6,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Uma breve explicação sobre a importância de se colocar os bebês de bruços, quando acordados e supervisionados por um adulto! Lembrando que a posição segura para o bebê dormir é de barriga pra cima!  #Repost @clinicaheads with @get_repost\n・・・\nÉ importante que os bebês fiquem de bruços, enquanto acordados e supervisionados para garantir que eles gastem tempo se fortalecendo. Há pesquisas que mostram que os bebês que não passam um tempo de bruços podem ter atraso no seu desenvolvimento motor, atrasando o tempo para se sentar ou rastejar, em comparação com bebês que passam mais tempo de bruços durante o dia.\n\nFicar de bruços é importante porque: • Fortalece o pescoço, ombro de seu bebê e demais músculos posteriores;\n• Incentiva o bebê para levantar a sua cabeça e ganhar mais controle da mesma;\n• Promove o rolar e o rastejar;\n• Ajuda evitar o desenvolvimento da cabeça achatada. \n#dicasheads #bebedebruços #fortalecimentodobebe #dicadesaude #infancia #bemestar #saude #bebe #medicina #instababy #clinicaheads #pediatra #pediatria #drgerdschreen"
