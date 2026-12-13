@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-12T06:05:06-03:00",
- "atualizado_em_texto": "12/12/26 06:05",
+ "atualizado_em": "2026-12-13T06:05:34-03:00",
+ "atualizado_em_texto": "13/12/26 06:05",
  "perfil": {
   "usuario": "pediatraflavia",
   "seguidores": 1331,
   "publicacoes": 126
  },
  "resumo_30d": {
-  "alcance": 1242,
-  "visualizacoes": 2582,
-  "contas_engajadas": 119,
-  "alcance_seguidores": 793,
-  "alcance_nao_seguidores": 451,
+  "alcance": 1135,
+  "visualizacoes": 2294,
+  "contas_engajadas": 94,
+  "alcance_seguidores": 695,
+  "alcance_nao_seguidores": 442,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
   "alcance": 3021,
-  "visualizacoes": 6453,
+  "visualizacoes": 6450,
   "contas_engajadas": 243,
   "alcance_seguidores": 1902,
   "alcance_nao_seguidores": 1121,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 3122,
-  "visualizacoes": 6877,
+  "alcance": 3123,
+  "visualizacoes": 6880,
   "contas_engajadas": 247,
   "alcance_seguidores": 1968,
-  "alcance_nao_seguidores": 1157,
+  "alcance_nao_seguidores": 1158,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-16",
-   "alcance": 0,
-   "visualizacoes": 0,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 0,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-17",
    "alcance": 0,
@@ -1644,11 +1635,20 @@
   },
   {
    "data": "2026-12-12",
-   "alcance": 1,
-   "visualizacoes": 22,
+   "alcance": 2,
+   "visualizacoes": 25,
    "contas_engajadas": 0,
    "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 1,
+   "alcance_nao_seguidores": 2,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-13",
+   "alcance": 0,
+   "visualizacoes": 0,
+   "contas_engajadas": 0,
+   "alcance_seguidores": 0,
+   "alcance_nao_seguidores": 0,
    "cliques_link_perfil": 0
   }
  ],
@@ -2241,6 +2241,10 @@
   {
    "data": "2026-12-12",
    "seguidores": 1331
+  },
+  {
+   "data": "2026-12-13",
+   "seguidores": 1331
   }
  ],
  "novos_seguidores": [
@@ -2587,19 +2591,23 @@
   {
    "data": "2026-12-11",
    "novos": 0
+  },
+  {
+   "data": "2026-12-12",
+   "novos": 0
   }
  ],
  "crescimento_seguidores": {
   "30d": {
    "horizonte_dias": 30,
    "seguidores_atual": 1331,
-   "novos_seguidores": 13,
+   "novos_seguidores": 12,
    "dias_com_novos": 30,
    "data_inicio": "2026-11-13",
    "seguidores_inicio": 1326,
    "variacao": 5,
    "variacao_pct": 0.38,
-   "dias_com_total": 30,
+   "dias_com_total": 31,
    "periodo_completo": true,
    "deixaram_de_seguir_estimado": 7,
    "serie": [
@@ -2722,6 +2730,10 @@
     {
      "data": "2026-12-12",
      "seguidores": 1331
+    },
+    {
+     "data": "2026-12-13",
+     "seguidores": 1331
     }
    ]
   },
@@ -2729,12 +2741,12 @@
    "horizonte_dias": 90,
    "seguidores_atual": 1331,
    "novos_seguidores": 36,
-   "dias_com_novos": 86,
+   "dias_com_novos": 87,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 6,
    "variacao_pct": 0.45,
-   "dias_com_total": 54,
+   "dias_com_total": 55,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 21,
    "serie": [
@@ -2952,6 +2964,10 @@
     },
     {
      "data": "2026-12-12",
+     "seguidores": 1331
+    },
+    {
+     "data": "2026-12-13",
      "seguidores": 1331
     }
    ]
@@ -2960,12 +2976,12 @@
    "horizonte_dias": 180,
    "seguidores_atual": 1331,
    "novos_seguidores": 36,
-   "dias_com_novos": 86,
+   "dias_com_novos": 87,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 6,
    "variacao_pct": 0.45,
-   "dias_com_total": 54,
+   "dias_com_total": 55,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 21,
    "serie": [
@@ -3183,6 +3199,10 @@
     },
     {
      "data": "2026-12-12",
+     "seguidores": 1331
+    },
+    {
+     "data": "2026-12-13",
      "seguidores": 1331
     }
    ]
@@ -4022,16 +4042,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Cólica do bebê: o que ajuda de verdade? 👶",
    "link": "https://www.instagram.com/reel/DgQmiXDBcxV/",
-   "alcance": 21,
-   "visualizacoes": 25,
+   "alcance": 22,
+   "visualizacoes": 26,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 9.5,
-   "reels_tempo_medio_assistido": 3985,
-   "reels_taxa_pulo": 0.75,
+   "taxa_engajamento": 9.1,
+   "reels_tempo_medio_assistido": 3832,
+   "reels_taxa_pulo": 0.762,
    "legenda": "Cólica do bebê: o que ajuda de verdade? 👶\n\nA cólica começa nas primeiras semanas e costuma melhorar até os 3 a 4 meses. O choro é forte e muitas vezes aparece no fim da tarde.\n\nO que ajuda:\n✔️ colo, contato pele a pele e balanço suave\n✔️ massagem na barriga e bicicletinha com as perninhas\n✔️ ambiente calmo, luz baixa e som suave\n\nEvite chás e remédios sem orientação. E cuide de você também: peça ajuda e reveze com alguém. 💛\n\n⚠️ Procure o pediatra se houver febre, vômitos, recusa para mamar, pouco ganho de peso ou choro diferente do habitual, que não acalma.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #colicadobebe #colica #recemnascido #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -4062,16 +4082,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Dengue em criança: conheça os sinais de alerta 🦟",
    "link": "https://www.instagram.com/reel/DgLc3NUBpqK/",
-   "alcance": 19,
+   "alcance": 20,
    "visualizacoes": 24,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 10.5,
-   "reels_tempo_medio_assistido": 2290,
-   "reels_taxa_pulo": 0.75,
+   "taxa_engajamento": 10.0,
+   "reels_tempo_medio_assistido": 2200,
+   "reels_taxa_pulo": 0.8,
    "legenda": "Dengue em criança: conheça os sinais de alerta 🦟\n\nSintomas comuns: febre alta de início súbito, dor no corpo, na cabeça e atrás dos olhos e manchas vermelhas na pele.\n\n⚠️ Atenção: os sinais de alarme costumam aparecer quando a febre baixa, entre o 3º e o 7º dia. Não é hora de relaxar!\n\n🚨 Procure atendimento imediatamente se houver:\n✔️ vômitos que não param ou dor de barriga forte\n✔️ sangramento de nariz ou gengiva\n✔️ criança muito sonolenta, irritada ou mole\n✔️ mãos e pés frios, tontura ou pouco xixi\n\nEm casa: muito líquido (água, soro, sucos naturais) e nada de AAS nem anti-inflamatório. Teve febre? Procure avaliação médica.\n\nE não esqueça: elimine água parada e use repelente adequado para a idade.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #dengue #denguenacrianca #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
