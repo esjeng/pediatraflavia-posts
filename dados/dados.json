@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-13T06:05:34-03:00",
- "atualizado_em_texto": "13/12/26 06:05",
+ "atualizado_em": "2026-12-14T06:05:21-03:00",
+ "atualizado_em_texto": "14/12/26 06:05",
  "perfil": {
   "usuario": "pediatraflavia",
   "seguidores": 1331,
   "publicacoes": 126
  },
  "resumo_30d": {
-  "alcance": 1135,
-  "visualizacoes": 2294,
-  "contas_engajadas": 94,
-  "alcance_seguidores": 695,
-  "alcance_nao_seguidores": 442,
+  "alcance": 1070,
+  "visualizacoes": 2184,
+  "contas_engajadas": 87,
+  "alcance_seguidores": 634,
+  "alcance_nao_seguidores": 438,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 3021,
-  "visualizacoes": 6450,
+  "alcance": 3023,
+  "visualizacoes": 6453,
   "contas_engajadas": 243,
   "alcance_seguidores": 1902,
-  "alcance_nao_seguidores": 1121,
+  "alcance_nao_seguidores": 1123,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 3123,
-  "visualizacoes": 6880,
+  "alcance": 3125,
+  "visualizacoes": 6883,
   "contas_engajadas": 247,
   "alcance_seguidores": 1968,
-  "alcance_nao_seguidores": 1158,
+  "alcance_nao_seguidores": 1160,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-17",
-   "alcance": 0,
-   "visualizacoes": 0,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 0,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-18",
    "alcance": 1,
@@ -1644,6 +1635,15 @@
   },
   {
    "data": "2026-12-13",
+   "alcance": 2,
+   "visualizacoes": 3,
+   "contas_engajadas": 0,
+   "alcance_seguidores": 0,
+   "alcance_nao_seguidores": 2,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-14",
    "alcance": 0,
    "visualizacoes": 0,
    "contas_engajadas": 0,
@@ -1656,12 +1656,12 @@
   {
    "cidade": "Belo Horizonte",
    "estado": "Minas Gerais",
-   "seguidores": 443
+   "seguidores": 445
   },
   {
    "cidade": "Montes Claros",
    "estado": "Minas Gerais",
-   "seguidores": 91
+   "seguidores": 90
   },
   {
    "cidade": "Vespasiano",
@@ -1676,12 +1676,12 @@
   {
    "cidade": "Lagoa Santa",
    "estado": "Minas Gerais",
-   "seguidores": 43
+   "seguidores": 42
   },
   {
    "cidade": "Cordeiro",
    "estado": "Rio de Janeiro",
-   "seguidores": 40
+   "seguidores": 39
   },
   {
    "cidade": "São Paulo",
@@ -1694,14 +1694,14 @@
    "seguidores": 20
   },
   {
-   "cidade": "Nova Lima",
+   "cidade": "Pará",
    "estado": "Minas Gerais",
    "seguidores": 19
   },
   {
-   "cidade": "Pará",
+   "cidade": "Nova Lima",
    "estado": "Minas Gerais",
-   "seguidores": 19
+   "seguidores": 18
   },
   {
    "cidade": "Betim",
@@ -1709,14 +1709,14 @@
    "seguidores": 15
   },
   {
-   "cidade": "Santa Luzia",
+   "cidade": "São José da Lapa",
    "estado": "Minas Gerais",
    "seguidores": 13
   },
   {
-   "cidade": "São José da Lapa",
+   "cidade": "Santa Luzia",
    "estado": "Minas Gerais",
-   "seguidores": 12
+   "seguidores": 13
   },
   {
    "cidade": "Pedro Leopoldo",
@@ -1739,13 +1739,13 @@
    "seguidores": 8
   },
   {
-   "cidade": "Goiânia",
-   "estado": "Goiás",
+   "cidade": "Fortaleza",
+   "estado": "Ceará",
    "seguidores": 8
   },
   {
-   "cidade": "Fortaleza",
-   "estado": "Ceará",
+   "cidade": "Goiânia",
+   "estado": "Goiás",
    "seguidores": 8
   },
   {
@@ -1764,11 +1764,6 @@
    "seguidores": 6
   },
   {
-   "cidade": "Cantagalo",
-   "estado": "Rio de Janeiro",
-   "seguidores": 5
-  },
-  {
    "cidade": "Divinópolis",
    "estado": "Minas Gerais",
    "seguidores": 4
@@ -1779,18 +1774,23 @@
    "seguidores": 4
   },
   {
+   "cidade": "Teresina",
+   "estado": "Piauí",
+   "seguidores": 4
+  },
+  {
    "cidade": "Brasília",
    "estado": "Federal District",
    "seguidores": 4
   },
   {
-   "cidade": "Curvelo",
-   "estado": "Minas Gerais",
+   "cidade": "Cantagalo",
+   "estado": "Rio de Janeiro",
    "seguidores": 4
   },
   {
-   "cidade": "Curitiba",
-   "estado": "Paraná",
+   "cidade": "Curvelo",
+   "estado": "Minas Gerais",
    "seguidores": 4
   },
   {
@@ -1819,8 +1819,8 @@
    "seguidores": 3
   },
   {
-   "cidade": "Teresina",
-   "estado": "Piauí",
+   "cidade": "Capitão Enéas",
+   "estado": "Minas Gerais",
    "seguidores": 3
   },
   {
@@ -1869,13 +1869,13 @@
    "seguidores": 3
   },
   {
-   "cidade": "São Joaquim de Bicas",
-   "estado": "Minas Gerais",
+   "cidade": "Taguatinga",
+   "estado": "Federal District",
    "seguidores": 3
   },
   {
-   "cidade": "Taguatinga",
-   "estado": "Federal District",
+   "cidade": "Curitiba",
+   "estado": "Paraná",
    "seguidores": 3
   }
  ],
@@ -1888,12 +1888,12 @@
   {
    "genero": "Feminino",
    "faixa_etaria": "18-24",
-   "seguidores": 13
+   "seguidores": 12
   },
   {
    "genero": "Feminino",
    "faixa_etaria": "25-34",
-   "seguidores": 145
+   "seguidores": 146
   },
   {
    "genero": "Feminino",
@@ -1923,12 +1923,12 @@
   {
    "genero": "Masculino",
    "faixa_etaria": "25-34",
-   "seguidores": 33
+   "seguidores": 34
   },
   {
    "genero": "Masculino",
    "faixa_etaria": "35-44",
-   "seguidores": 79
+   "seguidores": 78
   },
   {
    "genero": "Masculino",
@@ -1988,15 +1988,15 @@
   },
   {
    "faixa_etaria": "18-24",
-   "seguidores": 35
+   "seguidores": 34
   },
   {
    "faixa_etaria": "25-34",
-   "seguidores": 240
+   "seguidores": 242
   },
   {
    "faixa_etaria": "35-44",
-   "seguidores": 550
+   "seguidores": 549
   },
   {
    "faixa_etaria": "45-54",
@@ -2244,6 +2244,10 @@
   },
   {
    "data": "2026-12-13",
+   "seguidores": 1331
+  },
+  {
+   "data": "2026-12-14",
    "seguidores": 1331
   }
  ],
@@ -2595,6 +2599,10 @@
   {
    "data": "2026-12-12",
    "novos": 0
+  },
+  {
+   "data": "2026-12-13",
+   "novos": 0
   }
  ],
  "crescimento_seguidores": {
@@ -2603,18 +2611,14 @@
    "seguidores_atual": 1331,
    "novos_seguidores": 12,
    "dias_com_novos": 30,
-   "data_inicio": "2026-11-13",
-   "seguidores_inicio": 1326,
-   "variacao": 5,
-   "variacao_pct": 0.38,
+   "data_inicio": "2026-11-14",
+   "seguidores_inicio": 1327,
+   "variacao": 4,
+   "variacao_pct": 0.3,
    "dias_com_total": 31,
    "periodo_completo": true,
-   "deixaram_de_seguir_estimado": 7,
+   "deixaram_de_seguir_estimado": 8,
    "serie": [
-    {
-     "data": "2026-11-13",
-     "seguidores": 1326
-    },
     {
      "data": "2026-11-14",
      "seguidores": 1327
@@ -2733,6 +2737,10 @@
     },
     {
      "data": "2026-12-13",
+     "seguidores": 1331
+    },
+    {
+     "data": "2026-12-14",
      "seguidores": 1331
     }
    ]
@@ -2741,12 +2749,12 @@
    "horizonte_dias": 90,
    "seguidores_atual": 1331,
    "novos_seguidores": 36,
-   "dias_com_novos": 87,
+   "dias_com_novos": 88,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 6,
    "variacao_pct": 0.45,
-   "dias_com_total": 55,
+   "dias_com_total": 56,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 21,
    "serie": [
@@ -2968,6 +2976,10 @@
     },
     {
      "data": "2026-12-13",
+     "seguidores": 1331
+    },
+    {
+     "data": "2026-12-14",
      "seguidores": 1331
     }
    ]
@@ -2976,12 +2988,12 @@
    "horizonte_dias": 180,
    "seguidores_atual": 1331,
    "novos_seguidores": 36,
-   "dias_com_novos": 87,
+   "dias_com_novos": 88,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 6,
    "variacao_pct": 0.45,
-   "dias_com_total": 55,
+   "dias_com_total": 56,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 21,
    "serie": [
@@ -3203,6 +3215,10 @@
     },
     {
      "data": "2026-12-13",
+     "seguidores": 1331
+    },
+    {
+     "data": "2026-12-14",
      "seguidores": 1331
     }
    ]
@@ -3656,7 +3672,7 @@
    "formato": "Reels",
    "posts": 35,
    "alcance_medio": 62,
-   "taxa_engajamento": 29.2
+   "taxa_engajamento": 29.1
   },
   {
    "formato": "Carrossel",
@@ -3840,16 +3856,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Febre: como medir a temperatura do jeito certo? 🌡️",
    "link": "https://www.instagram.com/reel/Dgin_cfqolj/",
-   "alcance": 127,
-   "visualizacoes": 134,
+   "alcance": 128,
+   "visualizacoes": 137,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
    "taxa_engajamento": 0.8,
-   "reels_tempo_medio_assistido": 2491,
-   "reels_taxa_pulo": 0.952,
+   "reels_tempo_medio_assistido": 2880,
+   "reels_taxa_pulo": 0.944,
    "legenda": "Febre: como medir a temperatura do jeito certo? 🌡️\n\nUse termômetro digital (nada de mercúrio). Mão na testa não é confiável!\n\nPasso a passo:\n✔️ seque a axila\n✔️ mantenha o braço junto ao corpo até o termômetro apitar\n✔️ não meça logo depois do banho ou com a criança muito agasalhada\n\nÉ febre quando a temperatura na axila chega a 37,8 °C ou mais.\n\n⚠️ Procure atendimento se for um bebê com menos de 3 meses com febre, se a febre durar mais de 3 dias ou se a criança estiver abatida, mesmo sem febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #febre #termometro #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -3860,16 +3876,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Coceira que piora à noite? 😣 Pode ser escabiose (sarna)!",
    "link": "https://www.instagram.com/reel/Dfr7GgAignI/",
-   "alcance": 121,
-   "visualizacoes": 181,
+   "alcance": 122,
+   "visualizacoes": 182,
    "curtidas": 22,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 22,
-   "taxa_engajamento": 18.2,
-   "reels_tempo_medio_assistido": 12435,
-   "reels_taxa_pulo": 0.441,
+   "taxa_engajamento": 18.0,
+   "reels_tempo_medio_assistido": 12734,
+   "reels_taxa_pulo": 0.437,
    "legenda": "Coceira que piora à noite? 😣 Pode ser escabiose (sarna)!\n\nA escabiose é causada por um ácaro minúsculo que entra na pele e provoca muita coceira. Não tem nada a ver com falta de higiene: qualquer família pode pegar. Ela passa pelo contato prolongado de pele com pele e, com menos frequência, por roupas, toalhas e roupas de cama compartilhadas.\n\nSinais comuns:\n✔️ coceira intensa, pior à noite\n✔️ bolinhas entre os dedos, nos punhos e nas axilas\n✔️ nos bebês: palmas das mãos, plantas dos pés, rosto e couro cabeludo\n\nO tratamento é feito com medicamento receitado pelo pediatra, e todos da casa tratam juntos, no mesmo dia, mesmo quem não tem coceira.\n\nEm casa: lave roupas, toalhas e lençóis com água quente ou passe a ferro, guarde em saco fechado por 7 dias o que não puder ser lavado e mantenha as unhas das crianças bem curtinhas.\n\nSem orientação, não: nada de remédio por conta própria.\n\n⚠️ A coceira pode continuar por algumas semanas depois do tratamento. Procure o pediatra se ela não melhorar ou se aparecerem novas bolinhas.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #escabiose #sarna #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   }
  ],
@@ -3902,16 +3918,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Febre: como medir a temperatura do jeito certo? 🌡️",
    "link": "https://www.instagram.com/reel/Dgin_cfqolj/",
-   "alcance": 127,
-   "visualizacoes": 134,
+   "alcance": 128,
+   "visualizacoes": 137,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
    "taxa_engajamento": 0.8,
-   "reels_tempo_medio_assistido": 2491,
-   "reels_taxa_pulo": 0.952,
+   "reels_tempo_medio_assistido": 2880,
+   "reels_taxa_pulo": 0.944,
    "legenda": "Febre: como medir a temperatura do jeito certo? 🌡️\n\nUse termômetro digital (nada de mercúrio). Mão na testa não é confiável!\n\nPasso a passo:\n✔️ seque a axila\n✔️ mantenha o braço junto ao corpo até o termômetro apitar\n✔️ não meça logo depois do banho ou com a criança muito agasalhada\n\nÉ febre quando a temperatura na axila chega a 37,8 °C ou mais.\n\n⚠️ Procure atendimento se for um bebê com menos de 3 meses com febre, se a febre durar mais de 3 dias ou se a criança estiver abatida, mesmo sem febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #febre #termometro #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -4342,16 +4358,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Coceira que piora à noite? 😣 Pode ser escabiose (sarna)!",
    "link": "https://www.instagram.com/reel/Dfr7GgAignI/",
-   "alcance": 121,
-   "visualizacoes": 181,
+   "alcance": 122,
+   "visualizacoes": 182,
    "curtidas": 22,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 22,
-   "taxa_engajamento": 18.2,
-   "reels_tempo_medio_assistido": 12435,
-   "reels_taxa_pulo": 0.441,
+   "taxa_engajamento": 18.0,
+   "reels_tempo_medio_assistido": 12734,
+   "reels_taxa_pulo": 0.437,
    "legenda": "Coceira que piora à noite? 😣 Pode ser escabiose (sarna)!\n\nA escabiose é causada por um ácaro minúsculo que entra na pele e provoca muita coceira. Não tem nada a ver com falta de higiene: qualquer família pode pegar. Ela passa pelo contato prolongado de pele com pele e, com menos frequência, por roupas, toalhas e roupas de cama compartilhadas.\n\nSinais comuns:\n✔️ coceira intensa, pior à noite\n✔️ bolinhas entre os dedos, nos punhos e nas axilas\n✔️ nos bebês: palmas das mãos, plantas dos pés, rosto e couro cabeludo\n\nO tratamento é feito com medicamento receitado pelo pediatra, e todos da casa tratam juntos, no mesmo dia, mesmo quem não tem coceira.\n\nEm casa: lave roupas, toalhas e lençóis com água quente ou passe a ferro, guarde em saco fechado por 7 dias o que não puder ser lavado e mantenha as unhas das crianças bem curtinhas.\n\nSem orientação, não: nada de remédio por conta própria.\n\n⚠️ A coceira pode continuar por algumas semanas depois do tratamento. Procure o pediatra se ela não melhorar ou se aparecerem novas bolinhas.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #escabiose #sarna #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
