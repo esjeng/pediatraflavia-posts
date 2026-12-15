@@ -1142,11 +1142,12 @@
    "descricao": "Dezembro Vermelho: piscina inflável também afoga",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-19-piscina-inflavel",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
    "legenda": "legenda.txt",
    "video": "reels.mp4",
-   "capa": "capa.jpg"
+   "capa": "capa.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 17h37 (APROVADO PISCINA)."
   },
   {
    "id": "2026-12-15-reels-19-piscina-inflavel-story",
@@ -1155,9 +1156,10 @@
    "descricao": "Story: Dezembro Vermelho: piscina inflável também afoga",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-19-piscina-inflavel",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
-   "imagem": "story.jpg"
+   "imagem": "story.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 17h37 (APROVADO PISCINA)."
   },
   {
    "id": "2026-12-16-coqueluche",
