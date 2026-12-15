@@ -1168,7 +1168,7 @@
    "descricao": "Coqueluche voltou: sinais e como proteger o bebê",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/2026-12-16-coqueluche",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
    "legenda": "legenda.txt",
    "imagens": [
@@ -1178,7 +1178,8 @@
     "coqueluche-04.jpg",
     "coqueluche-05.jpg",
     "coqueluche-06.jpg"
-   ]
+   ],
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-16-coqueluche-story",
@@ -1187,9 +1188,10 @@
    "descricao": "Story: Coqueluche voltou: sinais e como proteger o bebê",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/2026-12-16-coqueluche",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
-   "imagem": "story.jpg"
+   "imagem": "story.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-17-reels-20-banho-febre",
@@ -1198,11 +1200,12 @@
    "descricao": "Mito ou verdade: criança com febre não pode tomar banho?",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-20-banho-febre",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
    "legenda": "legenda.txt",
    "video": "reels.mp4",
-   "capa": "capa.jpg"
+   "capa": "capa.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-17-reels-20-banho-febre-story",
@@ -1211,9 +1214,10 @@
    "descricao": "Story: Mito ou verdade: criança com febre não pode tomar banho?",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-20-banho-febre",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
-   "imagem": "story.jpg"
+   "imagem": "story.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-18-reels-21-pilha-botao",
@@ -1222,11 +1226,12 @@
    "descricao": "Pilha botão e ímãs: o perigo escondido nos presentes",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-21-pilha-botao",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
    "legenda": "legenda.txt",
    "video": "reels.mp4",
-   "capa": "capa.jpg"
+   "capa": "capa.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-18-reels-21-pilha-botao-story",
@@ -1235,9 +1240,10 @@
    "descricao": "Story: Pilha botão e ímãs: o perigo escondido nos presentes",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-21-pilha-botao",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
-   "imagem": "story.jpg"
+   "imagem": "story.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-19-cadeirinha",
@@ -1246,7 +1252,7 @@
    "descricao": "Viagem de carro: a cadeirinha certa para cada idade",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/2026-12-19-cadeirinha",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
    "legenda": "legenda.txt",
    "imagens": [
@@ -1256,7 +1262,8 @@
     "cadeirinha-04.jpg",
     "cadeirinha-05.jpg",
     "cadeirinha-06.jpg"
-   ]
+   ],
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-19-cadeirinha-story",
@@ -1265,9 +1272,10 @@
    "descricao": "Story: Viagem de carro: a cadeirinha certa para cada idade",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/2026-12-19-cadeirinha",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
-   "imagem": "story.jpg"
+   "imagem": "story.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-20-reels-22-sarampo",
@@ -1276,11 +1284,12 @@
    "descricao": "Sarampo: caderneta em dia antes de viajar",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-22-sarampo",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
    "legenda": "legenda.txt",
    "video": "reels.mp4",
-   "capa": "capa.jpg"
+   "capa": "capa.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-20-reels-22-sarampo-story",
@@ -1289,9 +1298,10 @@
    "descricao": "Story: Sarampo: caderneta em dia antes de viajar",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-22-sarampo",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
-   "imagem": "story.jpg"
+   "imagem": "story.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-21-reels-23-intoxicacao",
@@ -1300,11 +1310,12 @@
    "descricao": "Intoxicação em casa: produtos de limpeza e remédios",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-23-intoxicacao",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
    "legenda": "legenda.txt",
    "video": "reels.mp4",
-   "capa": "capa.jpg"
+   "capa": "capa.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-21-reels-23-intoxicacao-story",
@@ -1313,9 +1324,10 @@
    "descricao": "Story: Intoxicação em casa: produtos de limpeza e remédios",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-23-intoxicacao",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
-   "imagem": "story.jpg"
+   "imagem": "story.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-22-marcos-9-18-24",
@@ -1324,7 +1336,7 @@
    "descricao": "Desenvolvimento: o que observar aos 9, 18 e 24 meses",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/2026-12-22-marcos-9-18-24",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
    "legenda": "legenda.txt",
    "imagens": [
@@ -1334,7 +1346,8 @@
     "marcos-04.jpg",
     "marcos-05.jpg",
     "marcos-06.jpg"
-   ]
+   ],
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-22-marcos-9-18-24-story",
@@ -1343,9 +1356,10 @@
    "descricao": "Story: Desenvolvimento: o que observar aos 9, 18 e 24 meses",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/2026-12-22-marcos-9-18-24",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
-   "imagem": "story.jpg"
+   "imagem": "story.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-23-reels-24-vomito",
@@ -1354,11 +1368,12 @@
    "descricao": "Vômito na criança: quando se preocupar",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-24-vomito",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
    "legenda": "legenda.txt",
    "video": "reels.mp4",
-   "capa": "capa.jpg"
+   "capa": "capa.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-23-reels-24-vomito-story",
@@ -1367,9 +1382,10 @@
    "descricao": "Story: Vômito na criança: quando se preocupar",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-24-vomito",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
-   "imagem": "story.jpg"
+   "imagem": "story.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-24-natal-seguro",
@@ -1378,7 +1394,7 @@
    "descricao": "Natal seguro em casa: 5 cuidados",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/2026-12-24-natal-seguro",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
    "legenda": "legenda.txt",
    "imagens": [
@@ -1386,7 +1402,8 @@
     "natal-02.jpg",
     "natal-03.jpg",
     "natal-04.jpg"
-   ]
+   ],
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-24-natal-seguro-story",
@@ -1395,9 +1412,10 @@
    "descricao": "Story: Natal seguro em casa: 5 cuidados",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/2026-12-24-natal-seguro",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
-   "imagem": "story.jpg"
+   "imagem": "story.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-25-reels-25-feliz-natal",
@@ -1406,11 +1424,12 @@
    "descricao": "Feliz Natal da Dra. Flávia",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-25-feliz-natal",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
    "legenda": "legenda.txt",
    "video": "reels.mp4",
-   "capa": "capa.jpg"
+   "capa": "capa.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-25-reels-25-feliz-natal-story",
@@ -1419,9 +1438,10 @@
    "descricao": "Story: Feliz Natal da Dra. Flávia",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-25-feliz-natal",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
-   "imagem": "story.jpg"
+   "imagem": "story.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-26-reels-26-ouvido-nadador",
@@ -1430,11 +1450,12 @@
    "descricao": "Ouvido de nadador: dor de ouvido depois da piscina",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-26-ouvido-nadador",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
    "legenda": "legenda.txt",
    "video": "reels.mp4",
-   "capa": "capa.jpg"
+   "capa": "capa.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-26-reels-26-ouvido-nadador-story",
@@ -1443,9 +1464,10 @@
    "descricao": "Story: Ouvido de nadador: dor de ouvido depois da piscina",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-26-ouvido-nadador",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
-   "imagem": "story.jpg"
+   "imagem": "story.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-27-mito-sorvete-garganta",
@@ -1454,7 +1476,7 @@
    "descricao": "Mito ou verdade: sorvete dá dor de garganta?",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/2026-12-27-mito-sorvete-garganta",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
    "legenda": "legenda.txt",
    "imagens": [
@@ -1463,7 +1485,8 @@
     "sorvete-03.jpg",
     "sorvete-04.jpg",
     "sorvete-05.jpg"
-   ]
+   ],
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-27-mito-sorvete-garganta-story",
@@ -1472,9 +1495,10 @@
    "descricao": "Story: Mito ou verdade: sorvete dá dor de garganta?",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/2026-12-27-mito-sorvete-garganta",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
-   "imagem": "story.jpg"
+   "imagem": "story.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-28-reels-27-diarreia-verao",
@@ -1483,11 +1507,12 @@
    "descricao": "Diarreia no verão: hidratação e sinais de alerta",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-27-diarreia-verao",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
    "legenda": "legenda.txt",
    "video": "reels.mp4",
-   "capa": "capa.jpg"
+   "capa": "capa.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-28-reels-27-diarreia-verao-story",
@@ -1496,9 +1521,10 @@
    "descricao": "Story: Diarreia no verão: hidratação e sinais de alerta",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-27-diarreia-verao",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
-   "imagem": "story.jpg"
+   "imagem": "story.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-29-kit-viagem",
@@ -1507,7 +1533,7 @@
    "descricao": "Kit saúde da criança para a viagem",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/2026-12-29-kit-viagem",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
    "legenda": "legenda.txt",
    "imagens": [
@@ -1516,7 +1542,8 @@
     "viagem-03.jpg",
     "viagem-04.jpg",
     "viagem-05.jpg"
-   ]
+   ],
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-29-kit-viagem-story",
@@ -1525,9 +1552,10 @@
    "descricao": "Story: Kit saúde da criança para a viagem",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/2026-12-29-kit-viagem",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
-   "imagem": "story.jpg"
+   "imagem": "story.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-30-reels-28-telas-ferias",
@@ -1536,11 +1564,12 @@
    "descricao": "Telas nas férias: quanto tempo por idade",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-28-telas-ferias",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
    "legenda": "legenda.txt",
    "video": "reels.mp4",
-   "capa": "capa.jpg"
+   "capa": "capa.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-30-reels-28-telas-ferias-story",
@@ -1549,9 +1578,10 @@
    "descricao": "Story: Telas nas férias: quanto tempo por idade",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-28-telas-ferias",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
-   "imagem": "story.jpg"
+   "imagem": "story.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-31-reels-29-reveillon",
@@ -1560,11 +1590,12 @@
    "descricao": "Réveillon seguro: fogos e barulho (Feliz 2027)",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-29-reveillon",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
    "legenda": "legenda.txt",
    "video": "reels.mp4",
-   "capa": "capa.jpg"
+   "capa": "capa.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   },
   {
    "id": "2026-12-31-reels-29-reveillon-story",
@@ -1573,9 +1604,10 @@
    "descricao": "Story: Réveillon seguro: fogos e barulho (Feliz 2027)",
    "sha": "1ed044825e28b69fe32590f0a260c6c7aeb714bc",
    "pasta": "posts/reels-29-reveillon",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27613119dc078c",
-   "imagem": "story.jpg"
+   "imagem": "story.jpg",
+   "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
   }
  ]
 }
