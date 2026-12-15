@@ -133,7 +133,7 @@ def camadas(pw, p):
             if a == 'count':
                 alvo = int(pg.evaluate(f"document.querySelector('#s{si} #bn').textContent"))
                 ims = []
-                for v in range(alvo + 1):
+                for v in range(alvo - 7 if alvo > 100 else 0, alvo + 1):
                     pg.evaluate(f"document.querySelector('#s{si} #bn').textContent='{v}'")
                     pg.screenshot(path=str(TMP / '_l.png'), omit_background=True, clip=clip, full_page=True)
                     ims.append(Image.open(TMP / '_l.png').convert('RGBA').copy())
