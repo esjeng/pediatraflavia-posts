@@ -1616,11 +1616,12 @@
    "descricao": "Feliz Ano Novo: que em 2027 possamos continuar juntos",
    "sha": "742cfa427eda140f4365bdf91c89ee23e3579103",
    "pasta": "posts/reels-30-feliz-2027",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27ba54f3d1b084",
    "legenda": "legenda.txt",
    "video": "reels.mp4",
-   "capa": "capa.jpg"
+   "capa": "capa.jpg",
+   "obs": "Liberado pelo Edilson em 15/12 18h41."
   },
   {
    "id": "2027-01-01-reels-30-feliz-2027-story",
@@ -1629,9 +1630,10 @@
    "descricao": "Story: Feliz Ano Novo: que em 2027 possamos continuar juntos",
    "sha": "742cfa427eda140f4365bdf91c89ee23e3579103",
    "pasta": "posts/reels-30-feliz-2027",
-   "aprovado": false,
+   "aprovado": true,
    "thread": "1a27ba54f3d1b084",
-   "imagem": "story.jpg"
+   "imagem": "story.jpg",
+   "obs": "Liberado pelo Edilson em 15/12 18h41."
   }
  ]
 }
