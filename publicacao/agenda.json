@@ -1608,6 +1608,30 @@
    "thread": "1a27613119dc078c",
    "imagem": "story.jpg",
    "obs": "Aprovado pela Dra. Flávia em 15/12 18h36 (APROVADO TODOS)."
+  },
+  {
+   "id": "2027-01-01-reels-30-feliz-2027",
+   "quando": "2027-01-01T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Feliz Ano Novo: que em 2027 possamos continuar juntos",
+   "sha": "742cfa427eda140f4365bdf91c89ee23e3579103",
+   "pasta": "posts/reels-30-feliz-2027",
+   "aprovado": false,
+   "thread": "1a27ba54f3d1b084",
+   "legenda": "legenda.txt",
+   "video": "reels.mp4",
+   "capa": "capa.jpg"
+  },
+  {
+   "id": "2027-01-01-reels-30-feliz-2027-story",
+   "quando": "2027-01-01T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Feliz Ano Novo: que em 2027 possamos continuar juntos",
+   "sha": "742cfa427eda140f4365bdf91c89ee23e3579103",
+   "pasta": "posts/reels-30-feliz-2027",
+   "aprovado": false,
+   "thread": "1a27ba54f3d1b084",
+   "imagem": "story.jpg"
   }
  ]
 }
