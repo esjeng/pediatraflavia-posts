@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-14T06:05:21-03:00",
- "atualizado_em_texto": "14/12/26 06:05",
+ "atualizado_em": "2026-12-15T06:05:39-03:00",
+ "atualizado_em_texto": "15/12/26 06:05",
  "perfil": {
   "usuario": "pediatraflavia",
   "seguidores": 1331,
   "publicacoes": 126
  },
  "resumo_30d": {
-  "alcance": 1070,
-  "visualizacoes": 2184,
-  "contas_engajadas": 87,
-  "alcance_seguidores": 634,
+  "alcance": 1035,
+  "visualizacoes": 2104,
+  "contas_engajadas": 82,
+  "alcance_seguidores": 599,
   "alcance_nao_seguidores": 438,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 3023,
-  "visualizacoes": 6453,
+  "alcance": 3024,
+  "visualizacoes": 6456,
   "contas_engajadas": 243,
   "alcance_seguidores": 1902,
-  "alcance_nao_seguidores": 1123,
+  "alcance_nao_seguidores": 1124,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 3125,
-  "visualizacoes": 6883,
+  "alcance": 3126,
+  "visualizacoes": 6886,
   "contas_engajadas": 247,
   "alcance_seguidores": 1968,
-  "alcance_nao_seguidores": 1160,
+  "alcance_nao_seguidores": 1161,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-18",
-   "alcance": 1,
-   "visualizacoes": 0,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 1,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-19",
    "alcance": 0,
@@ -1644,6 +1635,15 @@
   },
   {
    "data": "2026-12-14",
+   "alcance": 2,
+   "visualizacoes": 3,
+   "contas_engajadas": 0,
+   "alcance_seguidores": 0,
+   "alcance_nao_seguidores": 2,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-15",
    "alcance": 0,
    "visualizacoes": 0,
    "contas_engajadas": 0,
@@ -1666,12 +1666,12 @@
   {
    "cidade": "Vespasiano",
    "estado": "Minas Gerais",
-   "seguidores": 79
+   "seguidores": 80
   },
   {
    "cidade": "Contagem",
    "estado": "Minas Gerais",
-   "seguidores": 51
+   "seguidores": 49
   },
   {
    "cidade": "Lagoa Santa",
@@ -1691,7 +1691,7 @@
   {
    "cidade": "Ribeirão das Neves",
    "estado": "Minas Gerais",
-   "seguidores": 20
+   "seguidores": 21
   },
   {
    "cidade": "Pará",
@@ -1719,13 +1719,13 @@
    "seguidores": 13
   },
   {
-   "cidade": "Pedro Leopoldo",
-   "estado": "Minas Gerais",
-   "seguidores": 12
-  },
-  {
    "cidade": "Rio de Janeiro",
    "estado": "Rio de Janeiro",
+   "seguidores": 11
+  },
+  {
+   "cidade": "Pedro Leopoldo",
+   "estado": "Minas Gerais",
    "seguidores": 11
   },
   {
@@ -1739,13 +1739,13 @@
    "seguidores": 8
   },
   {
-   "cidade": "Fortaleza",
-   "estado": "Ceará",
+   "cidade": "Goiânia",
+   "estado": "Goiás",
    "seguidores": 8
   },
   {
-   "cidade": "Goiânia",
-   "estado": "Goiás",
+   "cidade": "Fortaleza",
+   "estado": "Ceará",
    "seguidores": 8
   },
   {
@@ -1762,6 +1762,11 @@
    "cidade": "Conselheiro Lafaiete",
    "estado": "Minas Gerais",
    "seguidores": 6
+  },
+  {
+   "cidade": "Cantagalo",
+   "estado": "Rio de Janeiro",
+   "seguidores": 5
   },
   {
    "cidade": "Divinópolis",
@@ -1781,11 +1786,6 @@
   {
    "cidade": "Brasília",
    "estado": "Federal District",
-   "seguidores": 4
-  },
-  {
-   "cidade": "Cantagalo",
-   "estado": "Rio de Janeiro",
    "seguidores": 4
   },
   {
@@ -1829,8 +1829,8 @@
    "seguidores": 3
   },
   {
-   "cidade": "Varginha",
-   "estado": "Minas Gerais",
+   "cidade": "Guarulhos",
+   "estado": "São Paulo",
    "seguidores": 3
   },
   {
@@ -1869,13 +1869,13 @@
    "seguidores": 3
   },
   {
-   "cidade": "Taguatinga",
-   "estado": "Federal District",
+   "cidade": "Curitiba",
+   "estado": "Paraná",
    "seguidores": 3
   },
   {
-   "cidade": "Curitiba",
-   "estado": "Paraná",
+   "cidade": "Taguatinga",
+   "estado": "Federal District",
    "seguidores": 3
   }
  ],
@@ -1923,7 +1923,7 @@
   {
    "genero": "Masculino",
    "faixa_etaria": "25-34",
-   "seguidores": 34
+   "seguidores": 33
   },
   {
    "genero": "Masculino",
@@ -1933,7 +1933,7 @@
   {
    "genero": "Masculino",
    "faixa_etaria": "45-54",
-   "seguidores": 60
+   "seguidores": 61
   },
   {
    "genero": "Masculino",
@@ -1992,7 +1992,7 @@
   },
   {
    "faixa_etaria": "25-34",
-   "seguidores": 242
+   "seguidores": 241
   },
   {
    "faixa_etaria": "35-44",
@@ -2000,7 +2000,7 @@
   },
   {
    "faixa_etaria": "45-54",
-   "seguidores": 319
+   "seguidores": 320
   },
   {
    "faixa_etaria": "55-64",
@@ -2248,6 +2248,10 @@
   },
   {
    "data": "2026-12-14",
+   "seguidores": 1331
+  },
+  {
+   "data": "2026-12-15",
    "seguidores": 1331
   }
  ],
@@ -2603,6 +2607,10 @@
   {
    "data": "2026-12-13",
    "novos": 0
+  },
+  {
+   "data": "2026-12-14",
+   "novos": 0
   }
  ],
  "crescimento_seguidores": {
@@ -2611,7 +2619,7 @@
    "seguidores_atual": 1331,
    "novos_seguidores": 12,
    "dias_com_novos": 30,
-   "data_inicio": "2026-11-14",
+   "data_inicio": "2026-11-15",
    "seguidores_inicio": 1327,
    "variacao": 4,
    "variacao_pct": 0.3,
@@ -2620,10 +2628,6 @@
    "deixaram_de_seguir_estimado": 8,
    "serie": [
     {
-     "data": "2026-11-14",
-     "seguidores": 1327
-    },
-    {
      "data": "2026-11-15",
      "seguidores": 1327
     },
@@ -2741,6 +2745,10 @@
     },
     {
      "data": "2026-12-14",
+     "seguidores": 1331
+    },
+    {
+     "data": "2026-12-15",
      "seguidores": 1331
     }
    ]
@@ -2749,12 +2757,12 @@
    "horizonte_dias": 90,
    "seguidores_atual": 1331,
    "novos_seguidores": 36,
-   "dias_com_novos": 88,
+   "dias_com_novos": 89,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 6,
    "variacao_pct": 0.45,
-   "dias_com_total": 56,
+   "dias_com_total": 57,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 21,
    "serie": [
@@ -2980,6 +2988,10 @@
     },
     {
      "data": "2026-12-14",
+     "seguidores": 1331
+    },
+    {
+     "data": "2026-12-15",
      "seguidores": 1331
     }
    ]
@@ -2988,12 +3000,12 @@
    "horizonte_dias": 180,
    "seguidores_atual": 1331,
    "novos_seguidores": 36,
-   "dias_com_novos": 88,
+   "dias_com_novos": 89,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 6,
    "variacao_pct": 0.45,
-   "dias_com_total": 56,
+   "dias_com_total": 57,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 21,
    "serie": [
@@ -3219,6 +3231,10 @@
     },
     {
      "data": "2026-12-14",
+     "seguidores": 1331
+    },
+    {
+     "data": "2026-12-15",
      "seguidores": 1331
     }
    ]
@@ -3671,7 +3687,7 @@
   {
    "formato": "Reels",
    "posts": 35,
-   "alcance_medio": 62,
+   "alcance_medio": 63,
    "taxa_engajamento": 29.1
   },
   {
@@ -3869,24 +3885,24 @@
    "legenda": "Febre: como medir a temperatura do jeito certo? 🌡️\n\nUse termômetro digital (nada de mercúrio). Mão na testa não é confiável!\n\nPasso a passo:\n✔️ seque a axila\n✔️ mantenha o braço junto ao corpo até o termômetro apitar\n✔️ não meça logo depois do banho ou com a criança muito agasalhada\n\nÉ febre quando a temperatura na axila chega a 37,8 °C ou mais.\n\n⚠️ Procure atendimento se for um bebê com menos de 3 meses com febre, se a febre durar mais de 3 dias ou se a criança estiver abatida, mesmo sem febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #febre #termometro #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
-   "id": "18438869860197680",
-   "data": "2026-11-13",
-   "data_hora": "13/11/26 12:12",
+   "id": "18113876990226522",
+   "data": "2026-11-22",
+   "data_hora": "22/11/26 18:03",
    "formato": "Reels",
    "tipo_instagram": "REELS",
-   "titulo": "Coceira que piora à noite? 😣 Pode ser escabiose (sarna)!",
-   "link": "https://www.instagram.com/reel/Dfr7GgAignI/",
+   "titulo": "Prazer, eu sou a Dra. Flávia! 👋🩺",
+   "link": "https://www.instagram.com/reel/DgDuf55h4Ck/",
    "alcance": 122,
-   "visualizacoes": 182,
-   "curtidas": 22,
-   "comentarios": 0,
+   "visualizacoes": 186,
+   "curtidas": 24,
+   "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 22,
-   "taxa_engajamento": 18.0,
-   "reels_tempo_medio_assistido": 12734,
-   "reels_taxa_pulo": 0.437,
-   "legenda": "Coceira que piora à noite? 😣 Pode ser escabiose (sarna)!\n\nA escabiose é causada por um ácaro minúsculo que entra na pele e provoca muita coceira. Não tem nada a ver com falta de higiene: qualquer família pode pegar. Ela passa pelo contato prolongado de pele com pele e, com menos frequência, por roupas, toalhas e roupas de cama compartilhadas.\n\nSinais comuns:\n✔️ coceira intensa, pior à noite\n✔️ bolinhas entre os dedos, nos punhos e nas axilas\n✔️ nos bebês: palmas das mãos, plantas dos pés, rosto e couro cabeludo\n\nO tratamento é feito com medicamento receitado pelo pediatra, e todos da casa tratam juntos, no mesmo dia, mesmo quem não tem coceira.\n\nEm casa: lave roupas, toalhas e lençóis com água quente ou passe a ferro, guarde em saco fechado por 7 dias o que não puder ser lavado e mantenha as unhas das crianças bem curtinhas.\n\nSem orientação, não: nada de remédio por conta própria.\n\n⚠️ A coceira pode continuar por algumas semanas depois do tratamento. Procure o pediatra se ela não melhorar ou se aparecerem novas bolinhas.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #escabiose #sarna #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
+   "interacoes": 25,
+   "taxa_engajamento": 20.5,
+   "reels_tempo_medio_assistido": 8253,
+   "reels_taxa_pulo": 0.5,
+   "legenda": "Prazer, eu sou a Dra. Flávia! 👋🩺\n\nSou pediatra e atendo bebês e crianças no conforto da sua casa, em BH, Lagoa Santa e região. Sem trânsito, sem sala de espera e com o seu filho tranquilo no ambiente dele.\n\nAqui no perfil você encontra:\n✔️ dicas de saúde e cuidados do dia a dia\n✔️ mitos e verdades sobre a infância\n✔️ sinais de alerta: quando procurar o pediatra\n\nMe conta nos comentários: qual assunto você quer ver por aqui? 👇\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Agende sua consulta em casa pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #maedeprimeiraviagem #maternidade #dicasdepediatra"
   }
  ],
  "posts": [
@@ -4158,15 +4174,15 @@
    "tipo_instagram": "REELS",
    "titulo": "Prazer, eu sou a Dra. Flávia! 👋🩺",
    "link": "https://www.instagram.com/reel/DgDuf55h4Ck/",
-   "alcance": 120,
-   "visualizacoes": 183,
+   "alcance": 122,
+   "visualizacoes": 186,
    "curtidas": 24,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 25,
-   "taxa_engajamento": 20.8,
-   "reels_tempo_medio_assistido": 8023,
+   "taxa_engajamento": 20.5,
+   "reels_tempo_medio_assistido": 8253,
    "reels_taxa_pulo": 0.5,
    "legenda": "Prazer, eu sou a Dra. Flávia! 👋🩺\n\nSou pediatra e atendo bebês e crianças no conforto da sua casa, em BH, Lagoa Santa e região. Sem trânsito, sem sala de espera e com o seu filho tranquilo no ambiente dele.\n\nAqui no perfil você encontra:\n✔️ dicas de saúde e cuidados do dia a dia\n✔️ mitos e verdades sobre a infância\n✔️ sinais de alerta: quando procurar o pediatra\n\nMe conta nos comentários: qual assunto você quer ver por aqui? 👇\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Agende sua consulta em casa pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
@@ -6756,11 +6772,232 @@
    "aprovacao_post": "Aprovado",
    "aprovacao_story": "Aprovado",
    "situacao": "Publicado"
+  },
+  {
+   "id": "2026-12-15-reels-19-piscina-inflavel",
+   "data": "2026-12-15",
+   "data_texto": "15/12",
+   "dia": "Ter",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Dezembro Vermelho: piscina inflável também afoga",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2026-12-16-coqueluche",
+   "data": "2026-12-16",
+   "data_texto": "16/12",
+   "dia": "Qua",
+   "hora": "18h",
+   "formato": "Carrossel",
+   "tema": "Coqueluche voltou: sinais e como proteger o bebê",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2026-12-17-reels-20-banho-febre",
+   "data": "2026-12-17",
+   "data_texto": "17/12",
+   "dia": "Qui",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Mito ou verdade: criança com febre não pode tomar banho?",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2026-12-18-reels-21-pilha-botao",
+   "data": "2026-12-18",
+   "data_texto": "18/12",
+   "dia": "Sex",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Pilha botão e ímãs: o perigo escondido nos presentes",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2026-12-19-cadeirinha",
+   "data": "2026-12-19",
+   "data_texto": "19/12",
+   "dia": "Sáb",
+   "hora": "18h",
+   "formato": "Carrossel",
+   "tema": "Viagem de carro: a cadeirinha certa para cada idade",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2026-12-20-reels-22-sarampo",
+   "data": "2026-12-20",
+   "data_texto": "20/12",
+   "dia": "Dom",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Sarampo: caderneta em dia antes de viajar",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2026-12-21-reels-23-intoxicacao",
+   "data": "2026-12-21",
+   "data_texto": "21/12",
+   "dia": "Seg",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Intoxicação em casa: produtos de limpeza e remédios",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2026-12-22-marcos-9-18-24",
+   "data": "2026-12-22",
+   "data_texto": "22/12",
+   "dia": "Ter",
+   "hora": "18h",
+   "formato": "Carrossel",
+   "tema": "Desenvolvimento: o que observar aos 9, 18 e 24 meses",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2026-12-23-reels-24-vomito",
+   "data": "2026-12-23",
+   "data_texto": "23/12",
+   "dia": "Qua",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Vômito na criança: quando se preocupar",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2026-12-24-natal-seguro",
+   "data": "2026-12-24",
+   "data_texto": "24/12",
+   "dia": "Qui",
+   "hora": "18h",
+   "formato": "Carrossel",
+   "tema": "Natal seguro em casa: 5 cuidados",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2026-12-25-reels-25-feliz-natal",
+   "data": "2026-12-25",
+   "data_texto": "25/12",
+   "dia": "Sex",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Feliz Natal da Dra. Flávia",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2026-12-26-reels-26-ouvido-nadador",
+   "data": "2026-12-26",
+   "data_texto": "26/12",
+   "dia": "Sáb",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Ouvido de nadador: dor de ouvido depois da piscina",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2026-12-27-mito-sorvete-garganta",
+   "data": "2026-12-27",
+   "data_texto": "27/12",
+   "dia": "Dom",
+   "hora": "18h",
+   "formato": "Carrossel",
+   "tema": "Mito ou verdade: sorvete dá dor de garganta?",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2026-12-28-reels-27-diarreia-verao",
+   "data": "2026-12-28",
+   "data_texto": "28/12",
+   "dia": "Seg",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Diarreia no verão: hidratação e sinais de alerta",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2026-12-29-kit-viagem",
+   "data": "2026-12-29",
+   "data_texto": "29/12",
+   "dia": "Ter",
+   "hora": "18h",
+   "formato": "Carrossel",
+   "tema": "Kit saúde da criança para a viagem",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2026-12-30-reels-28-telas-ferias",
+   "data": "2026-12-30",
+   "data_texto": "30/12",
+   "dia": "Qua",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Telas nas férias: quanto tempo por idade",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2026-12-31-reels-29-reveillon",
+   "data": "2026-12-31",
+   "data_texto": "31/12",
+   "dia": "Qui",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Réveillon seguro: fogos e barulho (Feliz 2027)",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
   }
  ],
  "resumo_programacao": {
   "agendados": 0,
-  "aguardando_aprovacao": 0,
+  "aguardando_aprovacao": 17,
   "sem_conteudo": 0,
   "publicados": 45
  }
