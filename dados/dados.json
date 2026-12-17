@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-16T06:04:53-03:00",
- "atualizado_em_texto": "16/12/26 06:04",
+ "atualizado_em": "2026-12-17T06:05:36-03:00",
+ "atualizado_em_texto": "17/12/26 06:05",
  "perfil": {
   "usuario": "pediatraflavia",
   "seguidores": 1331,
-  "publicacoes": 127
+  "publicacoes": 129
  },
  "resumo_30d": {
-  "alcance": 1024,
+  "alcance": 1013,
   "visualizacoes": 2058,
-  "contas_engajadas": 78,
-  "alcance_seguidores": 591,
-  "alcance_nao_seguidores": 435,
+  "contas_engajadas": 77,
+  "alcance_seguidores": 589,
+  "alcance_nao_seguidores": 426,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 3051,
-  "visualizacoes": 6491,
-  "contas_engajadas": 243,
-  "alcance_seguidores": 1927,
-  "alcance_nao_seguidores": 1126,
+  "alcance": 3074,
+  "visualizacoes": 6539,
+  "contas_engajadas": 244,
+  "alcance_seguidores": 1949,
+  "alcance_nao_seguidores": 1127,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 3153,
-  "visualizacoes": 6921,
-  "contas_engajadas": 247,
-  "alcance_seguidores": 1993,
+  "alcance": 3175,
+  "visualizacoes": 6969,
+  "contas_engajadas": 248,
+  "alcance_seguidores": 2015,
   "alcance_nao_seguidores": 1163,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-20",
-   "alcance": 1,
-   "visualizacoes": 0,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 1,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-21",
    "alcance": 0,
@@ -1644,6 +1635,15 @@
   },
   {
    "data": "2026-12-16",
+   "alcance": 23,
+   "visualizacoes": 48,
+   "contas_engajadas": 1,
+   "alcance_seguidores": 22,
+   "alcance_nao_seguidores": 1,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-17",
    "alcance": 0,
    "visualizacoes": 0,
    "contas_engajadas": 0,
@@ -1739,13 +1739,13 @@
    "seguidores": 8
   },
   {
-   "cidade": "Fortaleza",
-   "estado": "Ceará",
+   "cidade": "Goiânia",
+   "estado": "Goiás",
    "seguidores": 8
   },
   {
-   "cidade": "Goiânia",
-   "estado": "Goiás",
+   "cidade": "Fortaleza",
+   "estado": "Ceará",
    "seguidores": 8
   },
   {
@@ -1824,11 +1824,6 @@
    "seguidores": 3
   },
   {
-   "cidade": "São João del Rei",
-   "estado": "Minas Gerais",
-   "seguidores": 3
-  },
-  {
    "cidade": "Varginha",
    "estado": "Minas Gerais",
    "seguidores": 3
@@ -1877,6 +1872,11 @@
    "cidade": "Curitiba",
    "estado": "Paraná",
    "seguidores": 3
+  },
+  {
+   "cidade": "Taguatinga",
+   "estado": "Federal District",
+   "seguidores": 3
   }
  ],
  "publico_genero_idade": [
@@ -1898,7 +1898,7 @@
   {
    "genero": "Feminino",
    "faixa_etaria": "35-44",
-   "seguidores": 384
+   "seguidores": 385
   },
   {
    "genero": "Feminino",
@@ -1958,7 +1958,7 @@
   {
    "genero": "Não informado",
    "faixa_etaria": "25-34",
-   "seguidores": 62
+   "seguidores": 61
   },
   {
    "genero": "Não informado",
@@ -1992,11 +1992,11 @@
   },
   {
    "faixa_etaria": "25-34",
-   "seguidores": 241
+   "seguidores": 240
   },
   {
    "faixa_etaria": "35-44",
-   "seguidores": 549
+   "seguidores": 550
   },
   {
    "faixa_etaria": "45-54",
@@ -2014,7 +2014,7 @@
  "publico_genero": [
   {
    "genero": "Feminino",
-   "seguidores": 877
+   "seguidores": 878
   },
   {
    "genero": "Masculino",
@@ -2022,7 +2022,7 @@
   },
   {
    "genero": "Não informado",
-   "seguidores": 212
+   "seguidores": 211
   }
  ],
  "seguidores_historico": [
@@ -2256,6 +2256,10 @@
   },
   {
    "data": "2026-12-16",
+   "seguidores": 1331
+  },
+  {
+   "data": "2026-12-17",
    "seguidores": 1331
   }
  ],
@@ -2619,6 +2623,10 @@
   {
    "data": "2026-12-15",
    "novos": 0
+  },
+  {
+   "data": "2026-12-16",
+   "novos": 0
   }
  ],
  "crescimento_seguidores": {
@@ -2627,7 +2635,7 @@
    "seguidores_atual": 1331,
    "novos_seguidores": 11,
    "dias_com_novos": 30,
-   "data_inicio": "2026-11-16",
+   "data_inicio": "2026-11-17",
    "seguidores_inicio": 1328,
    "variacao": 3,
    "variacao_pct": 0.23,
@@ -2635,10 +2643,6 @@
    "periodo_completo": true,
    "deixaram_de_seguir_estimado": 8,
    "serie": [
-    {
-     "data": "2026-11-16",
-     "seguidores": 1328
-    },
     {
      "data": "2026-11-17",
      "seguidores": 1328
@@ -2757,6 +2761,10 @@
     },
     {
      "data": "2026-12-16",
+     "seguidores": 1331
+    },
+    {
+     "data": "2026-12-17",
      "seguidores": 1331
     }
    ]
@@ -2770,7 +2778,7 @@
    "seguidores_inicio": 1325,
    "variacao": 6,
    "variacao_pct": 0.45,
-   "dias_com_total": 58,
+   "dias_com_total": 59,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 21,
    "serie": [
@@ -3004,6 +3012,10 @@
     },
     {
      "data": "2026-12-16",
+     "seguidores": 1331
+    },
+    {
+     "data": "2026-12-17",
      "seguidores": 1331
     }
    ]
@@ -3012,12 +3024,12 @@
    "horizonte_dias": 180,
    "seguidores_atual": 1331,
    "novos_seguidores": 36,
-   "dias_com_novos": 90,
+   "dias_com_novos": 91,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 6,
    "variacao_pct": 0.45,
-   "dias_com_total": 58,
+   "dias_com_total": 59,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 21,
    "serie": [
@@ -3252,11 +3264,25 @@
     {
      "data": "2026-12-16",
      "seguidores": 1331
+    },
+    {
+     "data": "2026-12-17",
+     "seguidores": 1331
     }
    ]
   }
  },
  "stories": [
+  {
+   "id": "18094765355257495",
+   "data": "2026-12-16",
+   "data_hora": "16/12/26 18:10",
+   "alcance": 13,
+   "visualizacoes": 16,
+   "respostas": 0,
+   "interacoes": 0,
+   "data_hora_iso": "2026-12-16T18:10:02-03:00"
+  },
   {
    "id": "18357430204270573",
    "data": "2026-12-15",
@@ -3718,15 +3744,15 @@
   },
   {
    "formato": "Carrossel",
-   "posts": 43,
+   "posts": 44,
    "alcance_medio": 36,
-   "taxa_engajamento": 28.9
+   "taxa_engajamento": 28.7
   },
   {
    "formato": "Imagem",
    "posts": 36,
    "alcance_medio": 18,
-   "taxa_engajamento": 122.0
+   "taxa_engajamento": 121.8
   }
  ],
  "melhores_posts": [
@@ -3933,6 +3959,26 @@
  ],
  "posts": [
   {
+   "id": "18215697685369388",
+   "data": "2026-12-16",
+   "data_hora": "16/12/26 18:08",
+   "formato": "Carrossel",
+   "tipo_instagram": "CAROUSEL_ALBUM",
+   "titulo": "Coqueluche voltou a crescer: saiba como proteger o seu bebê 💉",
+   "link": "https://www.instagram.com/p/DhBiKZwjjp7/",
+   "alcance": 10,
+   "visualizacoes": 22,
+   "curtidas": 0,
+   "comentarios": 0,
+   "salvamentos": 0,
+   "compartilhamentos": 0,
+   "interacoes": 0,
+   "taxa_engajamento": 0.0,
+   "reels_tempo_medio_assistido": null,
+   "reels_taxa_pulo": null,
+   "legenda": "Coqueluche voltou a crescer: saiba como proteger o seu bebê 💉\n\nA coqueluche é a famosa \"tosse comprida\". Os casos voltaram a subir nas Américas, e os bebês pequenos são os mais atingidos.\n\nSinais:\n✔️ crises de tosse seguidas, uma atrás da outra\n✔️ guincho ao puxar o ar depois da tosse\n✔️ vômito depois das crises\n\n🚨 No bebê, procure atendimento na hora se ele ficar roxinho durante a tosse ou tiver pausas na respiração.\n\nComo proteger:\n✔️ vacina dTpa em toda gestação, a partir de 20 semanas\n✔️ bebê vacinado aos 2, 4 e 6 meses, com os reforços no tempo certo\n✔️ quem convive com o bebê com a vacina em dia\n\nConfira a caderneta na próxima consulta. 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #coqueluche #vacinacao #gestante #recemnascido #saudeinfantil"
+  },
+  {
    "id": "18077778827775461",
    "data": "2026-12-15",
    "data_hora": "15/12/26 18:03",
@@ -3940,16 +3986,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Piscina inflável também afoga! 🌊 Dezembro Vermelho é o mês de prevenção de acidentes na infância.",
    "link": "https://www.instagram.com/reel/Dg-8ukxxQuM/",
-   "alcance": 9,
-   "visualizacoes": 12,
+   "alcance": 14,
+   "visualizacoes": 16,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
-   "taxa_engajamento": 11.1,
-   "reels_tempo_medio_assistido": 3067,
-   "reels_taxa_pulo": 0.6,
+   "taxa_engajamento": 7.1,
+   "reels_tempo_medio_assistido": 6372,
+   "reels_taxa_pulo": 0.643,
    "legenda": "Piscina inflável também afoga! 🌊 Dezembro Vermelho é o mês de prevenção de acidentes na infância.\n\nSegundo a Sobrasa (Sociedade Brasileira de Salvamento Aquático), cerca de 4 crianças morrem afogadas por dia no Brasil, e o risco aumenta nas férias de verão.\n\n⚠️ Poucos centímetros de água bastam. E o afogamento é silencioso: a criança não grita nem se debate como nos filmes.\n\nRegras de ouro:\n✔️ adulto olhando o tempo todo, sem celular\n✔️ os pequenos a um braço de distância\n✔️ boia não é babá\n✔️ esvazie a piscina (e baldes e bacias) depois de usar\n\n📌 Salve e mande para quem vai cuidar das crianças nas férias.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #dezembrovermelho #afogamento #piscinainflavel #segurancainfantil #ferias"
   },
   {
@@ -5980,14 +6026,14 @@
    "tipo_instagram": "IMAGE",
    "titulo": "Uma breve explicação sobre a importância de se colocar os bebês de bruços, quando acordados e supervisionados por um adu",
    "link": "https://www.instagram.com/p/BeBUnmoA-vl/",
-   "alcance": 7,
+   "alcance": 8,
    "visualizacoes": 0,
    "curtidas": 36,
    "comentarios": 7,
    "salvamentos": 1,
    "compartilhamentos": 0,
    "interacoes": 44,
-   "taxa_engajamento": 628.6,
+   "taxa_engajamento": 550.0,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Uma breve explicação sobre a importância de se colocar os bebês de bruços, quando acordados e supervisionados por um adulto! Lembrando que a posição segura para o bebê dormir é de barriga pra cima!  #Repost @clinicaheads with @get_repost\n・・・\nÉ importante que os bebês fiquem de bruços, enquanto acordados e supervisionados para garantir que eles gastem tempo se fortalecendo. Há pesquisas que mostram que os bebês que não passam um tempo de bruços podem ter atraso no seu desenvolvimento motor, atrasando o tempo para se sentar ou rastejar, em comparação com bebês que passam mais tempo de bruços durante o dia.\n\nFicar de bruços é importante porque: • Fortalece o pescoço, ombro de seu bebê e demais músculos posteriores;\n• Incentiva o bebê para levantar a sua cabeça e ganhar mais controle da mesma;\n• Promove o rolar e o rastejar;\n• Ajuda evitar o desenvolvimento da cabeça achatada. \n#dicasheads #bebedebruços #fortalecimentodobebe #dicadesaude #infancia #bemestar #saude #bebe #medicina #instababy #clinicaheads #pediatra #pediatria #drgerdschreen"
@@ -6843,7 +6889,7 @@
    "story_hora": "18h",
    "aprovacao_post": "Aprovado",
    "aprovacao_story": "Aprovado",
-   "situacao": "Agendado"
+   "situacao": "Publicado"
   },
   {
    "id": "2026-12-17-reels-20-banho-febre",
@@ -7055,9 +7101,9 @@
   }
  ],
  "resumo_programacao": {
-  "agendados": 17,
+  "agendados": 16,
   "aguardando_aprovacao": 0,
   "sem_conteudo": 0,
-  "publicados": 46
+  "publicados": 47
  }
 }
