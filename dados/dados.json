@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-17T06:05:36-03:00",
- "atualizado_em_texto": "17/12/26 06:05",
+ "atualizado_em": "2026-12-18T06:05:37-03:00",
+ "atualizado_em_texto": "18/12/26 06:05",
  "perfil": {
   "usuario": "pediatraflavia",
-  "seguidores": 1331,
-  "publicacoes": 129
+  "seguidores": 1332,
+  "publicacoes": 130
  },
  "resumo_30d": {
-  "alcance": 1013,
-  "visualizacoes": 2058,
-  "contas_engajadas": 77,
-  "alcance_seguidores": 589,
-  "alcance_nao_seguidores": 426,
+  "alcance": 902,
+  "visualizacoes": 1934,
+  "contas_engajadas": 75,
+  "alcance_seguidores": 578,
+  "alcance_nao_seguidores": 326,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 3074,
-  "visualizacoes": 6539,
-  "contas_engajadas": 244,
-  "alcance_seguidores": 1949,
-  "alcance_nao_seguidores": 1127,
+  "alcance": 3100,
+  "visualizacoes": 6590,
+  "contas_engajadas": 248,
+  "alcance_seguidores": 1969,
+  "alcance_nao_seguidores": 1133,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 3175,
-  "visualizacoes": 6969,
-  "contas_engajadas": 248,
-  "alcance_seguidores": 2015,
-  "alcance_nao_seguidores": 1163,
+  "alcance": 3202,
+  "visualizacoes": 7025,
+  "contas_engajadas": 252,
+  "alcance_seguidores": 2036,
+  "alcance_nao_seguidores": 1169,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-21",
-   "alcance": 0,
-   "visualizacoes": 0,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 0,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-22",
    "alcance": 2,
@@ -1644,6 +1635,15 @@
   },
   {
    "data": "2026-12-17",
+   "alcance": 27,
+   "visualizacoes": 56,
+   "contas_engajadas": 4,
+   "alcance_seguidores": 21,
+   "alcance_nao_seguidores": 6,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-18",
    "alcance": 0,
    "visualizacoes": 0,
    "contas_engajadas": 0,
@@ -1656,17 +1656,17 @@
   {
    "cidade": "Belo Horizonte",
    "estado": "Minas Gerais",
-   "seguidores": 446
+   "seguidores": 443
   },
   {
    "cidade": "Montes Claros",
    "estado": "Minas Gerais",
-   "seguidores": 90
+   "seguidores": 91
   },
   {
    "cidade": "Vespasiano",
    "estado": "Minas Gerais",
-   "seguidores": 80
+   "seguidores": 79
   },
   {
    "cidade": "Contagem",
@@ -1676,7 +1676,7 @@
   {
    "cidade": "Lagoa Santa",
    "estado": "Minas Gerais",
-   "seguidores": 41
+   "seguidores": 42
   },
   {
    "cidade": "Cordeiro",
@@ -1694,14 +1694,14 @@
    "seguidores": 21
   },
   {
-   "cidade": "Pará",
+   "cidade": "Nova Lima",
    "estado": "Minas Gerais",
    "seguidores": 19
   },
   {
-   "cidade": "Nova Lima",
+   "cidade": "Pará",
    "estado": "Minas Gerais",
-   "seguidores": 18
+   "seguidores": 19
   },
   {
    "cidade": "Betim",
@@ -1731,7 +1731,7 @@
   {
    "cidade": "Sabará",
    "estado": "Minas Gerais",
-   "seguidores": 9
+   "seguidores": 10
   },
   {
    "cidade": "Botumirim",
@@ -1746,7 +1746,7 @@
   {
    "cidade": "Fortaleza",
    "estado": "Ceará",
-   "seguidores": 8
+   "seguidores": 7
   },
   {
    "cidade": "Uberlândia",
@@ -1769,6 +1769,11 @@
    "seguidores": 5
   },
   {
+   "cidade": "Curvelo",
+   "estado": "Minas Gerais",
+   "seguidores": 5
+  },
+  {
    "cidade": "Divinópolis",
    "estado": "Minas Gerais",
    "seguidores": 4
@@ -1786,11 +1791,6 @@
   {
    "cidade": "Brasília",
    "estado": "Federal District",
-   "seguidores": 4
-  },
-  {
-   "cidade": "Curvelo",
-   "estado": "Minas Gerais",
    "seguidores": 4
   },
   {
@@ -1824,18 +1824,23 @@
    "seguidores": 3
   },
   {
+   "cidade": "São João del Rei",
+   "estado": "Minas Gerais",
+   "seguidores": 3
+  },
+  {
    "cidade": "Varginha",
+   "estado": "Minas Gerais",
+   "seguidores": 3
+  },
+  {
+   "cidade": "Itaguara",
    "estado": "Minas Gerais",
    "seguidores": 3
   },
   {
    "cidade": "Guarulhos",
    "estado": "São Paulo",
-   "seguidores": 3
-  },
-  {
-   "cidade": "Itaguara",
-   "estado": "Minas Gerais",
    "seguidores": 3
   },
   {
@@ -1859,23 +1864,18 @@
    "seguidores": 3
   },
   {
-   "cidade": "Serra",
-   "estado": "Espírito Santo",
-   "seguidores": 3
-  },
-  {
    "cidade": "Sobral",
    "estado": "Ceará",
    "seguidores": 3
   },
   {
-   "cidade": "Curitiba",
-   "estado": "Paraná",
+   "cidade": "Taguatinga",
+   "estado": "Federal District",
    "seguidores": 3
   },
   {
-   "cidade": "Taguatinga",
-   "estado": "Federal District",
+   "cidade": "Curitiba",
+   "estado": "Paraná",
    "seguidores": 3
   }
  ],
@@ -1893,12 +1893,12 @@
   {
    "genero": "Feminino",
    "faixa_etaria": "25-34",
-   "seguidores": 146
+   "seguidores": 147
   },
   {
    "genero": "Feminino",
    "faixa_etaria": "35-44",
-   "seguidores": 385
+   "seguidores": 384
   },
   {
    "genero": "Feminino",
@@ -1923,7 +1923,7 @@
   {
    "genero": "Masculino",
    "faixa_etaria": "25-34",
-   "seguidores": 33
+   "seguidores": 34
   },
   {
    "genero": "Masculino",
@@ -1958,7 +1958,7 @@
   {
    "genero": "Não informado",
    "faixa_etaria": "25-34",
-   "seguidores": 61
+   "seguidores": 60
   },
   {
    "genero": "Não informado",
@@ -1992,11 +1992,11 @@
   },
   {
    "faixa_etaria": "25-34",
-   "seguidores": 240
+   "seguidores": 241
   },
   {
    "faixa_etaria": "35-44",
-   "seguidores": 550
+   "seguidores": 549
   },
   {
    "faixa_etaria": "45-54",
@@ -2018,11 +2018,11 @@
   },
   {
    "genero": "Masculino",
-   "seguidores": 202
+   "seguidores": 203
   },
   {
    "genero": "Não informado",
-   "seguidores": 211
+   "seguidores": 210
   }
  ],
  "seguidores_historico": [
@@ -2261,6 +2261,10 @@
   {
    "data": "2026-12-17",
    "seguidores": 1331
+  },
+  {
+   "data": "2026-12-18",
+   "seguidores": 1332
   }
  ],
  "novos_seguidores": [
@@ -2627,26 +2631,26 @@
   {
    "data": "2026-12-16",
    "novos": 0
+  },
+  {
+   "data": "2026-12-17",
+   "novos": 0
   }
  ],
  "crescimento_seguidores": {
   "30d": {
    "horizonte_dias": 30,
-   "seguidores_atual": 1331,
+   "seguidores_atual": 1332,
    "novos_seguidores": 11,
    "dias_com_novos": 30,
-   "data_inicio": "2026-11-17",
+   "data_inicio": "2026-11-18",
    "seguidores_inicio": 1328,
-   "variacao": 3,
-   "variacao_pct": 0.23,
+   "variacao": 4,
+   "variacao_pct": 0.3,
    "dias_com_total": 31,
    "periodo_completo": true,
-   "deixaram_de_seguir_estimado": 8,
+   "deixaram_de_seguir_estimado": 7,
    "serie": [
-    {
-     "data": "2026-11-17",
-     "seguidores": 1328
-    },
     {
      "data": "2026-11-18",
      "seguidores": 1328
@@ -2766,21 +2770,25 @@
     {
      "data": "2026-12-17",
      "seguidores": 1331
+    },
+    {
+     "data": "2026-12-18",
+     "seguidores": 1332
     }
    ]
   },
   "90d": {
    "horizonte_dias": 90,
-   "seguidores_atual": 1331,
-   "novos_seguidores": 36,
+   "seguidores_atual": 1332,
+   "novos_seguidores": 35,
    "dias_com_novos": 90,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
-   "variacao": 6,
-   "variacao_pct": 0.45,
-   "dias_com_total": 59,
+   "variacao": 7,
+   "variacao_pct": 0.53,
+   "dias_com_total": 60,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 21,
+   "deixaram_de_seguir_estimado": 20,
    "serie": [
     {
      "data": "2026-10-16",
@@ -3017,21 +3025,25 @@
     {
      "data": "2026-12-17",
      "seguidores": 1331
+    },
+    {
+     "data": "2026-12-18",
+     "seguidores": 1332
     }
    ]
   },
   "180d": {
    "horizonte_dias": 180,
-   "seguidores_atual": 1331,
+   "seguidores_atual": 1332,
    "novos_seguidores": 36,
-   "dias_com_novos": 91,
+   "dias_com_novos": 92,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
-   "variacao": 6,
-   "variacao_pct": 0.45,
-   "dias_com_total": 59,
+   "variacao": 7,
+   "variacao_pct": 0.53,
+   "dias_com_total": 60,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 21,
+   "deixaram_de_seguir_estimado": 20,
    "serie": [
     {
      "data": "2026-10-16",
@@ -3268,11 +3280,25 @@
     {
      "data": "2026-12-17",
      "seguidores": 1331
+    },
+    {
+     "data": "2026-12-18",
+     "seguidores": 1332
     }
    ]
   }
  },
  "stories": [
+  {
+   "id": "18115002020460983",
+   "data": "2026-12-17",
+   "data_hora": "17/12/26 18:10",
+   "alcance": 12,
+   "visualizacoes": 18,
+   "respostas": 0,
+   "interacoes": 0,
+   "data_hora_iso": "2026-12-17T18:10:04-03:00"
+  },
   {
    "id": "18094765355257495",
    "data": "2026-12-16",
@@ -3738,9 +3764,9 @@
  "por_formato": [
   {
    "formato": "Reels",
-   "posts": 36,
-   "alcance_medio": 61,
-   "taxa_engajamento": 29.0
+   "posts": 37,
+   "alcance_medio": 60,
+   "taxa_engajamento": 28.8
   },
   {
    "formato": "Carrossel",
@@ -3944,20 +3970,40 @@
    "tipo_instagram": "REELS",
    "titulo": "Coceira que piora à noite? 😣 Pode ser escabiose (sarna)!",
    "link": "https://www.instagram.com/reel/Dfr7GgAignI/",
-   "alcance": 123,
-   "visualizacoes": 183,
+   "alcance": 124,
+   "visualizacoes": 184,
    "curtidas": 22,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 22,
-   "taxa_engajamento": 17.9,
-   "reels_tempo_medio_assistido": 12734,
-   "reels_taxa_pulo": 0.433,
+   "taxa_engajamento": 17.7,
+   "reels_tempo_medio_assistido": 12638,
+   "reels_taxa_pulo": 0.438,
    "legenda": "Coceira que piora à noite? 😣 Pode ser escabiose (sarna)!\n\nA escabiose é causada por um ácaro minúsculo que entra na pele e provoca muita coceira. Não tem nada a ver com falta de higiene: qualquer família pode pegar. Ela passa pelo contato prolongado de pele com pele e, com menos frequência, por roupas, toalhas e roupas de cama compartilhadas.\n\nSinais comuns:\n✔️ coceira intensa, pior à noite\n✔️ bolinhas entre os dedos, nos punhos e nas axilas\n✔️ nos bebês: palmas das mãos, plantas dos pés, rosto e couro cabeludo\n\nO tratamento é feito com medicamento receitado pelo pediatra, e todos da casa tratam juntos, no mesmo dia, mesmo quem não tem coceira.\n\nEm casa: lave roupas, toalhas e lençóis com água quente ou passe a ferro, guarde em saco fechado por 7 dias o que não puder ser lavado e mantenha as unhas das crianças bem curtinhas.\n\nSem orientação, não: nada de remédio por conta própria.\n\n⚠️ A coceira pode continuar por algumas semanas depois do tratamento. Procure o pediatra se ela não melhorar ou se aparecerem novas bolinhas.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #escabiose #sarna #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   }
  ],
  "posts": [
+  {
+   "id": "18148852030610151",
+   "data": "2026-12-17",
+   "data_hora": "17/12/26 18:08",
+   "formato": "Reels",
+   "tipo_instagram": "REELS",
+   "titulo": "Criança com febre não pode tomar banho? 🛁 MITO!",
+   "link": "https://www.instagram.com/reel/DhEG8SiIX4s/",
+   "alcance": 16,
+   "visualizacoes": 15,
+   "curtidas": 1,
+   "comentarios": 0,
+   "salvamentos": 0,
+   "compartilhamentos": 0,
+   "interacoes": 1,
+   "taxa_engajamento": 6.2,
+   "reels_tempo_medio_assistido": 5189,
+   "reels_taxa_pulo": 0.692,
+   "legenda": "Criança com febre não pode tomar banho? 🛁 MITO!\n\nPode, sim! O banho morno pode trazer conforto e não piora a febre.\n\nComo fazer:\n✔️ água morna, nunca fria\n✔️ banho rápido, sem forçar se a criança não quiser\n✔️ depois, roupa leve, sem agasalhar demais\n\nNão faça: banho gelado, compressa de gelo ou álcool no corpo.\n\n⚠️ Procure o pediatra se for um bebê com menos de 3 meses com febre ou se a criança continuar abatida mesmo quando a febre baixa.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #febre #mitoouverdade #banho #saudeinfantil"
+  },
   {
    "id": "18215697685369388",
    "data": "2026-12-16",
@@ -3966,14 +4012,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Coqueluche voltou a crescer: saiba como proteger o seu bebê 💉",
    "link": "https://www.instagram.com/p/DhBiKZwjjp7/",
-   "alcance": 10,
-   "visualizacoes": 22,
-   "curtidas": 0,
+   "alcance": 15,
+   "visualizacoes": 34,
+   "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 0,
-   "taxa_engajamento": 0.0,
+   "interacoes": 2,
+   "taxa_engajamento": 13.3,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Coqueluche voltou a crescer: saiba como proteger o seu bebê 💉\n\nA coqueluche é a famosa \"tosse comprida\". Os casos voltaram a subir nas Américas, e os bebês pequenos são os mais atingidos.\n\nSinais:\n✔️ crises de tosse seguidas, uma atrás da outra\n✔️ guincho ao puxar o ar depois da tosse\n✔️ vômito depois das crises\n\n🚨 No bebê, procure atendimento na hora se ele ficar roxinho durante a tosse ou tiver pausas na respiração.\n\nComo proteger:\n✔️ vacina dTpa em toda gestação, a partir de 20 semanas\n✔️ bebê vacinado aos 2, 4 e 6 meses, com os reforços no tempo certo\n✔️ quem convive com o bebê com a vacina em dia\n\nConfira a caderneta na próxima consulta. 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #coqueluche #vacinacao #gestante #recemnascido #saudeinfantil"
@@ -4266,16 +4312,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Prazer, eu sou a Dra. Flávia! 👋🩺",
    "link": "https://www.instagram.com/reel/DgDuf55h4Ck/",
-   "alcance": 122,
-   "visualizacoes": 186,
+   "alcance": 123,
+   "visualizacoes": 187,
    "curtidas": 24,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 25,
-   "taxa_engajamento": 20.5,
-   "reels_tempo_medio_assistido": 8253,
-   "reels_taxa_pulo": 0.5,
+   "taxa_engajamento": 20.3,
+   "reels_tempo_medio_assistido": 8207,
+   "reels_taxa_pulo": 0.504,
    "legenda": "Prazer, eu sou a Dra. Flávia! 👋🩺\n\nSou pediatra e atendo bebês e crianças no conforto da sua casa, em BH, Lagoa Santa e região. Sem trânsito, sem sala de espera e com o seu filho tranquilo no ambiente dele.\n\nAqui no perfil você encontra:\n✔️ dicas de saúde e cuidados do dia a dia\n✔️ mitos e verdades sobre a infância\n✔️ sinais de alerta: quando procurar o pediatra\n\nMe conta nos comentários: qual assunto você quer ver por aqui? 👇\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Agende sua consulta em casa pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -4466,16 +4512,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Coceira que piora à noite? 😣 Pode ser escabiose (sarna)!",
    "link": "https://www.instagram.com/reel/Dfr7GgAignI/",
-   "alcance": 123,
-   "visualizacoes": 183,
+   "alcance": 124,
+   "visualizacoes": 184,
    "curtidas": 22,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 22,
-   "taxa_engajamento": 17.9,
-   "reels_tempo_medio_assistido": 12734,
-   "reels_taxa_pulo": 0.433,
+   "taxa_engajamento": 17.7,
+   "reels_tempo_medio_assistido": 12638,
+   "reels_taxa_pulo": 0.438,
    "legenda": "Coceira que piora à noite? 😣 Pode ser escabiose (sarna)!\n\nA escabiose é causada por um ácaro minúsculo que entra na pele e provoca muita coceira. Não tem nada a ver com falta de higiene: qualquer família pode pegar. Ela passa pelo contato prolongado de pele com pele e, com menos frequência, por roupas, toalhas e roupas de cama compartilhadas.\n\nSinais comuns:\n✔️ coceira intensa, pior à noite\n✔️ bolinhas entre os dedos, nos punhos e nas axilas\n✔️ nos bebês: palmas das mãos, plantas dos pés, rosto e couro cabeludo\n\nO tratamento é feito com medicamento receitado pelo pediatra, e todos da casa tratam juntos, no mesmo dia, mesmo quem não tem coceira.\n\nEm casa: lave roupas, toalhas e lençóis com água quente ou passe a ferro, guarde em saco fechado por 7 dias o que não puder ser lavado e mantenha as unhas das crianças bem curtinhas.\n\nSem orientação, não: nada de remédio por conta própria.\n\n⚠️ A coceira pode continuar por algumas semanas depois do tratamento. Procure o pediatra se ela não melhorar ou se aparecerem novas bolinhas.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #escabiose #sarna #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -6902,7 +6948,7 @@
    "story_hora": "18h",
    "aprovacao_post": "Aprovado",
    "aprovacao_story": "Aprovado",
-   "situacao": "Agendado"
+   "situacao": "Publicado"
   },
   {
    "id": "2026-12-18-reels-21-pilha-botao",
@@ -7101,9 +7147,9 @@
   }
  ],
  "resumo_programacao": {
-  "agendados": 16,
+  "agendados": 15,
   "aguardando_aprovacao": 0,
   "sem_conteudo": 0,
-  "publicados": 47
+  "publicados": 48
  }
 }
