@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-19T06:05:23-03:00",
- "atualizado_em_texto": "19/12/26 06:05",
+ "atualizado_em": "2026-12-20T06:06:05-03:00",
+ "atualizado_em_texto": "20/12/26 06:06",
  "perfil": {
   "usuario": "pediatraflavia",
   "seguidores": 1332,
-  "publicacoes": 131
+  "publicacoes": 133
  },
  "resumo_30d": {
-  "alcance": 902,
-  "visualizacoes": 1917,
-  "contas_engajadas": 75,
-  "alcance_seguidores": 579,
-  "alcance_nao_seguidores": 325,
+  "alcance": 906,
+  "visualizacoes": 1923,
+  "contas_engajadas": 72,
+  "alcance_seguidores": 585,
+  "alcance_nao_seguidores": 323,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 3125,
-  "visualizacoes": 6629,
-  "contas_engajadas": 251,
-  "alcance_seguidores": 1993,
+  "alcance": 3147,
+  "visualizacoes": 6682,
+  "contas_engajadas": 252,
+  "alcance_seguidores": 2015,
   "alcance_nao_seguidores": 1134,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 3225,
-  "visualizacoes": 7031,
-  "contas_engajadas": 255,
-  "alcance_seguidores": 2060,
+  "alcance": 3246,
+  "visualizacoes": 7087,
+  "contas_engajadas": 256,
+  "alcance_seguidores": 2081,
   "alcance_nao_seguidores": 1168,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-23",
-   "alcance": 2,
-   "visualizacoes": 2,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 1,
-   "alcance_nao_seguidores": 1,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-24",
    "alcance": 1,
@@ -1644,10 +1635,19 @@
   },
   {
    "data": "2026-12-19",
-   "alcance": 0,
-   "visualizacoes": 0,
+   "alcance": 22,
+   "visualizacoes": 55,
+   "contas_engajadas": 1,
+   "alcance_seguidores": 21,
+   "alcance_nao_seguidores": 1,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-20",
+   "alcance": 1,
+   "visualizacoes": 3,
    "contas_engajadas": 0,
-   "alcance_seguidores": 0,
+   "alcance_seguidores": 1,
    "alcance_nao_seguidores": 0,
    "cliques_link_perfil": 0
   }
@@ -1874,8 +1874,8 @@
    "seguidores": 3
   },
   {
-   "cidade": "Coronel Fabriciano",
-   "estado": "Minas Gerais",
+   "cidade": "Guará",
+   "estado": "Federal District",
    "seguidores": 2
   }
  ],
@@ -1923,12 +1923,12 @@
   {
    "genero": "Masculino",
    "faixa_etaria": "25-34",
-   "seguidores": 34
+   "seguidores": 33
   },
   {
    "genero": "Masculino",
    "faixa_etaria": "35-44",
-   "seguidores": 78
+   "seguidores": 79
   },
   {
    "genero": "Masculino",
@@ -1953,12 +1953,12 @@
   {
    "genero": "Não informado",
    "faixa_etaria": "18-24",
-   "seguidores": 15
+   "seguidores": 14
   },
   {
    "genero": "Não informado",
    "faixa_etaria": "25-34",
-   "seguidores": 60
+   "seguidores": 61
   },
   {
    "genero": "Não informado",
@@ -1988,7 +1988,7 @@
   },
   {
    "faixa_etaria": "18-24",
-   "seguidores": 34
+   "seguidores": 33
   },
   {
    "faixa_etaria": "25-34",
@@ -1996,7 +1996,7 @@
   },
   {
    "faixa_etaria": "35-44",
-   "seguidores": 550
+   "seguidores": 551
   },
   {
    "faixa_etaria": "45-54",
@@ -2268,6 +2268,10 @@
   },
   {
    "data": "2026-12-19",
+   "seguidores": 1332
+  },
+  {
+   "data": "2026-12-20",
    "seguidores": 1332
   }
  ],
@@ -2643,6 +2647,10 @@
   {
    "data": "2026-12-18",
    "novos": 0
+  },
+  {
+   "data": "2026-12-19",
+   "novos": 0
   }
  ],
  "crescimento_seguidores": {
@@ -2651,7 +2659,7 @@
    "seguidores_atual": 1332,
    "novos_seguidores": 12,
    "dias_com_novos": 30,
-   "data_inicio": "2026-11-19",
+   "data_inicio": "2026-11-20",
    "seguidores_inicio": 1327,
    "variacao": 5,
    "variacao_pct": 0.38,
@@ -2659,10 +2667,6 @@
    "periodo_completo": true,
    "deixaram_de_seguir_estimado": 7,
    "serie": [
-    {
-     "data": "2026-11-19",
-     "seguidores": 1327
-    },
     {
      "data": "2026-11-20",
      "seguidores": 1327
@@ -2781,6 +2785,10 @@
     },
     {
      "data": "2026-12-19",
+     "seguidores": 1332
+    },
+    {
+     "data": "2026-12-20",
      "seguidores": 1332
     }
    ]
@@ -2794,7 +2802,7 @@
    "seguidores_inicio": 1325,
    "variacao": 7,
    "variacao_pct": 0.53,
-   "dias_com_total": 61,
+   "dias_com_total": 62,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 21,
    "serie": [
@@ -3040,6 +3048,10 @@
     },
     {
      "data": "2026-12-19",
+     "seguidores": 1332
+    },
+    {
+     "data": "2026-12-20",
      "seguidores": 1332
     }
    ]
@@ -3048,12 +3060,12 @@
    "horizonte_dias": 180,
    "seguidores_atual": 1332,
    "novos_seguidores": 37,
-   "dias_com_novos": 93,
+   "dias_com_novos": 94,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 7,
    "variacao_pct": 0.53,
-   "dias_com_total": 61,
+   "dias_com_total": 62,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 21,
    "serie": [
@@ -3300,11 +3312,25 @@
     {
      "data": "2026-12-19",
      "seguidores": 1332
+    },
+    {
+     "data": "2026-12-20",
+     "seguidores": 1332
     }
    ]
   }
  },
  "stories": [
+  {
+   "id": "18110092397457525",
+   "data": "2026-12-19",
+   "data_hora": "19/12/26 18:10",
+   "alcance": 14,
+   "visualizacoes": 16,
+   "respostas": 0,
+   "interacoes": 0,
+   "data_hora_iso": "2026-12-19T18:10:12-03:00"
+  },
   {
    "id": "18206158117383366",
    "data": "2026-12-18",
@@ -3796,9 +3822,9 @@
   },
   {
    "formato": "Carrossel",
-   "posts": 44,
-   "alcance_medio": 36,
-   "taxa_engajamento": 28.7
+   "posts": 45,
+   "alcance_medio": 35,
+   "taxa_engajamento": 28.6
   },
   {
    "formato": "Imagem",
@@ -3976,15 +4002,15 @@
    "tipo_instagram": "REELS",
    "titulo": "Febre: como medir a temperatura do jeito certo? 🌡️",
    "link": "https://www.instagram.com/reel/Dgin_cfqolj/",
-   "alcance": 128,
-   "visualizacoes": 137,
+   "alcance": 129,
+   "visualizacoes": 138,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
    "taxa_engajamento": 0.8,
-   "reels_tempo_medio_assistido": 2880,
+   "reels_tempo_medio_assistido": 2864,
    "reels_taxa_pulo": 0.944,
    "legenda": "Febre: como medir a temperatura do jeito certo? 🌡️\n\nUse termômetro digital (nada de mercúrio). Mão na testa não é confiável!\n\nPasso a passo:\n✔️ seque a axila\n✔️ mantenha o braço junto ao corpo até o termômetro apitar\n✔️ não meça logo depois do banho ou com a criança muito agasalhada\n\nÉ febre quando a temperatura na axila chega a 37,8 °C ou mais.\n\n⚠️ Procure atendimento se for um bebê com menos de 3 meses com febre, se a febre durar mais de 3 dias ou se a criança estiver abatida, mesmo sem febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #febre #termometro #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
@@ -4011,6 +4037,26 @@
  ],
  "posts": [
   {
+   "id": "18144447877654065",
+   "data": "2026-12-19",
+   "data_hora": "19/12/26 18:09",
+   "formato": "Carrossel",
+   "tipo_instagram": "CAROUSEL_ALBUM",
+   "titulo": "Viagem de carro nas férias? A cadeirinha certa para cada idade 🚗",
+   "link": "https://www.instagram.com/p/DhJQmJ6iKSY/",
+   "alcance": 10,
+   "visualizacoes": 23,
+   "curtidas": 2,
+   "comentarios": 0,
+   "salvamentos": 0,
+   "compartilhamentos": 0,
+   "interacoes": 2,
+   "taxa_engajamento": 20.0,
+   "reels_tempo_medio_assistido": null,
+   "reels_taxa_pulo": null,
+   "legenda": "Viagem de carro nas férias? A cadeirinha certa para cada idade 🚗\n\n✔️ Até 1 ano (até 13 kg): bebê conforto, de costas para o movimento\n✔️ De 1 a 4 anos (até 18 kg): cadeirinha com cinto próprio\n✔️ De 4 a 7 anos e meio (até 1,45 m): assento de elevação com o cinto do carro\n\nSempre:\n⚠️ até 10 anos, no banco de trás\n⚠️ nunca no colo, nem em trajeto curto\n⚠️ cinto bem justo: passa um dedo, não a mão\n\nSiga também o manual da cadeirinha e o peso indicado nela.\n\n📌 Salve antes de pegar a estrada!\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #cadeirinha #viagemcomcrianca #seguranca #ferias #dezembrovermelho"
+  },
+  {
    "id": "18140174674710075",
    "data": "2026-12-18",
    "data_hora": "18/12/26 18:08",
@@ -4018,16 +4064,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Pilha botão e ímãs: o perigo escondido nos presentes de Natal 🎁",
    "link": "https://www.instagram.com/reel/DhGrtPDy5mT/",
-   "alcance": 10,
-   "visualizacoes": 15,
-   "curtidas": 2,
+   "alcance": 13,
+   "visualizacoes": 23,
+   "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 2,
-   "taxa_engajamento": 20.0,
-   "reels_tempo_medio_assistido": 5331,
-   "reels_taxa_pulo": 0.5,
+   "interacoes": 3,
+   "taxa_engajamento": 23.1,
+   "reels_tempo_medio_assistido": 6949,
+   "reels_taxa_pulo": 0.533,
    "legenda": "Pilha botão e ímãs: o perigo escondido nos presentes de Natal 🎁\n\nEstão em brinquedos com luz e som, controles, balanças, chaves de carro e brinquedos com ímãs pequenos.\n\n⚠️ Por que é grave? Uma pilha botão engolida pode queimar o esôfago em poucas horas. Dois ou mais ímãs engolidos podem se atrair dentro do intestino.\n\n🚨 Engoliu ou suspeita que engoliu? Vá ao pronto-socorro agora, mesmo sem sintomas, e não provoque vômito.\n\nPrevina:\n✔️ só brinquedos com a tampa da pilha presa com parafuso\n✔️ pilhas novas e usadas longe do alcance\n\n📌 Mande para quem vai dar presente para crianças neste Natal!\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #dezembrovermelho #pilhabotao #brinquedos #natal #segurancainfantil"
   },
   {
@@ -4118,15 +4164,15 @@
    "tipo_instagram": "REELS",
    "titulo": "Febre: como medir a temperatura do jeito certo? 🌡️",
    "link": "https://www.instagram.com/reel/Dgin_cfqolj/",
-   "alcance": 128,
-   "visualizacoes": 137,
+   "alcance": 129,
+   "visualizacoes": 138,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
    "taxa_engajamento": 0.8,
-   "reels_tempo_medio_assistido": 2880,
+   "reels_tempo_medio_assistido": 2864,
    "reels_taxa_pulo": 0.944,
    "legenda": "Febre: como medir a temperatura do jeito certo? 🌡️\n\nUse termômetro digital (nada de mercúrio). Mão na testa não é confiável!\n\nPasso a passo:\n✔️ seque a axila\n✔️ mantenha o braço junto ao corpo até o termômetro apitar\n✔️ não meça logo depois do banho ou com a criança muito agasalhada\n\nÉ febre quando a temperatura na axila chega a 37,8 °C ou mais.\n\n⚠️ Procure atendimento se for um bebê com menos de 3 meses com febre, se a febre durar mais de 3 dias ou se a criança estiver abatida, mesmo sem febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #febre #termometro #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
@@ -7020,7 +7066,7 @@
    "story_hora": "18h",
    "aprovacao_post": "Aprovado",
    "aprovacao_story": "Aprovado",
-   "situacao": "Agendado"
+   "situacao": "Publicado"
   },
   {
    "id": "2026-12-20-reels-22-sarampo",
@@ -7193,9 +7239,9 @@
   }
  ],
  "resumo_programacao": {
-  "agendados": 14,
+  "agendados": 13,
   "aguardando_aprovacao": 0,
   "sem_conteudo": 0,
-  "publicados": 49
+  "publicados": 50
  }
 }
