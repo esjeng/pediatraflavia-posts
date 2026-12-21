@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-20T06:06:05-03:00",
- "atualizado_em_texto": "20/12/26 06:06",
+ "atualizado_em": "2026-12-21T06:06:26-03:00",
+ "atualizado_em_texto": "21/12/26 06:06",
  "perfil": {
   "usuario": "pediatraflavia",
-  "seguidores": 1332,
-  "publicacoes": 133
+  "seguidores": 1331,
+  "publicacoes": 134
  },
  "resumo_30d": {
-  "alcance": 906,
-  "visualizacoes": 1923,
-  "contas_engajadas": 72,
-  "alcance_seguidores": 585,
-  "alcance_nao_seguidores": 323,
+  "alcance": 879,
+  "visualizacoes": 1862,
+  "contas_engajadas": 67,
+  "alcance_seguidores": 579,
+  "alcance_nao_seguidores": 302,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 3147,
-  "visualizacoes": 6682,
-  "contas_engajadas": 252,
-  "alcance_seguidores": 2015,
-  "alcance_nao_seguidores": 1134,
+  "alcance": 3173,
+  "visualizacoes": 6732,
+  "contas_engajadas": 254,
+  "alcance_seguidores": 2038,
+  "alcance_nao_seguidores": 1137,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 3246,
-  "visualizacoes": 7087,
-  "contas_engajadas": 256,
-  "alcance_seguidores": 2081,
-  "alcance_nao_seguidores": 1168,
+  "alcance": 3272,
+  "visualizacoes": 7124,
+  "contas_engajadas": 257,
+  "alcance_seguidores": 2104,
+  "alcance_nao_seguidores": 1171,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-24",
-   "alcance": 1,
-   "visualizacoes": 14,
-   "contas_engajadas": 1,
-   "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 1,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-25",
    "alcance": 0,
@@ -1644,10 +1635,19 @@
   },
   {
    "data": "2026-12-20",
-   "alcance": 1,
-   "visualizacoes": 3,
+   "alcance": 28,
+   "visualizacoes": 54,
+   "contas_engajadas": 2,
+   "alcance_seguidores": 24,
+   "alcance_nao_seguidores": 4,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-21",
+   "alcance": 0,
+   "visualizacoes": 0,
    "contas_engajadas": 0,
-   "alcance_seguidores": 1,
+   "alcance_seguidores": 0,
    "alcance_nao_seguidores": 0,
    "cliques_link_perfil": 0
   }
@@ -1656,12 +1656,12 @@
   {
    "cidade": "Belo Horizonte",
    "estado": "Minas Gerais",
-   "seguidores": 443
+   "seguidores": 441
   },
   {
    "cidade": "Montes Claros",
    "estado": "Minas Gerais",
-   "seguidores": 92
+   "seguidores": 91
   },
   {
    "cidade": "Vespasiano",
@@ -1671,35 +1671,35 @@
   {
    "cidade": "Contagem",
    "estado": "Minas Gerais",
-   "seguidores": 50
+   "seguidores": 51
   },
   {
    "cidade": "Lagoa Santa",
    "estado": "Minas Gerais",
-   "seguidores": 42
+   "seguidores": 44
   },
   {
    "cidade": "Cordeiro",
    "estado": "Rio de Janeiro",
-   "seguidores": 39
+   "seguidores": 38
   },
   {
    "cidade": "São Paulo",
    "estado": "São Paulo",
-   "seguidores": 37
+   "seguidores": 35
   },
   {
    "cidade": "Nova Lima",
    "estado": "Minas Gerais",
-   "seguidores": 20
-  },
-  {
-   "cidade": "Ribeirão das Neves",
-   "estado": "Minas Gerais",
-   "seguidores": 20
+   "seguidores": 21
   },
   {
    "cidade": "Pará",
+   "estado": "Minas Gerais",
+   "seguidores": 19
+  },
+  {
+   "cidade": "Ribeirão das Neves",
    "estado": "Minas Gerais",
    "seguidores": 19
   },
@@ -1709,14 +1709,14 @@
    "seguidores": 15
   },
   {
-   "cidade": "São José da Lapa",
+   "cidade": "Santa Luzia",
    "estado": "Minas Gerais",
    "seguidores": 13
   },
   {
-   "cidade": "Santa Luzia",
+   "cidade": "São José da Lapa",
    "estado": "Minas Gerais",
-   "seguidores": 13
+   "seguidores": 12
   },
   {
    "cidade": "Rio de Janeiro",
@@ -1744,17 +1744,22 @@
    "seguidores": 8
   },
   {
+   "cidade": "Sete Lagoas",
+   "estado": "Minas Gerais",
+   "seguidores": 7
+  },
+  {
    "cidade": "Fortaleza",
    "estado": "Ceará",
    "seguidores": 7
   },
   {
-   "cidade": "Uberlândia",
-   "estado": "Minas Gerais",
-   "seguidores": 6
+   "cidade": "Cantagalo",
+   "estado": "Rio de Janeiro",
+   "seguidores": 7
   },
   {
-   "cidade": "Sete Lagoas",
+   "cidade": "Uberlândia",
    "estado": "Minas Gerais",
    "seguidores": 6
   },
@@ -1764,22 +1769,7 @@
    "seguidores": 6
   },
   {
-   "cidade": "Cantagalo",
-   "estado": "Rio de Janeiro",
-   "seguidores": 5
-  },
-  {
-   "cidade": "Curvelo",
-   "estado": "Minas Gerais",
-   "seguidores": 5
-  },
-  {
    "cidade": "Divinópolis",
-   "estado": "Minas Gerais",
-   "seguidores": 4
-  },
-  {
-   "cidade": "Matozinhos",
    "estado": "Minas Gerais",
    "seguidores": 4
   },
@@ -1794,6 +1784,11 @@
    "seguidores": 4
   },
   {
+   "cidade": "Curvelo",
+   "estado": "Minas Gerais",
+   "seguidores": 4
+  },
+  {
    "cidade": "São Lourenço",
    "estado": "Minas Gerais",
    "seguidores": 3
@@ -1801,6 +1796,11 @@
   {
    "cidade": "São José dos Campos",
    "estado": "São Paulo",
+   "seguidores": 3
+  },
+  {
+   "cidade": "Matozinhos",
+   "estado": "Minas Gerais",
    "seguidores": 3
   },
   {
@@ -1864,18 +1864,18 @@
    "seguidores": 3
   },
   {
-   "cidade": "Curitiba",
-   "estado": "Paraná",
-   "seguidores": 3
-  },
-  {
    "cidade": "Taguatinga",
    "estado": "Federal District",
    "seguidores": 3
   },
   {
-   "cidade": "Guará",
-   "estado": "Federal District",
+   "cidade": "Curitiba",
+   "estado": "Paraná",
+   "seguidores": 3
+  },
+  {
+   "cidade": "Patos de Minas",
+   "estado": "Minas Gerais",
    "seguidores": 2
   }
  ],
@@ -2273,6 +2273,10 @@
   {
    "data": "2026-12-20",
    "seguidores": 1332
+  },
+  {
+   "data": "2026-12-21",
+   "seguidores": 1331
   }
  ],
  "novos_seguidores": [
@@ -2651,26 +2655,26 @@
   {
    "data": "2026-12-19",
    "novos": 0
+  },
+  {
+   "data": "2026-12-20",
+   "novos": 0
   }
  ],
  "crescimento_seguidores": {
   "30d": {
    "horizonte_dias": 30,
-   "seguidores_atual": 1332,
+   "seguidores_atual": 1331,
    "novos_seguidores": 12,
    "dias_com_novos": 30,
-   "data_inicio": "2026-11-20",
+   "data_inicio": "2026-11-21",
    "seguidores_inicio": 1327,
-   "variacao": 5,
-   "variacao_pct": 0.38,
+   "variacao": 4,
+   "variacao_pct": 0.3,
    "dias_com_total": 31,
    "periodo_completo": true,
-   "deixaram_de_seguir_estimado": 7,
+   "deixaram_de_seguir_estimado": 8,
    "serie": [
-    {
-     "data": "2026-11-20",
-     "seguidores": 1327
-    },
     {
      "data": "2026-11-21",
      "seguidores": 1327
@@ -2790,21 +2794,25 @@
     {
      "data": "2026-12-20",
      "seguidores": 1332
+    },
+    {
+     "data": "2026-12-21",
+     "seguidores": 1331
     }
    ]
   },
   "90d": {
    "horizonte_dias": 90,
-   "seguidores_atual": 1332,
+   "seguidores_atual": 1331,
    "novos_seguidores": 36,
    "dias_com_novos": 90,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
-   "variacao": 7,
-   "variacao_pct": 0.53,
-   "dias_com_total": 62,
+   "variacao": 6,
+   "variacao_pct": 0.45,
+   "dias_com_total": 63,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 21,
+   "deixaram_de_seguir_estimado": 22,
    "serie": [
     {
      "data": "2026-10-16",
@@ -3053,21 +3061,25 @@
     {
      "data": "2026-12-20",
      "seguidores": 1332
+    },
+    {
+     "data": "2026-12-21",
+     "seguidores": 1331
     }
    ]
   },
   "180d": {
    "horizonte_dias": 180,
-   "seguidores_atual": 1332,
+   "seguidores_atual": 1331,
    "novos_seguidores": 37,
-   "dias_com_novos": 94,
+   "dias_com_novos": 95,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
-   "variacao": 7,
-   "variacao_pct": 0.53,
-   "dias_com_total": 62,
+   "variacao": 6,
+   "variacao_pct": 0.45,
+   "dias_com_total": 63,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 21,
+   "deixaram_de_seguir_estimado": 22,
    "serie": [
     {
      "data": "2026-10-16",
@@ -3316,11 +3328,25 @@
     {
      "data": "2026-12-20",
      "seguidores": 1332
+    },
+    {
+     "data": "2026-12-21",
+     "seguidores": 1331
     }
    ]
   }
  },
  "stories": [
+  {
+   "id": "18356420980284070",
+   "data": "2026-12-20",
+   "data_hora": "20/12/26 18:09",
+   "alcance": 8,
+   "visualizacoes": 8,
+   "respostas": 0,
+   "interacoes": 0,
+   "data_hora_iso": "2026-12-20T18:09:52-03:00"
+  },
   {
    "id": "18110092397457525",
    "data": "2026-12-19",
@@ -3816,9 +3842,9 @@
  "por_formato": [
   {
    "formato": "Reels",
-   "posts": 38,
-   "alcance_medio": 59,
-   "taxa_engajamento": 28.7
+   "posts": 39,
+   "alcance_medio": 58,
+   "taxa_engajamento": 28.5
   },
   {
    "formato": "Carrossel",
@@ -4037,6 +4063,26 @@
  ],
  "posts": [
   {
+   "id": "18028601159717067",
+   "data": "2026-12-20",
+   "data_hora": "20/12/26 18:08",
+   "formato": "Reels",
+   "tipo_instagram": "REELS",
+   "titulo": "Vai viajar nas férias? Olhe a caderneta de vacinação antes! 💉",
+   "link": "https://www.instagram.com/reel/DhL1TXZzYIS/",
+   "alcance": 13,
+   "visualizacoes": 12,
+   "curtidas": 0,
+   "comentarios": 0,
+   "salvamentos": 0,
+   "compartilhamentos": 0,
+   "interacoes": 0,
+   "taxa_engajamento": 0.0,
+   "reels_tempo_medio_assistido": 4955,
+   "reels_taxa_pulo": 0.9,
+   "legenda": "Vai viajar nas férias? Olhe a caderneta de vacinação antes! 💉\n\nO sarampo voltou a circular nas Américas, e é uma das doenças mais contagiosas que existem.\n\nA vacina:\n✔️ tríplice viral aos 12 meses\n✔️ segunda dose aos 15 meses\n\nAntes de viajar, confira a caderneta da família toda. Bebê com menos de 1 ano e viagem marcada? Pergunte ao pediatra se há orientação especial.\n\nSinais de sarampo: febre alta, manchas vermelhas que começam no rosto, tosse, coriza e olhos vermelhos. Na suspeita, procure atendimento e avise antes de chegar.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #sarampo #vacinacao #caderneta #viagemcomcrianca #ferias"
+  },
+  {
    "id": "18144447877654065",
    "data": "2026-12-19",
    "data_hora": "19/12/26 18:09",
@@ -4044,13 +4090,13 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Viagem de carro nas férias? A cadeirinha certa para cada idade 🚗",
    "link": "https://www.instagram.com/p/DhJQmJ6iKSY/",
-   "alcance": 10,
-   "visualizacoes": 23,
-   "curtidas": 2,
+   "alcance": 15,
+   "visualizacoes": 40,
+   "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 2,
+   "interacoes": 3,
    "taxa_engajamento": 20.0,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
@@ -4064,16 +4110,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Pilha botão e ímãs: o perigo escondido nos presentes de Natal 🎁",
    "link": "https://www.instagram.com/reel/DhGrtPDy5mT/",
-   "alcance": 13,
-   "visualizacoes": 23,
+   "alcance": 16,
+   "visualizacoes": 24,
    "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 23.1,
-   "reels_tempo_medio_assistido": 6949,
-   "reels_taxa_pulo": 0.533,
+   "taxa_engajamento": 18.8,
+   "reels_tempo_medio_assistido": 6250,
+   "reels_taxa_pulo": 0.625,
    "legenda": "Pilha botão e ímãs: o perigo escondido nos presentes de Natal 🎁\n\nEstão em brinquedos com luz e som, controles, balanças, chaves de carro e brinquedos com ímãs pequenos.\n\n⚠️ Por que é grave? Uma pilha botão engolida pode queimar o esôfago em poucas horas. Dois ou mais ímãs engolidos podem se atrair dentro do intestino.\n\n🚨 Engoliu ou suspeita que engoliu? Vá ao pronto-socorro agora, mesmo sem sintomas, e não provoque vômito.\n\nPrevina:\n✔️ só brinquedos com a tampa da pilha presa com parafuso\n✔️ pilhas novas e usadas longe do alcance\n\n📌 Mande para quem vai dar presente para crianças neste Natal!\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #dezembrovermelho #pilhabotao #brinquedos #natal #segurancainfantil"
   },
   {
@@ -4084,16 +4130,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Criança com febre não pode tomar banho? 🛁 MITO!",
    "link": "https://www.instagram.com/reel/DhEG8SiIX4s/",
-   "alcance": 19,
-   "visualizacoes": 18,
+   "alcance": 21,
+   "visualizacoes": 19,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 10.5,
-   "reels_tempo_medio_assistido": 6659,
-   "reels_taxa_pulo": 0.688,
+   "taxa_engajamento": 9.5,
+   "reels_tempo_medio_assistido": 6303,
+   "reels_taxa_pulo": 0.706,
    "legenda": "Criança com febre não pode tomar banho? 🛁 MITO!\n\nPode, sim! O banho morno pode trazer conforto e não piora a febre.\n\nComo fazer:\n✔️ água morna, nunca fria\n✔️ banho rápido, sem forçar se a criança não quiser\n✔️ depois, roupa leve, sem agasalhar demais\n\nNão faça: banho gelado, compressa de gelo ou álcool no corpo.\n\n⚠️ Procure o pediatra se for um bebê com menos de 3 meses com febre ou se a criança continuar abatida mesmo quando a febre baixa.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #febre #mitoouverdade #banho #saudeinfantil"
   },
   {
@@ -4104,14 +4150,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Coqueluche voltou a crescer: saiba como proteger o seu bebê 💉",
    "link": "https://www.instagram.com/p/DhBiKZwjjp7/",
-   "alcance": 18,
-   "visualizacoes": 39,
+   "alcance": 19,
+   "visualizacoes": 43,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 11.1,
+   "taxa_engajamento": 10.5,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Coqueluche voltou a crescer: saiba como proteger o seu bebê 💉\n\nA coqueluche é a famosa \"tosse comprida\". Os casos voltaram a subir nas Américas, e os bebês pequenos são os mais atingidos.\n\nSinais:\n✔️ crises de tosse seguidas, uma atrás da outra\n✔️ guincho ao puxar o ar depois da tosse\n✔️ vômito depois das crises\n\n🚨 No bebê, procure atendimento na hora se ele ficar roxinho durante a tosse ou tiver pausas na respiração.\n\nComo proteger:\n✔️ vacina dTpa em toda gestação, a partir de 20 semanas\n✔️ bebê vacinado aos 2, 4 e 6 meses, com os reforços no tempo certo\n✔️ quem convive com o bebê com a vacina em dia\n\nConfira a caderneta na próxima consulta. 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #coqueluche #vacinacao #gestante #recemnascido #saudeinfantil"
@@ -7079,7 +7125,7 @@
    "story_hora": "18h",
    "aprovacao_post": "Aprovado",
    "aprovacao_story": "Aprovado",
-   "situacao": "Agendado"
+   "situacao": "Publicado"
   },
   {
    "id": "2026-12-21-reels-23-intoxicacao",
@@ -7239,9 +7285,9 @@
   }
  ],
  "resumo_programacao": {
-  "agendados": 13,
+  "agendados": 12,
   "aguardando_aprovacao": 0,
   "sem_conteudo": 0,
-  "publicados": 50
+  "publicados": 51
  }
 }
