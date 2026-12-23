@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-22T06:04:54-03:00",
- "atualizado_em_texto": "22/12/26 06:04",
+ "atualizado_em": "2026-12-23T06:05:48-03:00",
+ "atualizado_em_texto": "23/12/26 06:05",
  "perfil": {
   "usuario": "pediatraflavia",
-  "seguidores": 1331,
-  "publicacoes": 135
+  "seguidores": 1332,
+  "publicacoes": 136
  },
  "resumo_30d": {
-  "alcance": 798,
-  "visualizacoes": 1716,
-  "contas_engajadas": 52,
-  "alcance_seguidores": 528,
-  "alcance_nao_seguidores": 272,
+  "alcance": 779,
+  "visualizacoes": 1698,
+  "contas_engajadas": 50,
+  "alcance_seguidores": 519,
+  "alcance_nao_seguidores": 262,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 3192,
-  "visualizacoes": 6777,
-  "contas_engajadas": 256,
-  "alcance_seguidores": 2056,
-  "alcance_nao_seguidores": 1138,
+  "alcance": 3227,
+  "visualizacoes": 6847,
+  "contas_engajadas": 260,
+  "alcance_seguidores": 2089,
+  "alcance_nao_seguidores": 1140,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 3292,
-  "visualizacoes": 7169,
-  "contas_engajadas": 259,
-  "alcance_seguidores": 2122,
-  "alcance_nao_seguidores": 1173,
+  "alcance": 3270,
+  "visualizacoes": 7166,
+  "contas_engajadas": 260,
+  "alcance_seguidores": 2098,
+  "alcance_nao_seguidores": 1175,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-26",
-   "alcance": 57,
-   "visualizacoes": 73,
-   "contas_engajadas": 3,
-   "alcance_seguidores": 57,
-   "alcance_nao_seguidores": 0,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-27",
    "alcance": 4,
@@ -1644,6 +1635,15 @@
   },
   {
    "data": "2026-12-22",
+   "alcance": 35,
+   "visualizacoes": 70,
+   "contas_engajadas": 4,
+   "alcance_seguidores": 33,
+   "alcance_nao_seguidores": 2,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-23",
    "alcance": 0,
    "visualizacoes": 0,
    "contas_engajadas": 0,
@@ -1864,17 +1864,17 @@
    "seguidores": 3
   },
   {
-   "cidade": "Taguatinga",
-   "estado": "Federal District",
-   "seguidores": 3
-  },
-  {
    "cidade": "Curitiba",
    "estado": "Paraná",
    "seguidores": 3
   },
   {
-   "cidade": "Nova Friburgo",
+   "cidade": "Taguatinga",
+   "estado": "Federal District",
+   "seguidores": 3
+  },
+  {
+   "cidade": "Cabo Frio",
    "estado": "Rio de Janeiro",
    "seguidores": 2
   }
@@ -1947,13 +1947,8 @@
   },
   {
    "genero": "Não informado",
-   "faixa_etaria": "13-17",
-   "seguidores": 1
-  },
-  {
-   "genero": "Não informado",
    "faixa_etaria": "18-24",
-   "seguidores": 14
+   "seguidores": 15
   },
   {
    "genero": "Não informado",
@@ -1984,11 +1979,11 @@
  "publico_faixa_etaria": [
   {
    "faixa_etaria": "13-17",
-   "seguidores": 2
+   "seguidores": 1
   },
   {
    "faixa_etaria": "18-24",
-   "seguidores": 32
+   "seguidores": 33
   },
   {
    "faixa_etaria": "25-34",
@@ -2281,6 +2276,10 @@
   {
    "data": "2026-12-22",
    "seguidores": 1331
+  },
+  {
+   "data": "2026-12-23",
+   "seguidores": 1332
   }
  ],
  "novos_seguidores": [
@@ -2667,26 +2666,26 @@
   {
    "data": "2026-12-21",
    "novos": 0
+  },
+  {
+   "data": "2026-12-22",
+   "novos": 0
   }
  ],
  "crescimento_seguidores": {
   "30d": {
    "horizonte_dias": 30,
-   "seguidores_atual": 1331,
+   "seguidores_atual": 1332,
    "novos_seguidores": 12,
    "dias_com_novos": 30,
-   "data_inicio": "2026-11-22",
+   "data_inicio": "2026-11-23",
    "seguidores_inicio": 1326,
-   "variacao": 5,
-   "variacao_pct": 0.38,
+   "variacao": 6,
+   "variacao_pct": 0.45,
    "dias_com_total": 31,
    "periodo_completo": true,
-   "deixaram_de_seguir_estimado": 7,
+   "deixaram_de_seguir_estimado": 6,
    "serie": [
-    {
-     "data": "2026-11-22",
-     "seguidores": 1326
-    },
     {
      "data": "2026-11-23",
      "seguidores": 1326
@@ -2806,21 +2805,25 @@
     {
      "data": "2026-12-22",
      "seguidores": 1331
+    },
+    {
+     "data": "2026-12-23",
+     "seguidores": 1332
     }
    ]
   },
   "90d": {
    "horizonte_dias": 90,
-   "seguidores_atual": 1331,
+   "seguidores_atual": 1332,
    "novos_seguidores": 35,
    "dias_com_novos": 90,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
-   "variacao": 6,
-   "variacao_pct": 0.45,
-   "dias_com_total": 64,
+   "variacao": 7,
+   "variacao_pct": 0.53,
+   "dias_com_total": 65,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 22,
+   "deixaram_de_seguir_estimado": 21,
    "serie": [
     {
      "data": "2026-10-16",
@@ -3077,21 +3080,25 @@
     {
      "data": "2026-12-22",
      "seguidores": 1331
+    },
+    {
+     "data": "2026-12-23",
+     "seguidores": 1332
     }
    ]
   },
   "180d": {
    "horizonte_dias": 180,
-   "seguidores_atual": 1331,
+   "seguidores_atual": 1332,
    "novos_seguidores": 37,
-   "dias_com_novos": 96,
+   "dias_com_novos": 97,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
-   "variacao": 6,
-   "variacao_pct": 0.45,
-   "dias_com_total": 64,
+   "variacao": 7,
+   "variacao_pct": 0.53,
+   "dias_com_total": 65,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 22,
+   "deixaram_de_seguir_estimado": 21,
    "serie": [
     {
      "data": "2026-10-16",
@@ -3348,11 +3355,25 @@
     {
      "data": "2026-12-22",
      "seguidores": 1331
+    },
+    {
+     "data": "2026-12-23",
+     "seguidores": 1332
     }
    ]
   }
  },
  "stories": [
+  {
+   "id": "18140706178635863",
+   "data": "2026-12-22",
+   "data_hora": "22/12/26 18:09",
+   "alcance": 13,
+   "visualizacoes": 14,
+   "respostas": 0,
+   "interacoes": 0,
+   "data_hora_iso": "2026-12-22T18:09:52-03:00"
+  },
   {
    "id": "17951645361456058",
    "data": "2026-12-21",
@@ -3870,11 +3891,11 @@
    "formato": "Reels",
    "posts": 40,
    "alcance_medio": 57,
-   "taxa_engajamento": 28.4
+   "taxa_engajamento": 28.3
   },
   {
    "formato": "Carrossel",
-   "posts": 45,
+   "posts": 46,
    "alcance_medio": 35,
    "taxa_engajamento": 28.5
   },
@@ -4089,6 +4110,26 @@
  ],
  "posts": [
   {
+   "id": "18113490362304501",
+   "data": "2026-12-22",
+   "data_hora": "22/12/26 18:08",
+   "formato": "Carrossel",
+   "tipo_instagram": "CAROUSEL_ALBUM",
+   "titulo": "9, 18 e 24 meses: o que observar no desenvolvimento 👶",
+   "link": "https://www.instagram.com/p/DhQ-8ZMAHRy/",
+   "alcance": 11,
+   "visualizacoes": 26,
+   "curtidas": 3,
+   "comentarios": 0,
+   "salvamentos": 0,
+   "compartilhamentos": 0,
+   "interacoes": 3,
+   "taxa_engajamento": 27.3,
+   "reels_tempo_medio_assistido": null,
+   "reels_taxa_pulo": null,
+   "legenda": "9, 18 e 24 meses: o que observar no desenvolvimento 👶\n\nNessas idades o pediatra olha com atenção especial para o desenvolvimento. Alguns marcos:\n\n9 meses: senta sem apoio, engatinha ou se arrasta, fala \"mamã\", \"papá\".\n18 meses: anda sozinho, aponta para mostrar o que quer, fala algumas palavras.\n24 meses: corre, junta duas palavras (\"quer água\") e entende pedidos simples.\n\n⚠️ Em qualquer idade, converse com o pediatra se a criança perder algo que já fazia, tiver pouco contato visual ou não atender pelo nome.\n\nCada criança tem o seu ritmo: os marcos são um guia, não uma prova. 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #desenvolvimentoinfantil #marcosdodesenvolvimento #primeirainfancia #puericultura"
+  },
+  {
    "id": "18417760414088806",
    "data": "2026-12-21",
    "data_hora": "21/12/26 18:08",
@@ -4096,15 +4137,15 @@
    "tipo_instagram": "REELS",
    "titulo": "Produto de limpeza não é brinquedo! ⚠️ Dezembro Vermelho",
    "link": "https://www.instagram.com/reel/DhOaF8tIy8j/",
-   "alcance": 8,
-   "visualizacoes": 9,
-   "curtidas": 1,
+   "alcance": 15,
+   "visualizacoes": 18,
+   "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 1,
-   "taxa_engajamento": 12.5,
-   "reels_tempo_medio_assistido": 6912,
+   "interacoes": 2,
+   "taxa_engajamento": 13.3,
+   "reels_tempo_medio_assistido": 6061,
    "reels_taxa_pulo": 0.714,
    "legenda": "Produto de limpeza não é brinquedo! ⚠️ Dezembro Vermelho\n\nOs vilões mais comuns:\n✔️ remédios esquecidos na bolsa ou na mesa\n✔️ produtos de limpeza e cápsulas de lava-roupa\n✔️ produto guardado em garrafa de refrigerante\n\nPrevina: guarde no alto e trancado, sempre na embalagem original.\n\n🚨 Aconteceu? Não provoque vômito nem dê leite. Ligue para o Disque-Intoxicação 0800 722 6001 e leve a embalagem ao atendimento.\n\n📌 Salve o número!\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #dezembrovermelho #intoxicacao #segurancainfantil #primeirossocorros"
   },
@@ -4116,16 +4157,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Vai viajar nas férias? Olhe a caderneta de vacinação antes! 💉",
    "link": "https://www.instagram.com/reel/DhL1TXZzYIS/",
-   "alcance": 17,
-   "visualizacoes": 19,
+   "alcance": 18,
+   "visualizacoes": 20,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
-   "taxa_engajamento": 5.9,
-   "reels_tempo_medio_assistido": 5498,
-   "reels_taxa_pulo": 0.8,
+   "taxa_engajamento": 5.6,
+   "reels_tempo_medio_assistido": 5233,
+   "reels_taxa_pulo": 0.813,
    "legenda": "Vai viajar nas férias? Olhe a caderneta de vacinação antes! 💉\n\nO sarampo voltou a circular nas Américas, e é uma das doenças mais contagiosas que existem.\n\nA vacina:\n✔️ tríplice viral aos 12 meses\n✔️ segunda dose aos 15 meses\n\nAntes de viajar, confira a caderneta da família toda. Bebê com menos de 1 ano e viagem marcada? Pergunte ao pediatra se há orientação especial.\n\nSinais de sarampo: febre alta, manchas vermelhas que começam no rosto, tosse, coriza e olhos vermelhos. Na suspeita, procure atendimento e avise antes de chegar.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #sarampo #vacinacao #caderneta #viagemcomcrianca #ferias"
   },
   {
@@ -4136,14 +4177,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Viagem de carro nas férias? A cadeirinha certa para cada idade 🚗",
    "link": "https://www.instagram.com/p/DhJQmJ6iKSY/",
-   "alcance": 17,
-   "visualizacoes": 46,
+   "alcance": 18,
+   "visualizacoes": 48,
    "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 17.6,
+   "taxa_engajamento": 16.7,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Viagem de carro nas férias? A cadeirinha certa para cada idade 🚗\n\n✔️ Até 1 ano (até 13 kg): bebê conforto, de costas para o movimento\n✔️ De 1 a 4 anos (até 18 kg): cadeirinha com cinto próprio\n✔️ De 4 a 7 anos e meio (até 1,45 m): assento de elevação com o cinto do carro\n\nSempre:\n⚠️ até 10 anos, no banco de trás\n⚠️ nunca no colo, nem em trajeto curto\n⚠️ cinto bem justo: passa um dedo, não a mão\n\nSiga também o manual da cadeirinha e o peso indicado nela.\n\n📌 Salve antes de pegar a estrada!\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #cadeirinha #viagemcomcrianca #seguranca #ferias #dezembrovermelho"
@@ -4196,14 +4237,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Coqueluche voltou a crescer: saiba como proteger o seu bebê 💉",
    "link": "https://www.instagram.com/p/DhBiKZwjjp7/",
-   "alcance": 19,
-   "visualizacoes": 43,
+   "alcance": 21,
+   "visualizacoes": 45,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 10.5,
+   "taxa_engajamento": 9.5,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Coqueluche voltou a crescer: saiba como proteger o seu bebê 💉\n\nA coqueluche é a famosa \"tosse comprida\". Os casos voltaram a subir nas Américas, e os bebês pequenos são os mais atingidos.\n\nSinais:\n✔️ crises de tosse seguidas, uma atrás da outra\n✔️ guincho ao puxar o ar depois da tosse\n✔️ vômito depois das crises\n\n🚨 No bebê, procure atendimento na hora se ele ficar roxinho durante a tosse ou tiver pausas na respiração.\n\nComo proteger:\n✔️ vacina dTpa em toda gestação, a partir de 20 semanas\n✔️ bebê vacinado aos 2, 4 e 6 meses, com os reforços no tempo certo\n✔️ quem convive com o bebê com a vacina em dia\n\nConfira a caderneta na próxima consulta. 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #coqueluche #vacinacao #gestante #recemnascido #saudeinfantil"
@@ -4216,14 +4257,14 @@
    "tipo_instagram": "REELS",
    "titulo": "Piscina inflável também afoga! 🌊 Dezembro Vermelho é o mês de prevenção de acidentes na infância.",
    "link": "https://www.instagram.com/reel/Dg-8ukxxQuM/",
-   "alcance": 14,
+   "alcance": 15,
    "visualizacoes": 16,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
-   "taxa_engajamento": 7.1,
+   "taxa_engajamento": 6.7,
    "reels_tempo_medio_assistido": 6372,
    "reels_taxa_pulo": 0.643,
    "legenda": "Piscina inflável também afoga! 🌊 Dezembro Vermelho é o mês de prevenção de acidentes na infância.\n\nSegundo a Sobrasa (Sociedade Brasileira de Salvamento Aquático), cerca de 4 crianças morrem afogadas por dia no Brasil, e o risco aumenta nas férias de verão.\n\n⚠️ Poucos centímetros de água bastam. E o afogamento é silencioso: a criança não grita nem se debate como nos filmes.\n\nRegras de ouro:\n✔️ adulto olhando o tempo todo, sem celular\n✔️ os pequenos a um braço de distância\n✔️ boia não é babá\n✔️ esvazie a piscina (e baldes e bacias) depois de usar\n\n📌 Salve e mande para quem vai cuidar das crianças nas férias.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #dezembrovermelho #afogamento #piscinainflavel #segurancainfantil #ferias"
@@ -5056,16 +5097,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Seu bebê de 4 meses começou a acordar mais, se distrair nas mamadas e pedir mais colo? Calma, não é birra! 💙",
    "link": "https://www.instagram.com/reel/DesSJ6hDVfw/",
-   "alcance": 48,
-   "visualizacoes": 60,
+   "alcance": 49,
+   "visualizacoes": 61,
    "curtidas": 7,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 7,
-   "taxa_engajamento": 14.6,
-   "reels_tempo_medio_assistido": 4519,
-   "reels_taxa_pulo": 0.82,
+   "taxa_engajamento": 14.3,
+   "reels_tempo_medio_assistido": 4447,
+   "reels_taxa_pulo": 0.824,
    "legenda": "Seu bebê de 4 meses começou a acordar mais, se distrair nas mamadas e pedir mais colo? Calma, não é birra! 💙\n\nPor volta dessa idade, o sono e o comportamento do bebê amadurecem, e essas mudanças são esperadas. Com rotina, um ambiente tranquilo e paciência, a fase costuma passar.\n\n⚠️ Mas fique atenta: febre, recusa para mamar, choro que não acalma ou perda de algo que ele já fazia pedem avaliação.\n\n📌 Salve e envie para outra mãe que está nessa fase!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #bebe4meses #sonodobebe #desenvolvimentoinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -7197,7 +7238,7 @@
    "story_hora": "18h",
    "aprovacao_post": "Aprovado",
    "aprovacao_story": "Aprovado",
-   "situacao": "Agendado"
+   "situacao": "Publicado"
   },
   {
    "id": "2026-12-23-reels-24-vomito",
@@ -7331,9 +7372,9 @@
   }
  ],
  "resumo_programacao": {
-  "agendados": 11,
+  "agendados": 10,
   "aguardando_aprovacao": 0,
   "sem_conteudo": 0,
-  "publicados": 52
+  "publicados": 53
  }
 }
