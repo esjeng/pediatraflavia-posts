@@ -1,0 +1,317 @@
+{
+ "id": "0107",
+ "data": "2027-01-07",
+ "cenas": [
+  {
+   "bg": "beach",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! Coceira forte e um risquinho vermelho no pé? Pode ser bicho geográfico."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "BICHO GEOGRÁFICO",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Você conhece?"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "footprints",
+     "x": 935,
+     "y": 250,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cam": "cao",
+   "fala": [
+    "Ele vem de larvas de parasitas de cães e gatos, que ficam na areia ou na terra."
+   ],
+   "atores": [
+    {
+     "tipo": "cao",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      -0.25,
+      0
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Larvas de parasitas",
+      "de cães e gatos"
+     ],
+     "t": "larvas",
+     "y": 420,
+     "estilo": "rosa",
+     "icone": "microbe"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Na areia e na terra"
+     ],
+     "t": "areia",
+     "y": 590,
+     "estilo": "branca",
+     "icone": "umbrella-on-ground",
+     "size": 48
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cam": "lista",
+   "fala": [
+    "A larva entra na pele e anda, formando um caminho avermelhado que coça muito."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "open",
+       "open"
+      ],
+      [
+       "coça",
+       "point",
+       "belly"
+      ]
+     ],
+     "worry": 0.3
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "trilha",
+     "t": "entra",
+     "dur": 3.6,
+     "x": 540,
+     "y": 640
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Coça muito!"
+     ],
+     "t": "coça",
+     "y": 1010,
+     "estilo": "vermelha",
+     "icone": "face-screaming-in-fear",
+     "size": 56
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cam": "lista",
+   "fala": [
+    "Para prevenir: use chinelo e sente sobre uma toalha ou cadeira.",
+    "Recolha as fezes dos animais e mantenha os pets vermifugados."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "recolha",
+       "open",
+       "open"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "chinelo",
+       "footprints",
+       [
+        "Use chinelo"
+       ],
+       "ok"
+      ],
+      [
+       "toalha",
+       "chair",
+       [
+        "Sente sobre toalha",
+        "ou cadeira"
+       ],
+       "ok"
+      ],
+      [
+       "fezes",
+       "dog",
+       [
+        "Recolha as fezes",
+        "dos animais"
+       ],
+       "ok"
+      ],
+      [
+       "vermifugados",
+       "pill",
+       [
+        "Pets vermifugados"
+       ],
+       "ok"
+      ]
+     ],
+     "y": 330
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "cam": "doutora_perto",
+   "fala": [
+    "Apareceu? Procure o pediatra, porque tem tratamento. Não esprema nem use receitas caseiras."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "open",
+       "open"
+      ],
+      [
+       "procure",
+       "point",
+       "belly"
+      ],
+      [
+       "não",
+       "belly",
+       "stop"
+      ]
+     ],
+     "nods": [
+      "tratamento"
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Apareceu?",
+      "Procure o pediatra"
+     ],
+     "t": "procure",
+     "y": 420,
+     "estilo": "rosa",
+     "icone": "stethoscope"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Tem tratamento!"
+     ],
+     "t": "tratamento",
+     "y": 1110,
+     "estilo": "verde",
+     "icone": "check-mark-button",
+     "size": 54
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Sem receitas caseiras"
+     ],
+     "t": "caseiras",
+     "y": 1260,
+     "estilo": "navy",
+     "icone": "prohibited",
+     "size": 50
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

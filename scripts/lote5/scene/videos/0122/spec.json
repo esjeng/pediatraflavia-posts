@@ -1,0 +1,357 @@
+{
+ "id": "0122",
+ "data": "2027-01-22",
+ "cenas": [
+  {
+   "bg": "room",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! A criança chega muito perto da TV? Pode ser hora de olhar a visão."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "VISÃO",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Atenção aos sinais"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "eyes",
+     "x": 935,
+     "y": 300,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "cam": "rosto",
+   "fala": [
+    "Fique atento se ela aperta os olhos, reclama de dor de cabeça",
+    "ou não enxerga bem o quadro."
+   ],
+   "atores": [
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "acao": "coca_olho",
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "opts": {
+      "hair": "curly",
+      "shirt": 9425023,
+      "shorts": 5941734,
+      "shoes": 15755130,
+      "hairColor": 2759184,
+      "skin": 12155477
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "SINAIS",
+     "t": 0.15,
+     "y": 330,
+     "size": 84,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Aperta",
+      "os olhos"
+     ],
+     "t": "aperta",
+     "pos": [
+      860,
+      640
+     ],
+     "alvo": "kid.olho",
+     "icone": "eye"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Dor de",
+      "cabeça"
+     ],
+     "t": "dor",
+     "pos": [
+      200,
+      640
+     ],
+     "alvo": "kid.testa",
+     "icone": "face-with-head-bandage"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Não vê",
+      "o quadro"
+     ],
+     "t": "quadro",
+     "pos": [
+      215,
+      1280
+     ],
+     "icone": "school"
+    }
+   ],
+   "handle": false,
+   "capY": 1545
+  },
+  {
+   "bg": "room",
+   "cam": "lista",
+   "fala": [
+    "O teste do olhinho é feito na maternidade e repetido nas consultas.",
+    "Mas ele não substitui o exame com o oftalmologista, indicado entre seis meses e um ano.",
+    "Depois, novas avaliações antes da alfabetização."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "substitui",
+       "open",
+       "open"
+      ],
+      [
+       "depois",
+       "point",
+       "belly"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "teste",
+       "eye",
+       [
+        "Teste do olhinho",
+        "na maternidade"
+       ],
+       "ok"
+      ],
+      [
+       "substitui",
+       "stethoscope",
+       [
+        "Oftalmologista entre",
+        "6 meses e 1 ano"
+       ],
+       "ok"
+      ],
+      [
+       "depois",
+       "school",
+       [
+        "Nova avaliação antes",
+        "da alfabetização"
+       ],
+       "ok"
+      ]
+     ],
+     "y": 360,
+     "h": 190
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cam": "escolar",
+   "fala": [
+    "E brincar ao ar livre todos os dias também ajuda a proteger os olhos."
+   ],
+   "atores": [
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "acao": "pula",
+     "pos": [
+      -0.1,
+      0,
+      0.05
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "opts": {
+      "hair": "curly",
+      "shirt": 9425023,
+      "shorts": 5941734,
+      "shoes": 15755130,
+      "hairColor": 2759184,
+      "skin": 12155477
+     }
+    },
+    {
+     "tipo": "bola",
+     "pos": [
+      0.24,
+      0,
+      0.2
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Brincar ao ar livre",
+      "protege os olhos"
+     ],
+     "t": "brincar",
+     "y": 420,
+     "estilo": "rosa",
+     "icone": "sun",
+     "size": 52
+    }
+   ],
+   "handle": false
+  },
+  {
+   "bg": "room",
+   "cam": "doutora_perto",
+   "fala": [
+    "Um olho desviado depois dos seis meses, mancha branca na pupila, ou dor?",
+    "Procure um oftalmologista."
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Olho desviado, mancha branca",
+      "na pupila ou dor?"
+     ],
+     "t": 0.2,
+     "y": 355,
+     "estilo": "branca",
+     "size": 44
+    },
+    {
+     "tipo": "grande",
+     "txt": "PROCURE",
+     "t": "procure",
+     "y": 1085,
+     "size": 122
+    },
+    {
+     "tipo": "grande",
+     "txt": "ATENDIMENTO",
+     "t": "procure+0.18",
+     "y": 1210,
+     "size": 104
+    }
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.25,
+       "open",
+       "open"
+      ],
+      [
+       "procure-0.15",
+       "point",
+       "belly"
+      ],
+      [
+       "fala2-0.1",
+       "point",
+       "stop"
+      ]
+     ],
+     "worry": 0.35,
+     "tilt": -0.04,
+     "nods": [
+      "procure"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

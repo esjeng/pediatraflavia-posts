@@ -1,0 +1,340 @@
+{
+ "id": "0118",
+ "data": "2027-01-18",
+ "cenas": [
+  {
+   "bg": "bedroom",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! As aulas estão chegando. Que tal ajustar o sono da criança antes?"
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "SONO",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "antes das aulas"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "sleeping-face",
+     "x": 935,
+     "y": 300,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cam": "cama",
+   "fala": [
+    "De três a cinco anos, o ideal é dormir de dez até treze horas.",
+    "Dos seis aos doze anos, de nove até doze horas."
+   ],
+   "atores": [
+    {
+     "tipo": "cama",
+     "pos": [
+      0.1,
+      0,
+      0.0
+     ]
+    },
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "acao": "dorme",
+     "pos": [
+      0.54,
+      0.38,
+      0.05
+     ],
+     "rot": [
+      0,
+      0,
+      1.5708
+     ],
+     "opts": {
+      "hair": "pig",
+      "shirt": 16098759,
+      "shorts": 2961730,
+      "shoes": 16777215,
+      "skin": 13208166,
+      "hairColor": 1708044,
+      "ribbon": 9362662
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "3 a 5 anos:",
+      "10 a 13 horas"
+     ],
+     "t": "três",
+     "y": 420,
+     "estilo": "rosa",
+     "icone": "crescent-moon",
+     "size": 56
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "6 a 12 anos:",
+      "9 a 12 horas"
+     ],
+     "t": "seis",
+     "y": 620,
+     "estilo": "navy",
+     "icone": "zzz",
+     "size": 56
+    }
+   ],
+   "handle": false
+  },
+  {
+   "bg": "bedroom",
+   "cam": "lista",
+   "fala": [
+    "Antecipe o horário de dormir aos poucos, uns quinze minutos a cada poucos dias.",
+    "Repita a mesma rotina: banho, dentes e história.",
+    "Desligue as telas uma hora antes,",
+    "e deixe o quarto escuro e silencioso."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "repita",
+       "open",
+       "open"
+      ],
+      [
+       "desligue",
+       "point",
+       "belly"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "antecipe",
+       "alarm-clock",
+       [
+        "Antecipar o horário",
+        "aos poucos"
+       ],
+       "ok"
+      ],
+      [
+       "repita",
+       "books",
+       [
+        "Banho, dentes",
+        "e história"
+       ],
+       "ok"
+      ],
+      [
+       "desligue",
+       "mobile-phone",
+       [
+        "Sem telas 1 hora",
+        "antes de dormir"
+       ],
+       "no"
+      ],
+      [
+       "escuro",
+       "crescent-moon",
+       [
+        "Quarto escuro",
+        "e silencioso"
+       ],
+       "ok"
+      ]
+     ],
+     "y": 330
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cam": "doutora_perto",
+   "fala": [
+    "Começando uma ou duas semanas antes, o primeiro dia de aula fica bem mais leve."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.15,
+       "open",
+       "open"
+      ],
+      [
+       "primeiro",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "leve"
+     ],
+     "raise": 0.3
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Comece 1 a 2 semanas antes"
+     ],
+     "t": "começando",
+     "y": 420,
+     "estilo": "rosa",
+     "icone": "calendar",
+     "size": 50
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cam": "doutora_perto",
+   "fala": [
+    "Ronco frequente, pausas na respiração ou muito sono durante o dia?",
+    "Converse com o pediatra."
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Ronco, pausas na respiração",
+      "ou sono durante o dia?"
+     ],
+     "t": 0.2,
+     "y": 355,
+     "estilo": "branca",
+     "size": 44
+    },
+    {
+     "tipo": "grande",
+     "txt": "CONVERSE COM",
+     "t": "converse",
+     "y": 1085,
+     "size": 122
+    },
+    {
+     "tipo": "grande",
+     "txt": "O PEDIATRA",
+     "t": "converse+0.18",
+     "y": 1210,
+     "size": 104
+    }
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.25,
+       "open",
+       "open"
+      ],
+      [
+       "converse-0.15",
+       "point",
+       "belly"
+      ],
+      [
+       "fala2-0.1",
+       "point",
+       "stop"
+      ]
+     ],
+     "worry": 0.35,
+     "tilt": -0.04,
+     "nods": [
+      "converse"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

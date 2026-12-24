@@ -1,0 +1,338 @@
+{
+ "id": "0105",
+ "data": "2027-01-05",
+ "cenas": [
+  {
+   "bg": "beach",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! Praia cheia e criança pequena: como evitar que ela se perca?"
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "NA PRAIA",
+     "t": 0,
+     "y": 395,
+     "size": 124,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Sem perder ninguém"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "umbrella-on-ground",
+     "x": 935,
+     "y": 250,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cam": "crianca",
+   "fala": [
+    "Coloque na criança uma pulseira de identificação, com o nome dela e o seu telefone."
+   ],
+   "atores": [
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "opts": {
+      "hair": "short",
+      "shirt": 9362662,
+      "shorts": 2961730,
+      "shoes": 5941734,
+      "skin": 14260852,
+      "hairColor": 2036752,
+      "wristband": true
+     },
+     "acao": "pulso",
+     "pos": [
+      0,
+      0,
+      0.1
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Pulseira de",
+      "identificação"
+     ],
+     "t": "pulseira",
+     "y": 400,
+     "estilo": "rosa",
+     "icone": "magnifying-glass-tilted-left"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Nome e",
+      "telefone"
+     ],
+     "t": "nome",
+     "pos": [
+      860,
+      980
+     ],
+     "alvo": "kid.mao",
+     "icone": "telephone-receiver"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cam": "lista",
+   "fala": [
+    "Combine um ponto de encontro fácil de achar, como o posto do salva-vidas.",
+    "Tire uma foto na chegada, para lembrar a roupa que ela usa.",
+    "E ensine: se você se perder, pare e peça ajuda ao salva-vidas."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "tire",
+       "open",
+       "open"
+      ],
+      [
+       "ensine",
+       "point",
+       "belly"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "combine",
+       "ring-buoy",
+       [
+        "Ponto de encontro:",
+        "posto do salva-vidas"
+       ],
+       "ok"
+      ],
+      [
+       "tire",
+       "mobile-phone",
+       [
+        "Foto na chegada",
+        "com a roupa do dia"
+       ],
+       "ok"
+      ],
+      [
+       "ensine",
+       "raised-hand",
+       [
+        "Se perder: parar",
+        "e pedir ajuda"
+       ],
+       "ok"
+      ]
+     ],
+     "y": 360,
+     "h": 190
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cam": "doutora_perto",
+   "fala": [
+    "E perto da água, um adulto sempre de olho, sem distração com o celular."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "open",
+       "open"
+      ],
+      [
+       "sem",
+       "point",
+       "stop"
+      ]
+     ],
+     "worry": 0.25,
+     "nods": [
+      "sempre"
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Perto da água:",
+      "um adulto sempre de olho"
+     ],
+     "t": "água",
+     "y": 400,
+     "estilo": "rosa",
+     "icone": "eyes"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Celular guardado"
+     ],
+     "t": "celular",
+     "y": 1200,
+     "estilo": "navy",
+     "icone": "mobile-phone",
+     "size": 50
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cam": "doutora_perto",
+   "fala": [
+    "Se ela sumir, avise na hora o salva-vidas e a polícia.",
+    "E procure primeiro perto da água!"
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Criança sumiu?"
+     ],
+     "t": 0.2,
+     "y": 355,
+     "estilo": "branca",
+     "size": 44
+    },
+    {
+     "tipo": "grande",
+     "txt": "AVISE",
+     "t": "avise",
+     "y": 1085,
+     "size": 122
+    },
+    {
+     "tipo": "grande",
+     "txt": "NA HORA",
+     "t": "avise+0.2",
+     "y": 1210,
+     "size": 104
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Procure primeiro na água"
+     ],
+     "t": "primeiro",
+     "y": 1345,
+     "estilo": "navy",
+     "icone": "water-wave",
+     "size": 50
+    }
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.25,
+       "open",
+       "open"
+      ],
+      [
+       "avise-0.15",
+       "point",
+       "belly"
+      ],
+      [
+       "fala2-0.1",
+       "point",
+       "stop"
+      ]
+     ],
+     "worry": 0.35,
+     "tilt": -0.04,
+     "nods": [
+      "avise"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

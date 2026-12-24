@@ -1,0 +1,324 @@
+{
+ "id": "0117",
+ "data": "2027-01-17",
+ "cenas": [
+  {
+   "bg": "park",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! Férias também são tempo de se mexer. Quanto movimento a criança precisa?"
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "BRINCAR",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "e se movimentar"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "soccer-ball",
+     "x": 935,
+     "y": 300,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cam": "escolar",
+   "fala": [
+    "De um a quatro anos, pelo menos três horas de movimento ao longo do dia.",
+    "A partir dos cinco, pelo menos uma hora por dia de atividade mais intensa."
+   ],
+   "atores": [
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "acao": "pula",
+     "pos": [
+      -0.12,
+      0,
+      0.05
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "opts": {
+      "hair": "curly",
+      "shirt": 9425023,
+      "shorts": 5941734,
+      "shoes": 15755130,
+      "hairColor": 2759184,
+      "skin": 12155477
+     }
+    },
+    {
+     "tipo": "bola",
+     "pos": [
+      0.24,
+      0,
+      0.2
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "1 a 4 anos:",
+      "3 horas por dia"
+     ],
+     "t": "um",
+     "y": 420,
+     "estilo": "rosa",
+     "icone": "stopwatch",
+     "size": 54
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "5 anos ou mais:",
+      "1 hora intensa"
+     ],
+     "t": "partir",
+     "y": 610,
+     "estilo": "navy",
+     "icone": "person-running",
+     "size": 54
+    }
+   ],
+   "handle": false
+  },
+  {
+   "bg": "park",
+   "cam": "lista",
+   "fala": [
+    "Vale correr, pular e dançar.",
+    "Jogar bola e andar de bicicleta.",
+    "Brincar ao ar livre.",
+    "E trocar um pouco da tela por movimento."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "jogar",
+       "open",
+       "open"
+      ],
+      [
+       "trocar",
+       "point",
+       "belly"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "correr",
+       "person-running",
+       [
+        "Correr, pular",
+        "e dançar"
+       ],
+       "ok"
+      ],
+      [
+       "jogar",
+       "soccer-ball",
+       [
+        "Bola e bicicleta"
+       ],
+       "ok"
+      ],
+      [
+       "livre",
+       "deciduous-tree",
+       [
+        "Brincar ao ar livre"
+       ],
+       "ok"
+      ],
+      [
+       "trocar",
+       "mobile-phone",
+       [
+        "Menos tela,",
+        "mais movimento"
+       ],
+       "ok"
+      ]
+     ],
+     "y": 330
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "cam": "bebe",
+   "fala": [
+    "Com o bebê, coloque um pouco de barriga para baixo, várias vezes ao dia,",
+    "sempre acordado e com um adulto olhando."
+   ],
+   "atores": [
+    {
+     "tipo": "bebe",
+     "id": "kid",
+     "acao": "feliz",
+     "pos": [
+      0,
+      0,
+      0.1
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "E O BEBÊ?",
+     "t": 0.1,
+     "y": 310,
+     "size": 80,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Tempo de bruços"
+     ],
+     "t": "barriga",
+     "y": 430,
+     "estilo": "rosa",
+     "icone": "baby",
+     "size": 54
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Acordado e vigiado"
+     ],
+     "t": "acordado",
+     "y": 560,
+     "estilo": "branca",
+     "icone": "eyes",
+     "size": 50
+    }
+   ],
+   "handle": false,
+   "capY": 1575
+  },
+  {
+   "bg": "room",
+   "cam": "doutora_perto",
+   "fala": [
+    "E o melhor: brincar junto fortalece o vínculo. Que tal começar hoje?"
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.15,
+       "open",
+       "open"
+      ],
+      [
+       "tal",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "hoje"
+     ],
+     "raise": 0.3
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Brinque junto!"
+     ],
+     "t": "brincar",
+     "y": 420,
+     "estilo": "rosa",
+     "icone": "people-hugging",
+     "size": 62
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

@@ -1,0 +1,397 @@
+{
+ "id": "0119",
+ "data": "2027-01-19",
+ "cenas": [
+  {
+   "bg": "school",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! Primeiro dia na escola e o coração apertado? Vamos facilitar a adaptação."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "ADAPTAÇÃO",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "na escola"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "school",
+     "x": 935,
+     "y": 250,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "school",
+   "cam": "familia",
+   "fala": [
+    "Antes de começar, fale da escola de um jeito positivo e, se puder, visitem juntos o local."
+   ],
+   "atores": [
+    {
+     "tipo": "mae",
+     "pos": [
+      -0.27,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0.45,
+      0
+     ],
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "open",
+       "open"
+      ],
+      [
+       "visitem",
+       "point",
+       "belly"
+      ]
+     ],
+     "sentado": true,
+     "lookDown": 0.2
+    },
+    {
+     "tipo": "banco",
+     "pos": [
+      -0.3,
+      0,
+      -0.05
+     ]
+    },
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "acao": "acena",
+     "pos": [
+      0.2,
+      0,
+      0.2
+     ],
+     "rot": [
+      0,
+      -0.2,
+      0
+     ],
+     "opts": {
+      "hair": "short",
+      "shirt": 15755130,
+      "shorts": 2961730,
+      "shoes": 5941734,
+      "hairColor": 12618314,
+      "skin": 15975586,
+      "school": true,
+      "acc": [
+       "backpack"
+      ]
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Fale bem da escola"
+     ],
+     "t": "fale",
+     "y": 420,
+     "estilo": "rosa",
+     "icone": "smiling-face",
+     "size": 54
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Visitem antes"
+     ],
+     "t": "visitem",
+     "y": 560,
+     "estilo": "branca",
+     "icone": "school",
+     "size": 50
+    }
+   ]
+  },
+  {
+   "bg": "school",
+   "cam": "lista",
+   "fala": [
+    "Na hora de ir, faça uma despedida curta e com carinho, sem sair escondido.",
+    "Diga quem vai buscar, e quando.",
+    "Um objeto de apego pode ajudar.",
+    "E chegue no horário combinado."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "diga",
+       "open",
+       "open"
+      ],
+      [
+       "chegue",
+       "point",
+       "belly"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "despedida",
+       "red-heart",
+       [
+        "Despedida curta",
+        "e com carinho"
+       ],
+       "ok"
+      ],
+      [
+       "escondido",
+       "prohibited",
+       [
+        "Não sair escondido"
+       ],
+       "no"
+      ],
+      [
+       "diga",
+       "loudspeaker",
+       [
+        "Dizer quem busca",
+        "e quando"
+       ],
+       "ok"
+      ],
+      [
+       "apego",
+       "teddy-bear",
+       [
+        "Objeto de apego"
+       ],
+       "ok"
+      ],
+      [
+       "chegue",
+       "alarm-clock",
+       [
+        "Chegar no horário"
+       ],
+       "ok"
+      ]
+     ],
+     "y": 300,
+     "h": 130,
+     "gap": 16
+    }
+   ]
+  },
+  {
+   "bg": "school",
+   "cam": "crianca_inteira",
+   "fala": [
+    "Um pouco de choro nos primeiros dias é esperado.",
+    "Cada criança tem o seu tempo, e a sua segurança ajuda muito."
+   ],
+   "atores": [
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "acao": "triste",
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "opts": {
+      "hair": "pig",
+      "shirt": 16098759,
+      "shorts": 2961730,
+      "shoes": 16777215,
+      "skin": 13208166,
+      "hairColor": 1708044,
+      "ribbon": 9362662,
+      "school": true,
+      "acc": [
+       "backpack"
+      ]
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Choro nos primeiros dias",
+      "é esperado"
+     ],
+     "t": "choro",
+     "y": 1270,
+     "estilo": "contorno",
+     "icone": "crying-face",
+     "size": 46,
+     "ate": "cada"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Cada um no seu tempo"
+     ],
+     "t": "cada",
+     "y": 1290,
+     "estilo": "rosa",
+     "icone": "hourglass-done",
+     "size": 54
+    }
+   ]
+  },
+  {
+   "bg": "school",
+   "cam": "doutora_perto",
+   "fala": [
+    "Sofrimento que não melhora com as semanas, ou mudanças no sono e no apetite?",
+    "Converse com a escola e com o pediatra."
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Não melhora, ou mudou",
+      "o sono e o apetite?"
+     ],
+     "t": 0.2,
+     "y": 355,
+     "estilo": "branca",
+     "size": 44
+    },
+    {
+     "tipo": "grande",
+     "txt": "CONVERSE COM",
+     "t": "converse",
+     "y": 1085,
+     "size": 122
+    },
+    {
+     "tipo": "grande",
+     "txt": "O PEDIATRA",
+     "t": "converse+0.18",
+     "y": 1210,
+     "size": 104
+    }
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.25,
+       "open",
+       "open"
+      ],
+      [
+       "converse-0.15",
+       "point",
+       "belly"
+      ],
+      [
+       "fala2-0.1",
+       "point",
+       "stop"
+      ]
+     ],
+     "worry": 0.35,
+     "tilt": -0.04,
+     "nods": [
+      "converse"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

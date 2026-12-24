@@ -1,0 +1,295 @@
+{
+ "id": "0114",
+ "data": "2027-01-14",
+ "cenas": [
+  {
+   "bg": "kitchen",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! A cozinha é um dos lugares com mais risco de queimadura para as crianças."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "QUEIMADURA",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "na cozinha"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "fire",
+     "x": 935,
+     "y": 250,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cam": "escolar",
+   "fala": [
+    "Cozinhe nas bocas de trás, vire o cabo das panelas para dentro,",
+    "e nunca segure líquidos quentes com a criança no colo."
+   ],
+   "atores": [
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "opts": {
+      "hair": "short",
+      "shirt": 15755130,
+      "shorts": 2961730,
+      "shoes": 5941734,
+      "hairColor": 12618314,
+      "skin": 15975586
+     },
+     "acao": "maos",
+     "pos": [
+      0.05,
+      0,
+      -0.35
+     ],
+     "rot": [
+      0,
+      0.3,
+      0
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Bocas de trás",
+      "do fogão"
+     ],
+     "t": "bocas",
+     "y": 400,
+     "estilo": "rosa",
+     "icone": "cooking",
+     "ate": "nunca"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Cabo para dentro"
+     ],
+     "t": "cabo",
+     "y": 560,
+     "estilo": "branca",
+     "icone": "shield",
+     "size": 48,
+     "ate": "nunca"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Nada de bebida quente",
+      "com criança no colo"
+     ],
+     "t": "nunca",
+     "y": 420,
+     "estilo": "navy",
+     "icone": "hot-beverage",
+     "size": 46
+    }
+   ],
+   "handle": false
+  },
+  {
+   "bg": "kitchen",
+   "cam": "lista",
+   "fala": [
+    "Se queimar, deixe a área em água corrente fria por vários minutos.",
+    "Nada de gelo, pasta de dente ou manteiga.",
+    "Depois, cubra com um pano limpo."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "nada",
+       "open",
+       "open"
+      ],
+      [
+       "cubra",
+       "point",
+       "belly"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "água",
+       "shower",
+       [
+        "Água corrente fria",
+        "por vários minutos"
+       ],
+       "ok"
+      ],
+      [
+       "gelo",
+       "prohibited",
+       [
+        "Sem gelo"
+       ],
+       "no"
+      ],
+      [
+       "pasta",
+       "cross-mark",
+       [
+        "Sem pasta de dente",
+        "ou manteiga"
+       ],
+       "no"
+      ],
+      [
+       "cubra",
+       "adhesive-bandage",
+       [
+        "Cobrir com",
+        "pano limpo"
+       ],
+       "ok"
+      ]
+     ],
+     "y": 330
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cam": "doutora_perto",
+   "fala": [
+    "Queimadura grande, com bolhas, no rosto, nas mãos ou nos genitais?",
+    "Procure atendimento."
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Grande, com bolhas?",
+      "No rosto, mãos ou genitais?"
+     ],
+     "t": 0.2,
+     "y": 355,
+     "estilo": "branca",
+     "size": 44
+    },
+    {
+     "tipo": "grande",
+     "txt": "PROCURE",
+     "t": "procure",
+     "y": 1085,
+     "size": 122
+    },
+    {
+     "tipo": "grande",
+     "txt": "ATENDIMENTO",
+     "t": "procure+0.18",
+     "y": 1210,
+     "size": 104
+    }
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.25,
+       "open",
+       "open"
+      ],
+      [
+       "procure-0.15",
+       "point",
+       "belly"
+      ],
+      [
+       "fala2-0.1",
+       "point",
+       "stop"
+      ]
+     ],
+     "worry": 0.35,
+     "tilt": -0.04,
+     "nods": [
+      "procure"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

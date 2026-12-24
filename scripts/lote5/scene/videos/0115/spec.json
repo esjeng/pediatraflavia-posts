@@ -1,0 +1,291 @@
+{
+ "id": "0115",
+ "data": "2027-01-15",
+ "cenas": [
+  {
+   "bg": "park",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! Bicicleta e patinete nas férias? O capacete é indispensável!"
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "CAPACETE",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Bike e patinete"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "bicycle",
+     "x": 935,
+     "y": 250,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cam": "escolar",
+   "fala": [
+    "Ele protege a cabeça, e precisa ser do tamanho certo, bem ajustado e afivelado."
+   ],
+   "atores": [
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "acao": "feliz",
+     "pos": [
+      -0.17,
+      0,
+      -0.12
+     ],
+     "opts": {
+      "hair": "short",
+      "shirt": 16765286,
+      "shorts": 5941734,
+      "shoes": 15755130,
+      "school": true,
+      "acc": [
+       "helmet"
+      ]
+     }
+    },
+    {
+     "tipo": "bike",
+     "pos": [
+      0.17,
+      0,
+      0.18
+     ],
+     "escala": 0.95
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Tamanho certo"
+     ],
+     "t": "tamanho",
+     "y": 390,
+     "estilo": "rosa",
+     "icone": "check-mark-button",
+     "size": 54
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Ajustado e afivelado"
+     ],
+     "t": "ajustado",
+     "y": 530,
+     "estilo": "branca",
+     "icone": "locked",
+     "size": 48
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Capacete"
+     ],
+     "t": "protege",
+     "pos": [
+      850,
+      700
+     ],
+     "alvo": "kid.topo",
+     "icone": "rescue-workers-helmet"
+    }
+   ],
+   "handle": false
+  },
+  {
+   "bg": "park",
+   "cam": "lista",
+   "fala": [
+    "Joelheiras e cotoveleiras também ajudam.",
+    "Pedale só em lugares seguros, longe dos carros.",
+    "Seja o exemplo, e use capacete também."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "pedale",
+       "open",
+       "open"
+      ],
+      [
+       "exemplo",
+       "point",
+       "belly"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "joelheiras",
+       "shield",
+       [
+        "Joelheiras e",
+        "cotoveleiras"
+       ],
+       "ok"
+      ],
+      [
+       "lugares",
+       "deciduous-tree",
+       [
+        "Local seguro,",
+        "longe dos carros"
+       ],
+       "ok"
+      ],
+      [
+       "exemplo",
+       "people-hugging",
+       [
+        "Seja o exemplo"
+       ],
+       "ok"
+      ]
+     ],
+     "y": 360,
+     "h": 190
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cam": "doutora_perto",
+   "fala": [
+    "Bateu a cabeça e desmaiou, vomitou ou ficou muito sonolento?",
+    "Procure atendimento."
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Desmaio, vômito ou",
+      "muito sono após a batida?"
+     ],
+     "t": 0.2,
+     "y": 355,
+     "estilo": "branca",
+     "size": 44
+    },
+    {
+     "tipo": "grande",
+     "txt": "PROCURE",
+     "t": "procure",
+     "y": 1085,
+     "size": 122
+    },
+    {
+     "tipo": "grande",
+     "txt": "ATENDIMENTO",
+     "t": "procure+0.18",
+     "y": 1210,
+     "size": 104
+    }
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.25,
+       "open",
+       "open"
+      ],
+      [
+       "procure-0.15",
+       "point",
+       "belly"
+      ],
+      [
+       "fala2-0.1",
+       "point",
+       "stop"
+      ]
+     ],
+     "worry": 0.35,
+     "tilt": -0.04,
+     "nods": [
+      "procure"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

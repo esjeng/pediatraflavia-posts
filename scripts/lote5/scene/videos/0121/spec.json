@@ -1,0 +1,292 @@
+{
+ "id": "0121",
+ "data": "2027-01-21",
+ "cenas": [
+  {
+   "bg": "room",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! Antes das aulas, vale uma visita ao pediatra. O que a gente avalia?"
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "CHECK-UP",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "de volta às aulas"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "stethoscope",
+     "x": 935,
+     "y": 250,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "cam": "familia",
+   "fala": [
+    "Na consulta, acompanhamos o crescimento e o desenvolvimento da criança."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "present",
+       "belly"
+      ],
+      [
+       "desenvolvimento",
+       "open",
+       "open"
+      ]
+     ],
+     "pos": [
+      -0.24,
+      0,
+      -0.05
+     ],
+     "rot": [
+      0,
+      0.4,
+      0
+     ]
+    },
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "acao": "acena",
+     "pos": [
+      0.22,
+      0,
+      0.25
+     ],
+     "rot": [
+      0,
+      -0.25,
+      0
+     ],
+     "opts": {
+      "hair": "pig",
+      "shirt": 16098759,
+      "shorts": 2961730,
+      "shoes": 16777215,
+      "skin": 13208166,
+      "hairColor": 1708044,
+      "ribbon": 9362662
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Crescimento e",
+      "desenvolvimento"
+     ],
+     "t": "crescimento",
+     "y": 390,
+     "estilo": "rosa",
+     "icone": "seedling",
+     "size": 54
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "cam": "lista",
+   "fala": [
+    "Conferimos peso e altura, vacinas, visão e audição.",
+    "E conversamos sobre sono, alimentação e uso de telas."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "conversamos",
+       "open",
+       "open"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "peso",
+       "balance-scale",
+       [
+        "Peso e altura"
+       ],
+       "ok"
+      ],
+      [
+       "vacinas",
+       "syringe",
+       [
+        "Vacinas"
+       ],
+       "ok"
+      ],
+      [
+       "visão",
+       "eyes",
+       [
+        "Visão e audição"
+       ],
+       "ok"
+      ],
+      [
+       "sono",
+       "sleeping-face",
+       [
+        "Sono"
+       ],
+       "ok"
+      ],
+      [
+       "alimentação",
+       "red-apple",
+       [
+        "Alimentação e telas"
+       ],
+       "ok"
+      ]
+     ],
+     "y": 300,
+     "h": 130,
+     "gap": 16
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "cam": "doutora_perto",
+   "fala": [
+    "A criança tem alguma alergia, tem asma, ou toma algum remédio?",
+    "Avise a escola e leve as orientações por escrito."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.15,
+       "open",
+       "open"
+      ],
+      [
+       "avise",
+       "point",
+       "belly"
+      ]
+     ],
+     "worry": 0.2,
+     "nods": [
+      "escrito"
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Alergia, asma ou remédio?"
+     ],
+     "t": "alergia",
+     "y": 420,
+     "estilo": "contorno",
+     "icone": "warning",
+     "size": 48
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Avise a escola, por escrito"
+     ],
+     "t": "avise",
+     "y": 1250,
+     "estilo": "rosa",
+     "icone": "memo",
+     "size": 48
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

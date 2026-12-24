@@ -1,0 +1,355 @@
+{
+ "id": "0123",
+ "data": "2027-01-23",
+ "cenas": [
+  {
+   "bg": "room",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! A criança aumenta muito o volume, ou demora a responder? Atenção à audição."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "AUDIÇÃO",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Atenção aos sinais"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "ear",
+     "x": 935,
+     "y": 300,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "cam": "bebe",
+   "fala": [
+    "O teste da orelhinha é feito logo depois do nascimento, de preferência no primeiro mês."
+   ],
+   "atores": [
+    {
+     "tipo": "bebe",
+     "acao": "feliz",
+     "pos": [
+      0,
+      0,
+      0.1
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "DESDE CEDO",
+     "t": 0.1,
+     "y": 310,
+     "size": 76,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Teste da orelhinha"
+     ],
+     "t": "teste",
+     "y": 430,
+     "estilo": "rosa",
+     "icone": "ear",
+     "size": 54
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "de preferência no 1º mês"
+     ],
+     "t": "preferência",
+     "y": 560,
+     "estilo": "branca",
+     "icone": "calendar",
+     "size": 44
+    }
+   ],
+   "handle": false,
+   "capY": 1575
+  },
+  {
+   "bg": "room",
+   "cam": "escolar",
+   "fala": [
+    "Depois, observe se ela não atende quando é chamada,",
+    "pede para repetir as coisas, ou fala menos do que o esperado."
+   ],
+   "atores": [
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "acao": "parado",
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "opts": {
+      "hair": "curly",
+      "shirt": 9425023,
+      "shorts": 5941734,
+      "shoes": 15755130,
+      "hairColor": 2759184,
+      "skin": 12155477
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "OBSERVE",
+     "t": 0.15,
+     "y": 330,
+     "size": 80,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Não atende",
+      "ao chamar"
+     ],
+     "t": "atende",
+     "pos": [
+      215,
+      640
+     ],
+     "alvo": "kid.orelha_e",
+     "icone": "loudspeaker"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Pede para",
+      "repetir"
+     ],
+     "t": "repetir",
+     "pos": [
+      870,
+      640
+     ],
+     "alvo": "kid.orelha",
+     "icone": "red-question-mark"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Fala pouco",
+      "para a idade"
+     ],
+     "t": "fala",
+     "pos": [
+      220,
+      1280
+     ],
+     "alvo": "kid.boca",
+     "icone": "mouth"
+    }
+   ],
+   "handle": false,
+   "capY": 1545
+  },
+  {
+   "bg": "room",
+   "cam": "lista",
+   "fala": [
+    "Nada de cotonete dentro do ouvido.",
+    "Evite volume alto em fones e aparelhos.",
+    "E infecções de ouvido que se repetem também merecem avaliação."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "volume",
+       "open",
+       "open"
+      ],
+      [
+       "infecções",
+       "point",
+       "belly"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "cotonete",
+       "prohibited",
+       [
+        "Sem cotonete dentro",
+        "do ouvido"
+       ],
+       "no"
+      ],
+      [
+       "volume",
+       "headphone",
+       [
+        "Cuidado com o",
+        "volume alto"
+       ],
+       "att"
+      ],
+      [
+       "infecções",
+       "stethoscope",
+       [
+        "Infecções repetidas:",
+        "avaliar"
+       ],
+       "ok"
+      ]
+     ],
+     "y": 360,
+     "h": 190
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "cam": "doutora_perto",
+   "fala": [
+    "Dor forte, secreção no ouvido ou perda de audição de repente?",
+    "Procure atendimento."
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Dor forte, secreção ou",
+      "perda de audição?"
+     ],
+     "t": 0.2,
+     "y": 355,
+     "estilo": "branca",
+     "size": 44
+    },
+    {
+     "tipo": "grande",
+     "txt": "PROCURE",
+     "t": "procure",
+     "y": 1085,
+     "size": 122
+    },
+    {
+     "tipo": "grande",
+     "txt": "ATENDIMENTO",
+     "t": "procure+0.18",
+     "y": 1210,
+     "size": 104
+    }
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.25,
+       "open",
+       "open"
+      ],
+      [
+       "procure-0.15",
+       "point",
+       "belly"
+      ],
+      [
+       "fala2-0.1",
+       "point",
+       "stop"
+      ]
+     ],
+     "worry": 0.35,
+     "tilt": -0.04,
+     "nods": [
+      "procure"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

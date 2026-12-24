@@ -1,0 +1,402 @@
+{
+ "id": "0116",
+ "data": "2027-01-16",
+ "cenas": [
+  {
+   "bg": "room",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! Choro, grito e a criança jogada no chão: como lidar com a birra?"
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "BIRRA",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Como lidar?"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "face-with-steam-from-nose",
+     "x": 935,
+     "y": 300,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "cam": "crianca",
+   "fala": [
+    "A birra é comum entre um e quatro anos.",
+    "A criança ainda está aprendendo a lidar com a frustração, e fome e cansaço pioram tudo."
+   ],
+   "atores": [
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "acao": "bravo",
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "opts": {
+      "hair": "short",
+      "shirt": 15755130,
+      "shorts": 2961730,
+      "shoes": 5941734,
+      "hairColor": 12618314,
+      "skin": 15975586
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "É COMUM",
+     "t": 0.15,
+     "y": 330,
+     "size": 84,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Frustração"
+     ],
+     "t": "frustração",
+     "pos": [
+      850,
+      640
+     ],
+     "alvo": "kid.testa",
+     "icone": "face-with-steam-from-nose"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Fome"
+     ],
+     "t": "fome",
+     "pos": [
+      200,
+      620
+     ],
+     "icone": "bread"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Cansaço"
+     ],
+     "t": "cansaço",
+     "pos": [
+      210,
+      1250
+     ],
+     "icone": "yawning-face"
+    }
+   ],
+   "handle": false,
+   "capY": 1545
+  },
+  {
+   "bg": "room",
+   "cam": "lista",
+   "fala": [
+    "Mantenha a calma, e proteja a criança para ela não se machucar.",
+    "Abaixe-se na altura dela e diga o que ela está sentindo.",
+    "E não ceda só para o choro parar."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "abaixe",
+       "open",
+       "open"
+      ],
+      [
+       "ceda",
+       "point",
+       "belly"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "mantenha",
+       "smiling-face",
+       [
+        "Mantenha a calma"
+       ],
+       "ok"
+      ],
+      [
+       "proteja",
+       "shield",
+       [
+        "Proteja para não",
+        "se machucar"
+       ],
+       "ok"
+      ],
+      [
+       "abaixe",
+       "people-hugging",
+       [
+        "Fale na altura",
+        "da criança"
+       ],
+       "ok"
+      ],
+      [
+       "ceda",
+       "raised-hand",
+       [
+        "Não ceda só para",
+        "o choro parar"
+       ],
+       "no"
+      ]
+     ],
+     "y": 330
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "cam": "familia",
+   "fala": [
+    "Quando passar, acolha com carinho e converse.",
+    "Gritar ou bater não ajuda, e pode machucar."
+   ],
+   "atores": [
+    {
+     "tipo": "mae",
+     "pos": [
+      -0.27,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0.45,
+      0
+     ],
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "open",
+       "open"
+      ],
+      [
+       "gritar-0.1",
+       "stop",
+       "belly"
+      ]
+     ],
+     "sentado": true,
+     "lookDown": 0.28
+    },
+    {
+     "tipo": "banco",
+     "pos": [
+      -0.3,
+      0,
+      -0.05
+     ]
+    },
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "acao": "calmo",
+     "pos": [
+      0.2,
+      0,
+      0.2
+     ],
+     "rot": [
+      0,
+      -0.4,
+      0
+     ],
+     "opts": {
+      "hair": "short",
+      "shirt": 15755130,
+      "shorts": 2961730,
+      "shoes": 5941734,
+      "hairColor": 12618314,
+      "skin": 15975586
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Acolha e converse"
+     ],
+     "t": "acolha",
+     "y": 420,
+     "estilo": "rosa",
+     "icone": "red-heart",
+     "size": 56
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Nunca bata nem grite"
+     ],
+     "t": "gritar",
+     "y": 570,
+     "estilo": "navy",
+     "icone": "prohibited",
+     "size": 50
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "cam": "doutora_perto",
+   "fala": [
+    "As birras são muito frequentes, violentas, ou continuam depois dos cinco anos?",
+    "Converse com o pediatra."
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Muito frequentes, violentas",
+      "ou após os 5 anos?"
+     ],
+     "t": 0.2,
+     "y": 355,
+     "estilo": "branca",
+     "size": 44
+    },
+    {
+     "tipo": "grande",
+     "txt": "CONVERSE COM",
+     "t": "converse",
+     "y": 1085,
+     "size": 122
+    },
+    {
+     "tipo": "grande",
+     "txt": "O PEDIATRA",
+     "t": "converse+0.18",
+     "y": 1210,
+     "size": 104
+    }
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.25,
+       "open",
+       "open"
+      ],
+      [
+       "converse-0.15",
+       "point",
+       "belly"
+      ],
+      [
+       "fala2-0.1",
+       "point",
+       "stop"
+      ]
+     ],
+     "worry": 0.35,
+     "tilt": -0.04,
+     "nods": [
+      "converse"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

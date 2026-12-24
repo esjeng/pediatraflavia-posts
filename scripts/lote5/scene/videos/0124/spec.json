@@ -1,0 +1,288 @@
+{
+ "id": "0124",
+ "data": "2027-01-24",
+ "cenas": [
+  {
+   "bg": "school",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! A mochila do seu filho está pesada demais? Vamos conferir."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "MOCHILA",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Qual o peso ideal?"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "backpack",
+     "x": 935,
+     "y": 300,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "school",
+   "cam": "escolar",
+   "fala": [
+    "A mochila não deve passar de dez por cento do peso da criança.",
+    "Se ela pesa vinte e cinco quilos, são no máximo dois quilos e meio."
+   ],
+   "atores": [
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "acao": "parado",
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "rot": [
+      0,
+      -0.75,
+      0
+     ],
+     "opts": {
+      "hair": "short",
+      "shirt": 15755130,
+      "shorts": 2961730,
+      "shoes": 5941734,
+      "hairColor": 12618314,
+      "skin": 15975586,
+      "school": true,
+      "acc": [
+       "backpack"
+      ]
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "No máximo 10%",
+      "do peso da criança"
+     ],
+     "t": "passar",
+     "y": 420,
+     "estilo": "rosa",
+     "icone": "balance-scale",
+     "size": 54
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "25 kg = até 2,5 kg"
+     ],
+     "t": "máximo",
+     "y": 600,
+     "estilo": "navy",
+     "icone": "backpack",
+     "size": 54
+    }
+   ],
+   "handle": false
+  },
+  {
+   "bg": "school",
+   "cam": "lista",
+   "fala": [
+    "Use sempre as duas alças, bem ajustadas.",
+    "A mochila fica junto das costas, um pouco acima da cintura.",
+    "O que pesa mais vai encostado nas costas.",
+    "E leve só o necessário do dia."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "pesa",
+       "open",
+       "open"
+      ],
+      [
+       "necessário",
+       "point",
+       "belly"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "alças",
+       "backpack",
+       [
+        "Duas alças,",
+        "ajustadas"
+       ],
+       "ok"
+      ],
+      [
+       "cintura",
+       "check-mark-button",
+       [
+        "Junto das costas,",
+        "acima da cintura"
+       ],
+       "ok"
+      ],
+      [
+       "pesa",
+       "books",
+       [
+        "Mais pesado junto",
+        "das costas"
+       ],
+       "ok"
+      ],
+      [
+       "necessário",
+       "memo",
+       [
+        "Só o necessário",
+        "do dia"
+       ],
+       "ok"
+      ]
+     ],
+     "y": 330
+    }
+   ]
+  },
+  {
+   "bg": "school",
+   "cam": "doutora_perto",
+   "fala": [
+    "Dor nas costas que não passa, ou que atrapalha a rotina?",
+    "Converse com o pediatra."
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Dor que não passa ou",
+      "atrapalha a rotina?"
+     ],
+     "t": 0.2,
+     "y": 355,
+     "estilo": "branca",
+     "size": 44
+    },
+    {
+     "tipo": "grande",
+     "txt": "CONVERSE COM",
+     "t": "converse",
+     "y": 1085,
+     "size": 122
+    },
+    {
+     "tipo": "grande",
+     "txt": "O PEDIATRA",
+     "t": "converse+0.18",
+     "y": 1210,
+     "size": 104
+    }
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.25,
+       "open",
+       "open"
+      ],
+      [
+       "converse-0.15",
+       "point",
+       "belly"
+      ],
+      [
+       "fala2-0.1",
+       "point",
+       "stop"
+      ]
+     ],
+     "worry": 0.35,
+     "tilt": -0.04,
+     "nods": [
+      "converse"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

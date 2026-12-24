@@ -1,0 +1,432 @@
+{
+ "id": "0103",
+ "data": "2027-01-03",
+ "cenas": [
+  {
+   "bg": "beach",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! Dia de sol forte pede atenção: você sabe reconhecer uma insolação?"
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "INSOLAÇÃO",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Saiba reconhecer"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "hot-face",
+     "x": 935,
+     "y": 250,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cam": "crianca",
+   "fala": [
+    "Atenção aos sinais: a pele fica bem quente e vermelha, com dor de cabeça,",
+    "tontura, ânsia de vômito e um cansaço fora do normal."
+   ],
+   "atores": [
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "opts": {
+      "hair": "pig",
+      "shirt": 16765286,
+      "shorts": 5941734
+     },
+     "acao": "calor",
+     "pos": [
+      0,
+      0,
+      0.1
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "SINAIS",
+     "t": 0.15,
+     "y": 330,
+     "size": 84,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Pele quente",
+      "e vermelha"
+     ],
+     "t": "pele",
+     "pos": [
+      200,
+      640
+     ],
+     "alvo": "kid.bochecha_e",
+     "icone": "hot-face"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Dor de",
+      "cabeça"
+     ],
+     "t": "dor",
+     "pos": [
+      880,
+      610
+     ],
+     "alvo": "kid.testa",
+     "icone": "face-with-head-bandage"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Tontura"
+     ],
+     "t": "tontura",
+     "pos": [
+      880,
+      990
+     ],
+     "alvo": "kid.olho",
+     "icone": "sparkles"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Ânsia de",
+      "vômito"
+     ],
+     "t": "ânsia",
+     "pos": [
+      190,
+      1190
+     ],
+     "alvo": "kid.barriga",
+     "icone": "nauseated-face"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Cansaço fora",
+      "do normal"
+     ],
+     "t": "cansaço",
+     "pos": [
+      830,
+      1330
+     ],
+     "icone": "yawning-face"
+    },
+    {
+     "tipo": "flutua",
+     "nome": "sweat-droplets",
+     "alvo": "kid.testa",
+     "t": 0.6,
+     "n": 3,
+     "raio": 170,
+     "cai": true,
+     "alt": 190,
+     "size": 58
+    }
+   ],
+   "handle": false,
+   "capY": 1545
+  },
+  {
+   "bg": "beach",
+   "cam": "lista",
+   "fala": [
+    "Leve a criança para a sombra e tire o excesso de roupa.",
+    "Refresque com água fresca e ofereça o peito ou água, conforme a idade."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "refresque",
+       "open",
+       "open"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "leve",
+       "umbrella-on-ground",
+       [
+        "Leve para a sombra"
+       ],
+       "ok"
+      ],
+      [
+       "tire",
+       "t-shirt",
+       [
+        "Tire o excesso",
+        "de roupa"
+       ],
+       "ok"
+      ],
+      [
+       "refresque",
+       "shower",
+       [
+        "Refresque com",
+        "água fresca"
+       ],
+       "ok"
+      ],
+      [
+       "ofereça",
+       "glass-of-milk",
+       [
+        "Ofereça líquidos",
+        "conforme a idade"
+       ],
+       "ok"
+      ]
+     ],
+     "y": 330
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cam": "doutora_perto",
+   "fala": [
+    "Confusão, desmaio ou convulsão são emergência!",
+    "Procure atendimento: ligue para o SAMU, no 192."
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Confusão, desmaio ou convulsão"
+     ],
+     "t": 0.2,
+     "y": 355,
+     "estilo": "branca",
+     "size": 44
+    },
+    {
+     "tipo": "grande",
+     "txt": "PROCURE",
+     "t": "procure",
+     "y": 1085,
+     "size": 122
+    },
+    {
+     "tipo": "grande",
+     "txt": "ATENDIMENTO",
+     "t": "procure+0.18",
+     "y": 1210,
+     "size": 104
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "SAMU 192"
+     ],
+     "t": "192",
+     "y": 1345,
+     "estilo": "navy",
+     "icone": "ambulance",
+     "size": 58
+    }
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.25,
+       "open",
+       "open"
+      ],
+      [
+       "procure-0.15",
+       "point",
+       "belly"
+      ],
+      [
+       "fala2-0.1",
+       "point",
+       "stop"
+      ]
+     ],
+     "worry": 0.35,
+     "tilt": -0.04,
+     "nods": [
+      "procure"
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cam": "doutora",
+   "fala": [
+    "E para prevenir: evite o sol das dez da manhã às quatro da tarde, com roupas leves, chapéu e muita hidratação."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "point",
+       "belly"
+      ],
+      [
+       "roupas",
+       "open",
+       "open"
+      ]
+     ],
+     "nods": [
+      "hidratação"
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "PREVINA",
+     "t": 0.1,
+     "y": 345,
+     "size": 90,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Evite o sol",
+      "das 10h às 16h"
+     ],
+     "t": "evite",
+     "y": 505,
+     "estilo": "rosa",
+     "icone": "sun"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Roupas leves"
+     ],
+     "t": "roupas",
+     "pos": [
+      215,
+      700
+     ],
+     "icone": "t-shirt"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Chapéu"
+     ],
+     "t": "chapéu",
+     "pos": [
+      880,
+      700
+     ],
+     "icone": "womans-hat"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Hidratação"
+     ],
+     "t": "hidratação",
+     "pos": [
+      850,
+      860
+     ],
+     "icone": "droplet"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

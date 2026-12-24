@@ -1,0 +1,282 @@
+{
+ "id": "0113",
+ "data": "2027-01-13",
+ "cenas": [
+  {
+   "bg": "sala",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! Nas férias, com a criança mais em casa, atenção às janelas e sacadas!"
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "QUEDAS",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Janelas e sacadas"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "window",
+     "x": 935,
+     "y": 300,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "sala",
+   "cam": "escolar",
+   "fala": [
+    "Instale redes de proteção ou grades em todas as janelas e sacadas."
+   ],
+   "atores": [
+    {
+     "tipo": "janela",
+     "pos": [
+      0.1,
+      0.78,
+      -0.55
+     ],
+     "escala": 1.05
+    },
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "opts": {
+      "hair": "pig",
+      "shirt": 16098759,
+      "shorts": 2961730,
+      "shoes": 16777215,
+      "skin": 13208166,
+      "hairColor": 1708044,
+      "ribbon": 9362662
+     },
+     "acao": "parado",
+     "pos": [
+      -0.24,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0.35,
+      0
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Rede de proteção",
+      "ou grade"
+     ],
+     "t": "redes",
+     "y": 400,
+     "estilo": "rosa",
+     "icone": "shield"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Em TODAS as janelas"
+     ],
+     "t": "todas",
+     "y": 560,
+     "estilo": "branca",
+     "icone": "window",
+     "size": 46
+    }
+   ],
+   "handle": false
+  },
+  {
+   "bg": "sala",
+   "cam": "lista",
+   "fala": [
+    "Tire camas, cadeiras e sofás de perto das janelas.",
+    "Use travas, para a janela abrir só um pouco.",
+    "E atenção: tela contra mosquito não segura a criança!"
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "travas",
+       "open",
+       "open"
+      ],
+      [
+       "tela",
+       "point",
+       "belly"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "camas",
+       "chair",
+       [
+        "Móveis longe",
+        "das janelas"
+       ],
+       "ok"
+      ],
+      [
+       "travas",
+       "locked",
+       [
+        "Travas nas janelas"
+       ],
+       "ok"
+      ],
+      [
+       "tela",
+       "mosquito",
+       [
+        "Tela de mosquito",
+        "NÃO protege"
+       ],
+       "no"
+      ]
+     ],
+     "y": 360,
+     "h": 190
+    }
+   ]
+  },
+  {
+   "bg": "sala",
+   "cam": "doutora_perto",
+   "fala": [
+    "Caiu e bateu a cabeça? Vômito, sonolência ou comportamento estranho",
+    "pedem atendimento na hora."
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Bateu a cabeça?",
+      "Vômito, sono ou comportamento estranho?"
+     ],
+     "t": 0.2,
+     "y": 355,
+     "estilo": "branca",
+     "size": 44
+    },
+    {
+     "tipo": "grande",
+     "txt": "PROCURE",
+     "t": "atendimento",
+     "y": 1085,
+     "size": 122
+    },
+    {
+     "tipo": "grande",
+     "txt": "ATENDIMENTO",
+     "t": "atendimento+0.2",
+     "y": 1210,
+     "size": 104
+    }
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.25,
+       "open",
+       "open"
+      ],
+      [
+       "atendimento-0.15",
+       "point",
+       "belly"
+      ],
+      [
+       "fala2-0.1",
+       "point",
+       "stop"
+      ]
+     ],
+     "worry": 0.35,
+     "tilt": -0.04,
+     "nods": [
+      "atendimento"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "id": "0129",
+ "data": "2027-01-29",
+ "cenas": [
+  {
+   "bg": "room",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! O bebê chegou: e o coto do umbigo, como cuidar?"
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "UMBIGO",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Como cuidar do coto"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "baby",
+     "x": 935,
+     "y": 300,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "cam": "colo_pe",
+   "fala": [
+    "Ele cai sozinho, em geral entre uma e três semanas.",
+    "Então, nada de puxar."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.01,
+       "cradle",
+       "cradleLow"
+      ]
+     ],
+     "lookDown": 0.2
+    },
+    {
+     "tipo": "bebe_colo",
+     "pos": [
+      0.0,
+      1.1,
+      0.3
+     ],
+     "rot": [
+      0.25,
+      0,
+      -0.16
+     ],
+     "escala": 0.92
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Cai sozinho:",
+      "1 a 3 semanas"
+     ],
+     "t": "cai",
+     "y": 380,
+     "estilo": "rosa",
+     "icone": "calendar",
+     "size": 54,
+     "ate": "puxar"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Não puxe!"
+     ],
+     "t": "puxar",
+     "y": 380,
+     "estilo": "navy",
+     "icone": "raised-hand",
+     "size": 62
+    }
+   ],
+   "handle": false,
+   "capY": 1545
+  },
+  {
+   "bg": "room",
+   "cam": "lista",
+   "fala": [
+    "Mantenha o coto limpo e seco.",
+    "Dobre a fralda abaixo do coto, para ventilar.",
+    "Nada de faixas, moedas ou pós.",
+    "Antisséptico, só com a orientação do pediatra."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "faixas",
+       "open",
+       "open"
+      ],
+      [
+       "antisséptico",
+       "point",
+       "belly"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "seco",
+       "sparkles",
+       [
+        "Limpo e seco"
+       ],
+       "ok"
+      ],
+      [
+       "fralda",
+       "baby",
+       [
+        "Fralda dobrada",
+        "abaixo do coto"
+       ],
+       "ok"
+      ],
+      [
+       "faixas",
+       "prohibited",
+       [
+        "Sem faixas,",
+        "moedas ou pós"
+       ],
+       "no"
+      ],
+      [
+       "antisséptico",
+       "stethoscope",
+       [
+        "Antisséptico só com",
+        "orientação"
+       ],
+       "att"
+      ]
+     ],
+     "y": 330
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "cam": "doutora_perto",
+   "fala": [
+    "Vermelhidão na pele em volta, cheiro forte, pus ou febre?",
+    "Procure atendimento na hora."
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Vermelhidão, cheiro forte,",
+      "pus ou febre?"
+     ],
+     "t": 0.2,
+     "y": 355,
+     "estilo": "branca",
+     "size": 44
+    },
+    {
+     "tipo": "grande",
+     "txt": "PROCURE",
+     "t": "procure",
+     "y": 1085,
+     "size": 122
+    },
+    {
+     "tipo": "grande",
+     "txt": "ATENDIMENTO",
+     "t": "procure+0.18",
+     "y": 1210,
+     "size": 104
+    }
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.25,
+       "open",
+       "open"
+      ],
+      [
+       "procure-0.15",
+       "point",
+       "belly"
+      ],
+      [
+       "fala2-0.1",
+       "point",
+       "stop"
+      ]
+     ],
+     "worry": 0.35,
+     "tilt": -0.04,
+     "nods": [
+      "procure"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

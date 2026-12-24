@@ -1,0 +1,377 @@
+{
+ "id": "0111",
+ "data": "2027-01-11",
+ "cenas": [
+  {
+   "bg": "night",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! Picada de escorpião em criança é emergência. Saiba o que fazer!"
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "ESCORPIÃO",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "É emergência!"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "scorpion",
+     "x": 935,
+     "y": 250,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "night",
+   "cam": "chao",
+   "fala": [
+    "Procure atendimento imediatamente, mesmo que pareça leve.",
+    "As crianças correm mais risco. Ligue para o SAMU, no 192."
+   ],
+   "atores": [
+    {
+     "tipo": "escorpiao",
+     "pos": [
+      0.0,
+      0,
+      0.1
+     ],
+     "rot": [
+      0,
+      0.7,
+      0
+     ],
+     "escala": 1.35,
+     "balanca": 0.002
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Vá ao serviço de saúde",
+      "IMEDIATAMENTE"
+     ],
+     "t": "procure",
+     "y": 420,
+     "estilo": "vermelha",
+     "icone": "hospital"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Crianças correm mais risco"
+     ],
+     "t": "risco",
+     "y": 590,
+     "estilo": "branca",
+     "icone": "warning",
+     "size": 46
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "SAMU 192"
+     ],
+     "t": "ligue",
+     "y": 1260,
+     "estilo": "navy",
+     "icone": "ambulance",
+     "size": 64
+    }
+   ]
+  },
+  {
+   "bg": "night",
+   "cam": "lista",
+   "fala": [
+    "Lave o local com água e sabão.",
+    "Não faça torniquete, não corte, e não tente sugar o veneno.",
+    "E não passe pomadas nem receitas caseiras."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "torniquete",
+       "open",
+       "open"
+      ],
+      [
+       "pomadas",
+       "point",
+       "belly"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "lave",
+       "soap",
+       [
+        "Lavar com água",
+        "e sabão"
+       ],
+       "ok"
+      ],
+      [
+       "torniquete",
+       "prohibited",
+       [
+        "Sem torniquete"
+       ],
+       "no"
+      ],
+      [
+       "corte",
+       "scissors",
+       [
+        "Não cortar",
+        "nem sugar"
+       ],
+       "no"
+      ],
+      [
+       "pomadas",
+       "lotion-bottle",
+       [
+        "Sem pomadas",
+        "ou receitas caseiras"
+       ],
+       "no"
+      ]
+     ],
+     "y": 330
+    }
+   ]
+  },
+  {
+   "bg": "night",
+   "cam": "doutora_perto",
+   "fala": [
+    "A criança está suando muito, vomitando, agitada ou tremendo?",
+    "São sinais de gravidade. Não espere!"
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Suor, vômitos, agitação ou tremores?"
+     ],
+     "t": 0.2,
+     "y": 355,
+     "estilo": "branca",
+     "size": 44
+    },
+    {
+     "tipo": "grande",
+     "txt": "SINAIS DE",
+     "t": "gravidade",
+     "y": 1085,
+     "size": 122
+    },
+    {
+     "tipo": "grande",
+     "txt": "GRAVIDADE",
+     "t": "gravidade+0.2",
+     "y": 1210,
+     "size": 104
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Não espere!"
+     ],
+     "t": "espere",
+     "y": 1345,
+     "estilo": "navy",
+     "icone": "warning",
+     "size": 56
+    }
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.25,
+       "open",
+       "open"
+      ],
+      [
+       "gravidade-0.15",
+       "point",
+       "belly"
+      ],
+      [
+       "fala2-0.1",
+       "point",
+       "stop"
+      ]
+     ],
+     "worry": 0.35,
+     "tilt": -0.04,
+     "nods": [
+      "gravidade"
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "cam": "chao",
+   "fala": [
+    "Para prevenir: vede os ralos, deixe o berço longe da parede",
+    "e sacuda os calçados antes de calçar."
+   ],
+   "atores": [
+    {
+     "tipo": "tenis",
+     "pos": [
+      0.03,
+      0.05,
+      0.16
+     ],
+     "rot": [
+      0,
+      -0.7,
+      0
+     ],
+     "escala": 0.82,
+     "treme": 0.0
+    },
+    {
+     "tipo": "escorpiao",
+     "id": "esc2",
+     "pos": [
+      -0.13,
+      0,
+      0.36
+     ],
+     "rot": [
+      0,
+      2.4,
+      0
+     ],
+     "escala": 0.6,
+     "de": "sacuda"
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "PREVINA",
+     "t": 0.1,
+     "y": 340,
+     "size": 86,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Vede os ralos"
+     ],
+     "t": "vede",
+     "y": 465,
+     "estilo": "branca",
+     "icone": "shower",
+     "size": 50
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Berço longe da parede"
+     ],
+     "t": "berço",
+     "y": 595,
+     "estilo": "branca",
+     "icone": "bed",
+     "size": 46
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Sacuda os calçados"
+     ],
+     "t": "sacuda",
+     "y": 725,
+     "estilo": "rosa",
+     "icone": "running-shoe",
+     "size": 50
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

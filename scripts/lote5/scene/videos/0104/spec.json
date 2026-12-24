@@ -1,0 +1,316 @@
+{
+ "id": "0104",
+ "data": "2027-01-04",
+ "cenas": [
+  {
+   "bg": "park",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! Nunca deixe uma criança sozinha no carro. Nem por um minutinho!"
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "NO CARRO",
+     "t": 0,
+     "y": 395,
+     "size": 124,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Nunca sozinha!"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "automobile",
+     "x": 935,
+     "y": 250,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cam": "carro",
+   "fala": [
+    "Dentro do carro a temperatura sobe muito rápido, mesmo na sombra e com o vidro um pouco aberto.",
+    "E a criança pequena esquenta bem mais depressa que o adulto."
+   ],
+   "atores": [
+    {
+     "tipo": "carro"
+    },
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "pos": [
+      0.19,
+      0.04,
+      -0.02
+     ],
+     "escala": 0.74,
+     "semPernas": true,
+     "acao": "calor",
+     "opts": {
+      "hair": "pig",
+      "shirt": 16765286
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Esquenta muito rápido!"
+     ],
+     "t": "temperatura",
+     "y": 420,
+     "estilo": "vermelha",
+     "icone": "thermometer",
+     "size": 54
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Mesmo na sombra"
+     ],
+     "t": "sombra",
+     "y": 565,
+     "estilo": "branca",
+     "icone": "cloud",
+     "size": 46
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "e com o vidro aberto"
+     ],
+     "t": "vidro",
+     "y": 690,
+     "estilo": "branca",
+     "icone": "window",
+     "size": 46
+    },
+    {
+     "tipo": "termometro",
+     "t": "temperatura",
+     "dur": 4.5,
+     "x": 940,
+     "y": 1010
+    },
+    {
+     "tipo": "flutua",
+     "nome": "sweat-droplets",
+     "alvo": "kid.testa",
+     "t": "criança",
+     "n": 3,
+     "raio": 90,
+     "cai": true,
+     "alt": 110,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cam": "lista",
+   "fala": [
+    "Antes de sair, olhe sempre o banco de trás.",
+    "Deixe a bolsa ou o celular ao lado da cadeirinha.",
+    "Combine com a escola: se a criança faltar, que liguem para você.",
+    "E deixe as chaves longe das crianças."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "combine",
+       "open",
+       "open"
+      ],
+      [
+       "chaves",
+       "point",
+       "belly"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "antes",
+       "eyes",
+       [
+        "Olhe o banco de trás"
+       ],
+       "ok"
+      ],
+      [
+       "deixe",
+       "mobile-phone",
+       [
+        "Bolsa ou celular",
+        "junto da cadeirinha"
+       ],
+       "ok"
+      ],
+      [
+       "combine",
+       "school",
+       [
+        "Faltou na escola?",
+        "Que liguem para você"
+       ],
+       "ok"
+      ],
+      [
+       "chaves",
+       "key",
+       [
+        "Chaves longe",
+        "das crianças"
+       ],
+       "ok"
+      ]
+     ],
+     "y": 330
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cam": "doutora_perto",
+   "fala": [
+    "Viu uma criança sozinha em um carro? Procure ajuda na hora!",
+    "Ligue para a polícia ou para os bombeiros."
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Criança sozinha no carro?"
+     ],
+     "t": 0.2,
+     "y": 355,
+     "estilo": "branca",
+     "size": 44
+    },
+    {
+     "tipo": "grande",
+     "txt": "PEÇA AJUDA",
+     "t": "procure",
+     "y": 1085,
+     "size": 122
+    },
+    {
+     "tipo": "grande",
+     "txt": "NA HORA",
+     "t": "procure+0.2",
+     "y": 1210,
+     "size": 104
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Ligue 190 ou 193"
+     ],
+     "t": "ligue",
+     "y": 1345,
+     "estilo": "navy",
+     "icone": "police-car-light",
+     "size": 56
+    }
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.25,
+       "open",
+       "open"
+      ],
+      [
+       "procure-0.15",
+       "point",
+       "belly"
+      ],
+      [
+       "fala2-0.1",
+       "point",
+       "stop"
+      ]
+     ],
+     "worry": 0.35,
+     "tilt": -0.04,
+     "nods": [
+      "procure"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

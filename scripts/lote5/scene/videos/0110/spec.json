@@ -1,0 +1,311 @@
+{
+ "id": "0110",
+ "data": "2027-01-10",
+ "cenas": [
+  {
+   "bg": "bathroom",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! Praia, piscina e calor: é época de micose. Vamos prevenir?"
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "MICOSE",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Como prevenir"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "magnifying-glass-tilted-left",
+     "x": 935,
+     "y": 300,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cam": "crianca_inteira",
+   "fala": [
+    "Os fungos adoram lugar quente e úmido: entre os dedos, nas virilhas e nas dobrinhas."
+   ],
+   "atores": [
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "opts": {
+      "hair": "curly",
+      "shirt": 9425023,
+      "shorts": 5941734,
+      "shoes": 15755130,
+      "hairColor": 2759184,
+      "skin": 12155477
+     },
+     "acao": "parado",
+     "pos": [
+      0,
+      0,
+      0.1
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "ONDE OLHAR",
+     "t": 0.1,
+     "y": 330,
+     "size": 84,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Entre os",
+      "dedos"
+     ],
+     "t": "dedos",
+     "pos": [
+      220,
+      1270
+     ],
+     "alvo": "kid.pe",
+     "icone": "footprints"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Virilhas"
+     ],
+     "t": "virilhas",
+     "pos": [
+      870,
+      1100
+     ],
+     "alvo": "kid.barriga",
+     "icone": "magnifying-glass-tilted-left"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Dobrinhas"
+     ],
+     "t": "dobrinhas",
+     "pos": [
+      210,
+      800
+     ],
+     "alvo": "kid.braco",
+     "icone": "sweat-droplets"
+    }
+   ],
+   "handle": false,
+   "capY": 1545
+  },
+  {
+   "bg": "bathroom",
+   "cam": "lista",
+   "fala": [
+    "Seque bem o corpo depois do banho e da piscina.",
+    "Troque logo a roupa molhada.",
+    "Não compartilhe toalhas nem calçados.",
+    "E use chinelo em banheiros e vestiários."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "compartilhe",
+       "open",
+       "open"
+      ],
+      [
+       "chinelo",
+       "point",
+       "belly"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "seque",
+       "bathtub",
+       [
+        "Secar bem",
+        "o corpo"
+       ],
+       "ok"
+      ],
+      [
+       "troque",
+       "t-shirt",
+       [
+        "Trocar a roupa",
+        "molhada"
+       ],
+       "ok"
+      ],
+      [
+       "compartilhe",
+       "running-shoe",
+       [
+        "Não dividir toalha",
+        "nem calçado"
+       ],
+       "no"
+      ],
+      [
+       "chinelo",
+       "footprints",
+       [
+        "Chinelo no banheiro",
+        "coletivo"
+       ],
+       "ok"
+      ]
+     ],
+     "y": 330
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cam": "doutora_perto",
+   "fala": [
+    "Manchas que coçam, descamam ou aumentam? Mostre ao pediatra.",
+    "Nada de pomada por conta própria."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "open",
+       "open"
+      ],
+      [
+       "mostre",
+       "point",
+       "belly"
+      ],
+      [
+       "nada",
+       "belly",
+       "stop"
+      ]
+     ],
+     "worry": 0.25,
+     "nods": [
+      "pediatra"
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Coça, descama",
+      "ou aumenta?"
+     ],
+     "t": "coçam",
+     "y": 420,
+     "estilo": "contorno",
+     "icone": "eyes"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Mostre ao pediatra"
+     ],
+     "t": "mostre",
+     "y": 1150,
+     "estilo": "rosa",
+     "icone": "stethoscope",
+     "size": 54
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Sem pomada por conta própria"
+     ],
+     "t": "nada",
+     "y": 1300,
+     "estilo": "navy",
+     "icone": "prohibited",
+     "size": 46
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

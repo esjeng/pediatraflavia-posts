@@ -1,0 +1,304 @@
+{
+ "id": "0128",
+ "data": "2027-01-28",
+ "cenas": [
+  {
+   "bg": "room",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! Placas brancas na boca do bebê? Pode ser sapinho."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "SAPINHO",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Você conhece?"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "baby",
+     "x": 935,
+     "y": 300,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "cam": "bebe",
+   "fala": [
+    "Diferente do resto de leite, essas placas não saem com facilidade.",
+    "Aparecem na língua, na gengiva e por dentro das bochechas."
+   ],
+   "atores": [
+    {
+     "tipo": "bebe",
+     "acao": "alerta",
+     "pos": [
+      0,
+      0,
+      0.1
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "COMO É",
+     "t": 0.1,
+     "y": 310,
+     "size": 80,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Não sai com facilidade"
+     ],
+     "t": "saem",
+     "y": 440,
+     "estilo": "rosa",
+     "icone": "warning",
+     "size": 50
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Língua"
+     ],
+     "t": "língua",
+     "pos": [
+      870,
+      640
+     ],
+     "alvo": "bebe.boca",
+     "icone": "tongue"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Gengiva"
+     ],
+     "t": "gengiva",
+     "pos": [
+      200,
+      640
+     ],
+     "alvo": "bebe.boca",
+     "icone": "tooth"
+    },
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Bochechas"
+     ],
+     "t": "bochechas",
+     "pos": [
+      220,
+      1330
+     ],
+     "alvo": "bebe.bochecha_e",
+     "icone": "baby"
+    }
+   ],
+   "handle": false,
+   "capY": 1575
+  },
+  {
+   "bg": "room",
+   "cam": "lista",
+   "fala": [
+    "Não tente raspar, e não use receitas caseiras.",
+    "Mantenha as chupetas e mamadeiras bem limpas.",
+    "Se o bebê mama no peito, o mamilo da mãe também pode precisar de cuidado."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "chupetas",
+       "open",
+       "open"
+      ],
+      [
+       "peito",
+       "point",
+       "belly"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "raspar",
+       "prohibited",
+       [
+        "Não raspar"
+       ],
+       "no"
+      ],
+      [
+       "caseiras",
+       "cross-mark",
+       [
+        "Sem receitas",
+        "caseiras"
+       ],
+       "no"
+      ],
+      [
+       "chupetas",
+       "baby-bottle",
+       [
+        "Higienizar chupetas",
+        "e mamadeiras"
+       ],
+       "ok"
+      ],
+      [
+       "mamilo",
+       "red-heart",
+       [
+        "Cuidar também",
+        "da mãe"
+       ],
+       "ok"
+      ]
+     ],
+     "y": 330
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "cam": "doutora_perto",
+   "fala": [
+    "Bebê recusando o peito ou a mamadeira, chorando para mamar, ou com febre?",
+    "Procure atendimento."
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Recusa mamar, chora",
+      "ou tem febre?"
+     ],
+     "t": 0.2,
+     "y": 355,
+     "estilo": "branca",
+     "size": 44
+    },
+    {
+     "tipo": "grande",
+     "txt": "PROCURE",
+     "t": "procure",
+     "y": 1085,
+     "size": 122
+    },
+    {
+     "tipo": "grande",
+     "txt": "ATENDIMENTO",
+     "t": "procure+0.18",
+     "y": 1210,
+     "size": 104
+    }
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.25,
+       "open",
+       "open"
+      ],
+      [
+       "procure-0.15",
+       "point",
+       "belly"
+      ],
+      [
+       "fala2-0.1",
+       "point",
+       "stop"
+      ]
+     ],
+     "worry": 0.35,
+     "tilt": -0.04,
+     "nods": [
+      "procure"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

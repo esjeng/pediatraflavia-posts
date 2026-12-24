@@ -1,0 +1,282 @@
+{
+ "id": "0127",
+ "data": "2027-01-27",
+ "cenas": [
+  {
+   "bg": "kitchen",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! Café da manhã antes da escola: o que colocar no prato?"
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "CAFÉ DA MANHÃ",
+     "t": 0,
+     "y": 395,
+     "size": 100,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "antes da escola"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "bread",
+     "x": 935,
+     "y": 250,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cam": "escolar",
+   "fala": [
+    "Combine uma fruta, um cereal, como pão, cuscuz ou tapioca,",
+    "e uma proteína, como leite, iogurte natural, ou um ovo."
+   ],
+   "atores": [
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "acao": "feliz",
+     "pos": [
+      0,
+      0,
+      -0.14
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "opts": {
+      "hair": "short",
+      "shirt": 15755130,
+      "shorts": 2961730,
+      "shoes": 5941734,
+      "hairColor": 12618314,
+      "skin": 15975586
+     }
+    },
+    {
+     "tipo": "mesa",
+     "pos": [
+      0,
+      0,
+      0.14
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Fruta"
+     ],
+     "t": "fruta",
+     "y": 390,
+     "estilo": "rosa",
+     "icone": "red-apple",
+     "size": 54
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Pão, cuscuz ou tapioca"
+     ],
+     "t": "cereal",
+     "y": 520,
+     "estilo": "branca",
+     "icone": "bread",
+     "size": 46
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Leite, iogurte ou ovo"
+     ],
+     "t": "proteína",
+     "y": 650,
+     "estilo": "branca",
+     "icone": "glass-of-milk",
+     "size": 46
+    }
+   ],
+   "handle": false
+  },
+  {
+   "bg": "kitchen",
+   "cam": "lista",
+   "fala": [
+    "No dia a dia, evite refrigerante, suco de caixinha e biscoito recheado.",
+    "E antes dos dois anos, nada de açúcar."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "antes",
+       "open",
+       "open"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "refrigerante",
+       "cup-with-straw",
+       [
+        "Refrigerante"
+       ],
+       "no"
+      ],
+      [
+       "caixinha",
+       "glass-of-milk",
+       [
+        "Suco de caixinha"
+       ],
+       "no"
+      ],
+      [
+       "recheado",
+       "prohibited",
+       [
+        "Biscoito recheado"
+       ],
+       "no"
+      ],
+      [
+       "açúcar",
+       "warning",
+       [
+        "Antes dos 2 anos:",
+        "nada de açúcar"
+       ],
+       "att"
+      ]
+     ],
+     "y": 330
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cam": "doutora_perto",
+   "fala": [
+    "Sem fome logo cedo? Comece com um pouco, e capriche no lanche da escola."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.15,
+       "open",
+       "open"
+      ],
+      [
+       "capriche",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "escola"
+     ],
+     "raise": 0.3
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Sem fome cedo?"
+     ],
+     "t": "fome",
+     "y": 420,
+     "estilo": "contorno",
+     "icone": "thinking-face",
+     "size": 54
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Leve um bom lanche"
+     ],
+     "t": "capriche",
+     "y": 1270,
+     "estilo": "rosa",
+     "icone": "red-apple",
+     "size": 54
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

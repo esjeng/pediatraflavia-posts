@@ -1,0 +1,283 @@
+{
+ "id": "0125",
+ "data": "2027-01-25",
+ "cenas": [
+  {
+   "bg": "school",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! Muita coceira na cabeça depois da volta às aulas? Pode ser piolho."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "PIOLHO",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Sem pânico!"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "magnifying-glass-tilted-left",
+     "x": 935,
+     "y": 300,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "school",
+   "cam": "rosto",
+   "fala": [
+    "Piolho não é falta de higiene, e não pula nem voa.",
+    "Ele passa no contato entre as cabeças, e em objetos compartilhados."
+   ],
+   "atores": [
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "acao": "coca_cabeca",
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "opts": {
+      "hair": "pig",
+      "shirt": 16098759,
+      "shorts": 2961730,
+      "shoes": 16777215,
+      "skin": 13208166,
+      "hairColor": 1708044,
+      "ribbon": 9362662
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "MITOS",
+     "t": 0.15,
+     "y": 330,
+     "size": 84,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Não é falta de higiene"
+     ],
+     "t": "higiene",
+     "y": 470,
+     "estilo": "rosa",
+     "icone": "sparkles",
+     "size": 50
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Não pula e não voa"
+     ],
+     "t": "pula",
+     "y": 610,
+     "estilo": "branca",
+     "icone": "bug",
+     "size": 50
+    }
+   ],
+   "handle": false,
+   "capY": 1545
+  },
+  {
+   "bg": "school",
+   "cam": "lista",
+   "fala": [
+    "Examine a cabeça, principalmente atrás das orelhas e na nuca.",
+    "Passe o pente fino com frequência.",
+    "Não compartilhe pentes, bonés nem presilhas.",
+    "E avise a escola, sem vergonha."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "pente",
+       "open",
+       "open"
+      ],
+      [
+       "avise",
+       "point",
+       "belly"
+      ]
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "examine",
+       "magnifying-glass-tilted-left",
+       [
+        "Olhar atrás das",
+        "orelhas e na nuca"
+       ],
+       "ok"
+      ],
+      [
+       "pente",
+       "hair-pick",
+       [
+        "Usar pente fino"
+       ],
+       "ok"
+      ],
+      [
+       "compartilhe",
+       "billed-cap",
+       [
+        "Não dividir pente",
+        "nem boné"
+       ],
+       "no"
+      ],
+      [
+       "avise",
+       "school",
+       [
+        "Avisar a escola"
+       ],
+       "ok"
+      ]
+     ],
+     "y": 330
+    }
+   ]
+  },
+  {
+   "bg": "school",
+   "cam": "doutora_perto",
+   "fala": [
+    "Nada de querosene, inseticida ou receitas caseiras.",
+    "O tratamento é indicado pelo pediatra."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.15,
+       "stop",
+       "belly"
+      ],
+      [
+       "tratamento",
+       "open",
+       "open"
+      ]
+     ],
+     "worry": 0.3,
+     "nods": [
+      "pediatra"
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Nada de querosene",
+      "ou inseticida!"
+     ],
+     "t": "querosene",
+     "y": 420,
+     "estilo": "vermelha",
+     "icone": "prohibited",
+     "size": 52
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Tratamento: fale com o pediatra"
+     ],
+     "t": "tratamento",
+     "y": 1270,
+     "estilo": "navy",
+     "icone": "stethoscope",
+     "size": 44
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}

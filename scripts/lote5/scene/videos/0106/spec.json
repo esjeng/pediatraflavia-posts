@@ -1,0 +1,333 @@
+{
+ "id": "0106",
+ "data": "2027-01-06",
+ "cenas": [
+  {
+   "bg": "beach",
+   "cam": "doutora",
+   "fala": [
+    "Oi, mamãe e papai! Queimadura de água-viva na praia: você sabe o que fazer?"
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "rest",
+       "rest"
+      ],
+      [
+       0.05,
+       "wave",
+       "rest"
+      ],
+      [
+       1.3,
+       "open",
+       "open"
+      ],
+      [
+       "fala1+2.4",
+       "point",
+       "belly"
+      ]
+     ],
+     "nods": [
+      "fala1+1.2"
+     ],
+     "raise": 0.4
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "titulo",
+     "txt": "ÁGUA-VIVA",
+     "t": 0,
+     "y": 395,
+     "size": 118,
+     "cor": "#ffd166"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "O que fazer?"
+     ],
+     "t": 0.25,
+     "y": 515,
+     "estilo": "contorno",
+     "size": 50
+    },
+    {
+     "tipo": "icone",
+     "nome": "jellyfish",
+     "x": 935,
+     "y": 250,
+     "t": 0.1,
+     "size": 130,
+     "flutua": true
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cam": "mar",
+   "fala": [
+    "Primeiro, tire a criança do mar e mantenha a calma."
+   ],
+   "atores": [
+    {
+     "tipo": "agua_viva",
+     "pos": [
+      0.02,
+      0.9,
+      0.15
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "1. Saia do mar"
+     ],
+     "t": "tire",
+     "y": 390,
+     "estilo": "rosa",
+     "size": 62
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Calma!"
+     ],
+     "t": "calma",
+     "y": 530,
+     "estilo": "branca",
+     "icone": "red-heart",
+     "size": 52
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cam": "crianca",
+   "fala": [
+    "Use água do mar para lavar o local. Nunca água doce!"
+   ],
+   "atores": [
+    {
+     "tipo": "crianca",
+     "id": "kid",
+     "opts": {
+      "hair": "pig",
+      "shirt": 16765286,
+      "shorts": 5941734,
+      "marca": true
+     },
+     "acao": "dor",
+     "pos": [
+      0,
+      0,
+      0.1
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "rotulo",
+     "txt": [
+      "Onde",
+      "queimou"
+     ],
+     "t": "local",
+     "pos": [
+      860,
+      1335
+     ],
+     "alvo": "kid.braco",
+     "icone": "face-with-head-bandage"
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Água DO MAR"
+     ],
+     "t": "mar",
+     "y": 390,
+     "estilo": "verde",
+     "icone": "water-wave",
+     "size": 62
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Água doce, NÃO!"
+     ],
+     "t": "nunca",
+     "y": 540,
+     "estilo": "vermelha",
+     "icone": "cross-mark",
+     "size": 58
+    }
+   ],
+   "handle": false
+  },
+  {
+   "bg": "beach",
+   "cam": "lista",
+   "fala": [
+    "Se tiver vinagre, aplique no local por alguns minutos.",
+    "Não esfregue, e nada de urina, nem álcool, nem gelo direto na pele."
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.2,
+       "up",
+       "belly"
+      ],
+      [
+       "não",
+       "point",
+       "stop"
+      ]
+     ],
+     "worry": 0.2
+    }
+   ],
+   "overlay": [
+    {
+     "tipo": "lista",
+     "itens": [
+      [
+       "vinagre",
+       "droplet",
+       [
+        "Vinagre no local",
+        "por alguns minutos"
+       ],
+       "ok"
+      ],
+      [
+       "esfregue",
+       "raised-hand",
+       [
+        "Não esfregar"
+       ],
+       "no"
+      ],
+      [
+       "urina",
+       "prohibited",
+       [
+        "Nada de urina",
+        "nem álcool"
+       ],
+       "no"
+      ],
+      [
+       "gelo",
+       "hourglass-done",
+       [
+        "Sem gelo direto",
+        "na pele"
+       ],
+       "no"
+      ]
+     ],
+     "y": 330
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cam": "doutora_perto",
+   "fala": [
+    "Falta de ar, mal-estar, muita dor ou uma área grande atingida?",
+    "Procure atendimento ou ligue para os bombeiros."
+   ],
+   "overlay": [
+    {
+     "tipo": "placa",
+     "txt": [
+      "Falta de ar, mal-estar, muita dor",
+      "ou área grande atingida?"
+     ],
+     "t": 0.2,
+     "y": 355,
+     "estilo": "branca",
+     "size": 44
+    },
+    {
+     "tipo": "grande",
+     "txt": "PROCURE",
+     "t": "procure",
+     "y": 1085,
+     "size": 122
+    },
+    {
+     "tipo": "grande",
+     "txt": "ATENDIMENTO",
+     "t": "procure+0.18",
+     "y": 1210,
+     "size": 104
+    },
+    {
+     "tipo": "placa",
+     "txt": [
+      "Bombeiros 193"
+     ],
+     "t": "bombeiros",
+     "y": 1345,
+     "estilo": "navy",
+     "icone": "ambulance",
+     "size": 58
+    }
+   ],
+   "atores": [
+    {
+     "tipo": "flavia",
+     "gestos": [
+      [
+       0,
+       "belly",
+       "belly"
+      ],
+      [
+       0.25,
+       "open",
+       "open"
+      ],
+      [
+       "procure-0.15",
+       "point",
+       "belly"
+      ],
+      [
+       "fala2-0.1",
+       "point",
+       "stop"
+      ]
+     ],
+     "worry": 0.35,
+     "tilt": -0.04,
+     "nods": [
+      "procure"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "bg": "room"
+  }
+ ]
+}
