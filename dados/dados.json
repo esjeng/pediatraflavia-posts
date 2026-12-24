@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-23T06:05:48-03:00",
- "atualizado_em_texto": "23/12/26 06:05",
+ "atualizado_em": "2026-12-24T06:07:34-03:00",
+ "atualizado_em_texto": "24/12/26 06:07",
  "perfil": {
   "usuario": "pediatraflavia",
   "seguidores": 1332,
-  "publicacoes": 136
+  "publicacoes": 137
  },
  "resumo_30d": {
-  "alcance": 779,
-  "visualizacoes": 1698,
+  "alcance": 784,
+  "visualizacoes": 1666,
   "contas_engajadas": 50,
-  "alcance_seguidores": 519,
-  "alcance_nao_seguidores": 262,
+  "alcance_seguidores": 525,
+  "alcance_nao_seguidores": 261,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 3227,
-  "visualizacoes": 6847,
-  "contas_engajadas": 260,
-  "alcance_seguidores": 2089,
-  "alcance_nao_seguidores": 1140,
+  "alcance": 3265,
+  "visualizacoes": 6934,
+  "contas_engajadas": 264,
+  "alcance_seguidores": 2123,
+  "alcance_nao_seguidores": 1144,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 3270,
-  "visualizacoes": 7166,
-  "contas_engajadas": 260,
-  "alcance_seguidores": 2098,
-  "alcance_nao_seguidores": 1175,
+  "alcance": 3304,
+  "visualizacoes": 7174,
+  "contas_engajadas": 264,
+  "alcance_seguidores": 2129,
+  "alcance_nao_seguidores": 1178,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-27",
-   "alcance": 4,
-   "visualizacoes": 79,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 3,
-   "alcance_nao_seguidores": 1,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-28",
    "alcance": 0,
@@ -1644,6 +1635,15 @@
   },
   {
    "data": "2026-12-23",
+   "alcance": 38,
+   "visualizacoes": 87,
+   "contas_engajadas": 4,
+   "alcance_seguidores": 34,
+   "alcance_nao_seguidores": 4,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-24",
    "alcance": 0,
    "visualizacoes": 0,
    "contas_engajadas": 0,
@@ -1656,37 +1656,37 @@
   {
    "cidade": "Belo Horizonte",
    "estado": "Minas Gerais",
-   "seguidores": 441
+   "seguidores": 444
   },
   {
    "cidade": "Montes Claros",
    "estado": "Minas Gerais",
-   "seguidores": 91
+   "seguidores": 93
   },
   {
    "cidade": "Vespasiano",
    "estado": "Minas Gerais",
-   "seguidores": 79
+   "seguidores": 80
   },
   {
    "cidade": "Contagem",
    "estado": "Minas Gerais",
-   "seguidores": 51
+   "seguidores": 50
   },
   {
    "cidade": "Lagoa Santa",
    "estado": "Minas Gerais",
-   "seguidores": 44
-  },
-  {
-   "cidade": "Cordeiro",
-   "estado": "Rio de Janeiro",
-   "seguidores": 38
+   "seguidores": 43
   },
   {
    "cidade": "São Paulo",
    "estado": "São Paulo",
-   "seguidores": 35
+   "seguidores": 36
+  },
+  {
+   "cidade": "Cordeiro",
+   "estado": "Rio de Janeiro",
+   "seguidores": 36
   },
   {
    "cidade": "Nova Lima",
@@ -1696,12 +1696,12 @@
   {
    "cidade": "Pará",
    "estado": "Minas Gerais",
-   "seguidores": 19
+   "seguidores": 20
   },
   {
    "cidade": "Ribeirão das Neves",
    "estado": "Minas Gerais",
-   "seguidores": 19
+   "seguidores": 18
   },
   {
    "cidade": "Betim",
@@ -1731,7 +1731,7 @@
   {
    "cidade": "Sabará",
    "estado": "Minas Gerais",
-   "seguidores": 9
+   "seguidores": 10
   },
   {
    "cidade": "Botumirim",
@@ -1819,11 +1819,6 @@
    "seguidores": 3
   },
   {
-   "cidade": "Capitão Enéas",
-   "estado": "Minas Gerais",
-   "seguidores": 3
-  },
-  {
    "cidade": "São João del Rei",
    "estado": "Minas Gerais",
    "seguidores": 3
@@ -1874,8 +1869,13 @@
    "seguidores": 3
   },
   {
-   "cidade": "Cabo Frio",
-   "estado": "Rio de Janeiro",
+   "cidade": "São Caetano do Sul",
+   "estado": "São Paulo",
+   "seguidores": 2
+  },
+  {
+   "cidade": "Uberaba",
+   "estado": "Minas Gerais",
    "seguidores": 2
   }
  ],
@@ -1903,7 +1903,7 @@
   {
    "genero": "Feminino",
    "faixa_etaria": "45-54",
-   "seguidores": 224
+   "seguidores": 225
   },
   {
    "genero": "Feminino",
@@ -1995,7 +1995,7 @@
   },
   {
    "faixa_etaria": "45-54",
-   "seguidores": 320
+   "seguidores": 321
   },
   {
    "faixa_etaria": "55-64",
@@ -2009,7 +2009,7 @@
  "publico_genero": [
   {
    "genero": "Feminino",
-   "seguidores": 879
+   "seguidores": 880
   },
   {
    "genero": "Masculino",
@@ -2279,6 +2279,10 @@
   },
   {
    "data": "2026-12-23",
+   "seguidores": 1332
+  },
+  {
+   "data": "2026-12-24",
    "seguidores": 1332
   }
  ],
@@ -2669,6 +2673,10 @@
   },
   {
    "data": "2026-12-22",
+   "novos": 1
+  },
+  {
+   "data": "2026-12-23",
    "novos": 0
   }
  ],
@@ -2678,18 +2686,14 @@
    "seguidores_atual": 1332,
    "novos_seguidores": 12,
    "dias_com_novos": 30,
-   "data_inicio": "2026-11-23",
-   "seguidores_inicio": 1326,
-   "variacao": 6,
-   "variacao_pct": 0.45,
+   "data_inicio": "2026-11-24",
+   "seguidores_inicio": 1327,
+   "variacao": 5,
+   "variacao_pct": 0.38,
    "dias_com_total": 31,
    "periodo_completo": true,
-   "deixaram_de_seguir_estimado": 6,
+   "deixaram_de_seguir_estimado": 7,
    "serie": [
-    {
-     "data": "2026-11-23",
-     "seguidores": 1326
-    },
     {
      "data": "2026-11-24",
      "seguidores": 1327
@@ -2808,6 +2812,10 @@
     },
     {
      "data": "2026-12-23",
+     "seguidores": 1332
+    },
+    {
+     "data": "2026-12-24",
      "seguidores": 1332
     }
    ]
@@ -2815,15 +2823,15 @@
   "90d": {
    "horizonte_dias": 90,
    "seguidores_atual": 1332,
-   "novos_seguidores": 35,
+   "novos_seguidores": 36,
    "dias_com_novos": 90,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 7,
    "variacao_pct": 0.53,
-   "dias_com_total": 65,
+   "dias_com_total": 66,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 21,
+   "deixaram_de_seguir_estimado": 22,
    "serie": [
     {
      "data": "2026-10-16",
@@ -3083,6 +3091,10 @@
     },
     {
      "data": "2026-12-23",
+     "seguidores": 1332
+    },
+    {
+     "data": "2026-12-24",
      "seguidores": 1332
     }
    ]
@@ -3090,15 +3102,15 @@
   "180d": {
    "horizonte_dias": 180,
    "seguidores_atual": 1332,
-   "novos_seguidores": 37,
-   "dias_com_novos": 97,
+   "novos_seguidores": 38,
+   "dias_com_novos": 98,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 7,
    "variacao_pct": 0.53,
-   "dias_com_total": 65,
+   "dias_com_total": 66,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 21,
+   "deixaram_de_seguir_estimado": 22,
    "serie": [
     {
      "data": "2026-10-16",
@@ -3359,11 +3371,25 @@
     {
      "data": "2026-12-23",
      "seguidores": 1332
+    },
+    {
+     "data": "2026-12-24",
+     "seguidores": 1332
     }
    ]
   }
  },
  "stories": [
+  {
+   "id": "18362323438271707",
+   "data": "2026-12-23",
+   "data_hora": "23/12/26 18:09",
+   "alcance": 17,
+   "visualizacoes": 21,
+   "respostas": 0,
+   "interacoes": 0,
+   "data_hora_iso": "2026-12-23T18:09:54-03:00"
+  },
   {
    "id": "18140706178635863",
    "data": "2026-12-22",
@@ -3889,15 +3915,15 @@
  "por_formato": [
   {
    "formato": "Reels",
-   "posts": 40,
-   "alcance_medio": 57,
-   "taxa_engajamento": 28.3
+   "posts": 41,
+   "alcance_medio": 56,
+   "taxa_engajamento": 28.2
   },
   {
    "formato": "Carrossel",
    "posts": 46,
    "alcance_medio": 35,
-   "taxa_engajamento": 28.5
+   "taxa_engajamento": 28.4
   },
   {
    "formato": "Imagem",
@@ -4110,6 +4136,26 @@
  ],
  "posts": [
   {
+   "id": "17890108332511957",
+   "data": "2026-12-23",
+   "data_hora": "23/12/26 18:08",
+   "formato": "Reels",
+   "tipo_instagram": "REELS",
+   "titulo": "Vômito na criança: quando se preocupar? 🤢",
+   "link": "https://www.instagram.com/reel/DhTjtN3OIiN/",
+   "alcance": 13,
+   "visualizacoes": 16,
+   "curtidas": 2,
+   "comentarios": 0,
+   "salvamentos": 0,
+   "compartilhamentos": 0,
+   "interacoes": 2,
+   "taxa_engajamento": 15.4,
+   "reels_tempo_medio_assistido": 4263,
+   "reels_taxa_pulo": 0.846,
+   "legenda": "Vômito na criança: quando se preocupar? 🤢\n\nEm casa:\n✔️ ofereça soro em pequenos goles, de pouco em pouco\n✔️ espere um pouco antes de oferecer comida\n✔️ bebê: mantenha o peito\n\n🚨 Sinais de alerta, procure atendimento:\n✔️ vômito verde ou com sangue\n✔️ não para nem líquido\n✔️ pouco xixi e boca seca\n✔️ criança muito sonolenta ou com dor de barriga forte\n✔️ vômito depois de bater a cabeça\n\nRemédio para vômito, só com orientação médica.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #vomito #saudeinfantil #desidratacao #gastroenterite"
+  },
+  {
    "id": "18113490362304501",
    "data": "2026-12-22",
    "data_hora": "22/12/26 18:08",
@@ -4117,14 +4163,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "9, 18 e 24 meses: o que observar no desenvolvimento 👶",
    "link": "https://www.instagram.com/p/DhQ-8ZMAHRy/",
-   "alcance": 11,
-   "visualizacoes": 26,
-   "curtidas": 3,
-   "comentarios": 0,
+   "alcance": 18,
+   "visualizacoes": 46,
+   "curtidas": 4,
+   "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 3,
-   "taxa_engajamento": 27.3,
+   "interacoes": 5,
+   "taxa_engajamento": 27.8,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "9, 18 e 24 meses: o que observar no desenvolvimento 👶\n\nNessas idades o pediatra olha com atenção especial para o desenvolvimento. Alguns marcos:\n\n9 meses: senta sem apoio, engatinha ou se arrasta, fala \"mamã\", \"papá\".\n18 meses: anda sozinho, aponta para mostrar o que quer, fala algumas palavras.\n24 meses: corre, junta duas palavras (\"quer água\") e entende pedidos simples.\n\n⚠️ Em qualquer idade, converse com o pediatra se a criança perder algo que já fazia, tiver pouco contato visual ou não atender pelo nome.\n\nCada criança tem o seu ritmo: os marcos são um guia, não uma prova. 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #desenvolvimentoinfantil #marcosdodesenvolvimento #primeirainfancia #puericultura"
@@ -4137,16 +4183,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Produto de limpeza não é brinquedo! ⚠️ Dezembro Vermelho",
    "link": "https://www.instagram.com/reel/DhOaF8tIy8j/",
-   "alcance": 15,
-   "visualizacoes": 18,
+   "alcance": 17,
+   "visualizacoes": 20,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 13.3,
-   "reels_tempo_medio_assistido": 6061,
-   "reels_taxa_pulo": 0.714,
+   "taxa_engajamento": 11.8,
+   "reels_tempo_medio_assistido": 5526,
+   "reels_taxa_pulo": 0.75,
    "legenda": "Produto de limpeza não é brinquedo! ⚠️ Dezembro Vermelho\n\nOs vilões mais comuns:\n✔️ remédios esquecidos na bolsa ou na mesa\n✔️ produtos de limpeza e cápsulas de lava-roupa\n✔️ produto guardado em garrafa de refrigerante\n\nPrevina: guarde no alto e trancado, sempre na embalagem original.\n\n🚨 Aconteceu? Não provoque vômito nem dê leite. Ligue para o Disque-Intoxicação 0800 722 6001 e leve a embalagem ao atendimento.\n\n📌 Salve o número!\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #dezembrovermelho #intoxicacao #segurancainfantil #primeirossocorros"
   },
   {
@@ -4157,16 +4203,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Vai viajar nas férias? Olhe a caderneta de vacinação antes! 💉",
    "link": "https://www.instagram.com/reel/DhL1TXZzYIS/",
-   "alcance": 18,
-   "visualizacoes": 20,
-   "curtidas": 1,
+   "alcance": 19,
+   "visualizacoes": 21,
+   "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 1,
-   "taxa_engajamento": 5.6,
-   "reels_tempo_medio_assistido": 5233,
-   "reels_taxa_pulo": 0.813,
+   "interacoes": 2,
+   "taxa_engajamento": 10.5,
+   "reels_tempo_medio_assistido": 5059,
+   "reels_taxa_pulo": 0.824,
    "legenda": "Vai viajar nas férias? Olhe a caderneta de vacinação antes! 💉\n\nO sarampo voltou a circular nas Américas, e é uma das doenças mais contagiosas que existem.\n\nA vacina:\n✔️ tríplice viral aos 12 meses\n✔️ segunda dose aos 15 meses\n\nAntes de viajar, confira a caderneta da família toda. Bebê com menos de 1 ano e viagem marcada? Pergunte ao pediatra se há orientação especial.\n\nSinais de sarampo: febre alta, manchas vermelhas que começam no rosto, tosse, coriza e olhos vermelhos. Na suspeita, procure atendimento e avise antes de chegar.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #sarampo #vacinacao #caderneta #viagemcomcrianca #ferias"
   },
   {
@@ -4177,14 +4223,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Viagem de carro nas férias? A cadeirinha certa para cada idade 🚗",
    "link": "https://www.instagram.com/p/DhJQmJ6iKSY/",
-   "alcance": 18,
-   "visualizacoes": 48,
+   "alcance": 19,
+   "visualizacoes": 54,
    "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 16.7,
+   "taxa_engajamento": 15.8,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Viagem de carro nas férias? A cadeirinha certa para cada idade 🚗\n\n✔️ Até 1 ano (até 13 kg): bebê conforto, de costas para o movimento\n✔️ De 1 a 4 anos (até 18 kg): cadeirinha com cinto próprio\n✔️ De 4 a 7 anos e meio (até 1,45 m): assento de elevação com o cinto do carro\n\nSempre:\n⚠️ até 10 anos, no banco de trás\n⚠️ nunca no colo, nem em trajeto curto\n⚠️ cinto bem justo: passa um dedo, não a mão\n\nSiga também o manual da cadeirinha e o peso indicado nela.\n\n📌 Salve antes de pegar a estrada!\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #cadeirinha #viagemcomcrianca #seguranca #ferias #dezembrovermelho"
@@ -4197,16 +4243,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Pilha botão e ímãs: o perigo escondido nos presentes de Natal 🎁",
    "link": "https://www.instagram.com/reel/DhGrtPDy5mT/",
-   "alcance": 17,
-   "visualizacoes": 25,
+   "alcance": 19,
+   "visualizacoes": 29,
    "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 17.6,
-   "reels_tempo_medio_assistido": 5987,
-   "reels_taxa_pulo": 0.647,
+   "taxa_engajamento": 15.8,
+   "reels_tempo_medio_assistido": 6373,
+   "reels_taxa_pulo": 0.579,
    "legenda": "Pilha botão e ímãs: o perigo escondido nos presentes de Natal 🎁\n\nEstão em brinquedos com luz e som, controles, balanças, chaves de carro e brinquedos com ímãs pequenos.\n\n⚠️ Por que é grave? Uma pilha botão engolida pode queimar o esôfago em poucas horas. Dois ou mais ímãs engolidos podem se atrair dentro do intestino.\n\n🚨 Engoliu ou suspeita que engoliu? Vá ao pronto-socorro agora, mesmo sem sintomas, e não provoque vômito.\n\nPrevina:\n✔️ só brinquedos com a tampa da pilha presa com parafuso\n✔️ pilhas novas e usadas longe do alcance\n\n📌 Mande para quem vai dar presente para crianças neste Natal!\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #dezembrovermelho #pilhabotao #brinquedos #natal #segurancainfantil"
   },
   {
@@ -4257,16 +4303,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Piscina inflável também afoga! 🌊 Dezembro Vermelho é o mês de prevenção de acidentes na infância.",
    "link": "https://www.instagram.com/reel/Dg-8ukxxQuM/",
-   "alcance": 15,
-   "visualizacoes": 16,
+   "alcance": 16,
+   "visualizacoes": 18,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
-   "taxa_engajamento": 6.7,
-   "reels_tempo_medio_assistido": 6372,
-   "reels_taxa_pulo": 0.643,
+   "taxa_engajamento": 6.2,
+   "reels_tempo_medio_assistido": 6216,
+   "reels_taxa_pulo": 0.667,
    "legenda": "Piscina inflável também afoga! 🌊 Dezembro Vermelho é o mês de prevenção de acidentes na infância.\n\nSegundo a Sobrasa (Sociedade Brasileira de Salvamento Aquático), cerca de 4 crianças morrem afogadas por dia no Brasil, e o risco aumenta nas férias de verão.\n\n⚠️ Poucos centímetros de água bastam. E o afogamento é silencioso: a criança não grita nem se debate como nos filmes.\n\nRegras de ouro:\n✔️ adulto olhando o tempo todo, sem celular\n✔️ os pequenos a um braço de distância\n✔️ boia não é babá\n✔️ esvazie a piscina (e baldes e bacias) depois de usar\n\n📌 Salve e mande para quem vai cuidar das crianças nas férias.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #dezembrovermelho #afogamento #piscinainflavel #segurancainfantil #ferias"
   },
   {
@@ -4357,14 +4403,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Queimadura de sol na criança: o que fazer? ☀️ Dezembro Laranja é o mês de prevenção do câncer de pele.",
    "link": "https://www.instagram.com/p/Dga5pSmDPFX/",
-   "alcance": 21,
+   "alcance": 22,
    "visualizacoes": 48,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
-   "taxa_engajamento": 4.8,
+   "taxa_engajamento": 4.5,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Queimadura de sol na criança: o que fazer? ☀️ Dezembro Laranja é o mês de prevenção do câncer de pele.\n\nNa hora:\n✔️ saia do sol e vá para a sombra\n✔️ compressas frias e banho em água fresca\n✔️ ofereça bastante líquido\n\nNão faça: manteiga, pasta de dente ou receitas caseiras, e não estoure as bolhas.\n\n⚠️ Procure o pediatra se for um bebê com menos de 1 ano, se houver bolhas grandes ou em área extensa, ou febre, calafrios, vômitos ou criança muito abatida.\n\nPrevina: protetor a partir dos 6 meses, reaplicado a cada 2 horas, chapéu, roupa com proteção UV, sombra e nada de sol das 10h às 16h.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #dezembrolaranja #queimadurasolar #protetorsolar #verao #maternidade #dicasdepediatra"
@@ -4417,14 +4463,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Banho depois de comer dá congestão? 🛁 MITO!",
    "link": "https://www.instagram.com/p/DgTLS4IkRY-/",
-   "alcance": 28,
-   "visualizacoes": 67,
+   "alcance": 29,
+   "visualizacoes": 68,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 1,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 10.7,
+   "taxa_engajamento": 10.3,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Banho depois de comer dá congestão? 🛁 MITO!\n\nNão existe \"congestão\" causada por banho depois de comer. A criança pode tomar banho e entrar na piscina sem precisar esperar horas.\n\nMas atenção: depois de uma refeição pesada, nadar forte pode dar desconforto. Na dúvida, prefira brincadeiras mais calmas logo após comer.\n\nO que importa de verdade na água:\n✔️ um adulto olhando o tempo todo, sem celular\n✔️ colete adequado: boia não é babá\n✔️ protetor solar, chapéu e muita água\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #mitoouverdade #piscina #segurancanaagua #verao #maternidade #dicasdepediatra"
@@ -7251,7 +7297,7 @@
    "story_hora": "18h",
    "aprovacao_post": "Aprovado",
    "aprovacao_story": "Aprovado",
-   "situacao": "Agendado"
+   "situacao": "Publicado"
   },
   {
    "id": "2026-12-24-natal-seguro",
@@ -7372,9 +7418,9 @@
   }
  ],
  "resumo_programacao": {
-  "agendados": 10,
+  "agendados": 9,
   "aguardando_aprovacao": 0,
   "sem_conteudo": 0,
-  "publicados": 53
+  "publicados": 54
  }
 }
