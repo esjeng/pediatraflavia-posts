@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-24T06:07:34-03:00",
- "atualizado_em_texto": "24/12/26 06:07",
+ "atualizado_em": "2026-12-25T06:06:11-03:00",
+ "atualizado_em_texto": "25/12/26 06:06",
  "perfil": {
   "usuario": "pediatraflavia",
   "seguidores": 1332,
-  "publicacoes": 137
+  "publicacoes": 138
  },
  "resumo_30d": {
-  "alcance": 784,
-  "visualizacoes": 1666,
+  "alcance": 776,
+  "visualizacoes": 1663,
   "contas_engajadas": 50,
-  "alcance_seguidores": 525,
-  "alcance_nao_seguidores": 261,
+  "alcance_seguidores": 521,
+  "alcance_nao_seguidores": 257,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 3265,
-  "visualizacoes": 6934,
-  "contas_engajadas": 264,
-  "alcance_seguidores": 2123,
-  "alcance_nao_seguidores": 1144,
+  "alcance": 3286,
+  "visualizacoes": 6981,
+  "contas_engajadas": 265,
+  "alcance_seguidores": 2142,
+  "alcance_nao_seguidores": 1146,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 3304,
-  "visualizacoes": 7174,
-  "contas_engajadas": 264,
-  "alcance_seguidores": 2129,
-  "alcance_nao_seguidores": 1178,
+  "alcance": 3325,
+  "visualizacoes": 7221,
+  "contas_engajadas": 265,
+  "alcance_seguidores": 2148,
+  "alcance_nao_seguidores": 1180,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-28",
-   "alcance": 0,
-   "visualizacoes": 0,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 0,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-29",
    "alcance": 1,
@@ -1644,6 +1635,15 @@
   },
   {
    "data": "2026-12-24",
+   "alcance": 21,
+   "visualizacoes": 47,
+   "contas_engajadas": 1,
+   "alcance_seguidores": 19,
+   "alcance_nao_seguidores": 2,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-25",
    "alcance": 0,
    "visualizacoes": 0,
    "contas_engajadas": 0,
@@ -1859,22 +1859,22 @@
    "seguidores": 3
   },
   {
-   "cidade": "Curitiba",
-   "estado": "Paraná",
-   "seguidores": 3
-  },
-  {
    "cidade": "Taguatinga",
    "estado": "Federal District",
    "seguidores": 3
   },
   {
-   "cidade": "São Caetano do Sul",
-   "estado": "São Paulo",
-   "seguidores": 2
+   "cidade": "Curitiba",
+   "estado": "Paraná",
+   "seguidores": 3
   },
   {
    "cidade": "Uberaba",
+   "estado": "Minas Gerais",
+   "seguidores": 2
+  },
+  {
+   "cidade": "Coronel Fabriciano",
    "estado": "Minas Gerais",
    "seguidores": 2
   }
@@ -1923,12 +1923,12 @@
   {
    "genero": "Masculino",
    "faixa_etaria": "25-34",
-   "seguidores": 33
+   "seguidores": 32
   },
   {
    "genero": "Masculino",
    "faixa_etaria": "35-44",
-   "seguidores": 79
+   "seguidores": 80
   },
   {
    "genero": "Masculino",
@@ -1987,11 +1987,11 @@
   },
   {
    "faixa_etaria": "25-34",
-   "seguidores": 240
+   "seguidores": 239
   },
   {
    "faixa_etaria": "35-44",
-   "seguidores": 552
+   "seguidores": 553
   },
   {
    "faixa_etaria": "45-54",
@@ -2283,6 +2283,10 @@
   },
   {
    "data": "2026-12-24",
+   "seguidores": 1332
+  },
+  {
+   "data": "2026-12-25",
    "seguidores": 1332
   }
  ],
@@ -2678,6 +2682,10 @@
   {
    "data": "2026-12-23",
    "novos": 0
+  },
+  {
+   "data": "2026-12-24",
+   "novos": 0
   }
  ],
  "crescimento_seguidores": {
@@ -2686,7 +2694,7 @@
    "seguidores_atual": 1332,
    "novos_seguidores": 12,
    "dias_com_novos": 30,
-   "data_inicio": "2026-11-24",
+   "data_inicio": "2026-11-25",
    "seguidores_inicio": 1327,
    "variacao": 5,
    "variacao_pct": 0.38,
@@ -2695,10 +2703,6 @@
    "deixaram_de_seguir_estimado": 7,
    "serie": [
     {
-     "data": "2026-11-24",
-     "seguidores": 1327
-    },
-    {
      "data": "2026-11-25",
      "seguidores": 1327
     },
@@ -2817,19 +2821,23 @@
     {
      "data": "2026-12-24",
      "seguidores": 1332
+    },
+    {
+     "data": "2026-12-25",
+     "seguidores": 1332
     }
    ]
   },
   "90d": {
    "horizonte_dias": 90,
    "seguidores_atual": 1332,
-   "novos_seguidores": 36,
+   "novos_seguidores": 35,
    "dias_com_novos": 90,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 7,
    "variacao_pct": 0.53,
-   "dias_com_total": 66,
+   "dias_com_total": 67,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 22,
    "serie": [
@@ -3095,6 +3103,10 @@
     },
     {
      "data": "2026-12-24",
+     "seguidores": 1332
+    },
+    {
+     "data": "2026-12-25",
      "seguidores": 1332
     }
    ]
@@ -3103,12 +3115,12 @@
    "horizonte_dias": 180,
    "seguidores_atual": 1332,
    "novos_seguidores": 38,
-   "dias_com_novos": 98,
+   "dias_com_novos": 99,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 7,
    "variacao_pct": 0.53,
-   "dias_com_total": 66,
+   "dias_com_total": 67,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 22,
    "serie": [
@@ -3375,11 +3387,25 @@
     {
      "data": "2026-12-24",
      "seguidores": 1332
+    },
+    {
+     "data": "2026-12-25",
+     "seguidores": 1332
     }
    ]
   }
  },
  "stories": [
+  {
+   "id": "18366354811221866",
+   "data": "2026-12-24",
+   "data_hora": "24/12/26 18:12",
+   "alcance": 7,
+   "visualizacoes": 9,
+   "respostas": 0,
+   "interacoes": 0,
+   "data_hora_iso": "2026-12-24T18:12:36-03:00"
+  },
   {
    "id": "18362323438271707",
    "data": "2026-12-23",
@@ -3921,9 +3947,9 @@
   },
   {
    "formato": "Carrossel",
-   "posts": 46,
+   "posts": 47,
    "alcance_medio": 35,
-   "taxa_engajamento": 28.4
+   "taxa_engajamento": 28.2
   },
   {
    "formato": "Imagem",
@@ -4136,6 +4162,26 @@
  ],
  "posts": [
   {
+   "id": "18225211198356194",
+   "data": "2026-12-24",
+   "data_hora": "24/12/26 18:10",
+   "formato": "Carrossel",
+   "tipo_instagram": "CAROUSEL_ALBUM",
+   "titulo": "Natal seguro: 5 cuidados em casa 🎄",
+   "link": "https://www.instagram.com/p/DhWIxkciPnn/",
+   "alcance": 8,
+   "visualizacoes": 14,
+   "curtidas": 0,
+   "comentarios": 0,
+   "salvamentos": 0,
+   "compartilhamentos": 0,
+   "interacoes": 0,
+   "taxa_engajamento": 0.0,
+   "reels_tempo_medio_assistido": null,
+   "reels_taxa_pulo": null,
+   "legenda": "Natal seguro: 5 cuidados em casa 🎄\n\n1️⃣ árvore firme, com enfeites de vidro no alto\n2️⃣ pisca-pisca certificado e desligado ao dormir\n3️⃣ velas longe do alcance e das cortinas\n4️⃣ copos com bebida fora do alcance\n5️⃣ fitas, sacolas e embalagens recolhidas logo\n\n⚠️ Atenção: um gole de bebida alcoólica já pode intoxicar uma criança. Os copos esquecidos na mesa baixa são um risco real nas festas.\n\nFeliz Natal, com saúde e sem susto! 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #natal #natalseguro #dezembrovermelho #segurancainfantil"
+  },
+  {
    "id": "17890108332511957",
    "data": "2026-12-23",
    "data_hora": "23/12/26 18:08",
@@ -4143,16 +4189,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Vômito na criança: quando se preocupar? 🤢",
    "link": "https://www.instagram.com/reel/DhTjtN3OIiN/",
-   "alcance": 13,
-   "visualizacoes": 16,
-   "curtidas": 2,
+   "alcance": 18,
+   "visualizacoes": 30,
+   "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 2,
-   "taxa_engajamento": 15.4,
-   "reels_tempo_medio_assistido": 4263,
-   "reels_taxa_pulo": 0.846,
+   "interacoes": 3,
+   "taxa_engajamento": 16.7,
+   "reels_tempo_medio_assistido": 6698,
+   "reels_taxa_pulo": 0.778,
    "legenda": "Vômito na criança: quando se preocupar? 🤢\n\nEm casa:\n✔️ ofereça soro em pequenos goles, de pouco em pouco\n✔️ espere um pouco antes de oferecer comida\n✔️ bebê: mantenha o peito\n\n🚨 Sinais de alerta, procure atendimento:\n✔️ vômito verde ou com sangue\n✔️ não para nem líquido\n✔️ pouco xixi e boca seca\n✔️ criança muito sonolenta ou com dor de barriga forte\n✔️ vômito depois de bater a cabeça\n\nRemédio para vômito, só com orientação médica.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #vomito #saudeinfantil #desidratacao #gastroenterite"
   },
   {
@@ -4163,14 +4209,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "9, 18 e 24 meses: o que observar no desenvolvimento 👶",
    "link": "https://www.instagram.com/p/DhQ-8ZMAHRy/",
-   "alcance": 18,
-   "visualizacoes": 46,
+   "alcance": 19,
+   "visualizacoes": 48,
    "curtidas": 4,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 5,
-   "taxa_engajamento": 27.8,
+   "taxa_engajamento": 26.3,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "9, 18 e 24 meses: o que observar no desenvolvimento 👶\n\nNessas idades o pediatra olha com atenção especial para o desenvolvimento. Alguns marcos:\n\n9 meses: senta sem apoio, engatinha ou se arrasta, fala \"mamã\", \"papá\".\n18 meses: anda sozinho, aponta para mostrar o que quer, fala algumas palavras.\n24 meses: corre, junta duas palavras (\"quer água\") e entende pedidos simples.\n\n⚠️ Em qualquer idade, converse com o pediatra se a criança perder algo que já fazia, tiver pouco contato visual ou não atender pelo nome.\n\nCada criança tem o seu ritmo: os marcos são um guia, não uma prova. 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #desenvolvimentoinfantil #marcosdodesenvolvimento #primeirainfancia #puericultura"
@@ -4184,15 +4230,15 @@
    "titulo": "Produto de limpeza não é brinquedo! ⚠️ Dezembro Vermelho",
    "link": "https://www.instagram.com/reel/DhOaF8tIy8j/",
    "alcance": 17,
-   "visualizacoes": 20,
+   "visualizacoes": 24,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
    "taxa_engajamento": 11.8,
-   "reels_tempo_medio_assistido": 5526,
-   "reels_taxa_pulo": 0.75,
+   "reels_tempo_medio_assistido": 5548,
+   "reels_taxa_pulo": 0.722,
    "legenda": "Produto de limpeza não é brinquedo! ⚠️ Dezembro Vermelho\n\nOs vilões mais comuns:\n✔️ remédios esquecidos na bolsa ou na mesa\n✔️ produtos de limpeza e cápsulas de lava-roupa\n✔️ produto guardado em garrafa de refrigerante\n\nPrevina: guarde no alto e trancado, sempre na embalagem original.\n\n🚨 Aconteceu? Não provoque vômito nem dê leite. Ligue para o Disque-Intoxicação 0800 722 6001 e leve a embalagem ao atendimento.\n\n📌 Salve o número!\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #dezembrovermelho #intoxicacao #segurancainfantil #primeirossocorros"
   },
   {
@@ -4203,16 +4249,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Vai viajar nas férias? Olhe a caderneta de vacinação antes! 💉",
    "link": "https://www.instagram.com/reel/DhL1TXZzYIS/",
-   "alcance": 19,
-   "visualizacoes": 21,
+   "alcance": 20,
+   "visualizacoes": 22,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 10.5,
-   "reels_tempo_medio_assistido": 5059,
-   "reels_taxa_pulo": 0.824,
+   "taxa_engajamento": 10.0,
+   "reels_tempo_medio_assistido": 6800,
+   "reels_taxa_pulo": 0.778,
    "legenda": "Vai viajar nas férias? Olhe a caderneta de vacinação antes! 💉\n\nO sarampo voltou a circular nas Américas, e é uma das doenças mais contagiosas que existem.\n\nA vacina:\n✔️ tríplice viral aos 12 meses\n✔️ segunda dose aos 15 meses\n\nAntes de viajar, confira a caderneta da família toda. Bebê com menos de 1 ano e viagem marcada? Pergunte ao pediatra se há orientação especial.\n\nSinais de sarampo: febre alta, manchas vermelhas que começam no rosto, tosse, coriza e olhos vermelhos. Na suspeita, procure atendimento e avise antes de chegar.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #sarampo #vacinacao #caderneta #viagemcomcrianca #ferias"
   },
   {
@@ -4224,7 +4270,7 @@
    "titulo": "Viagem de carro nas férias? A cadeirinha certa para cada idade 🚗",
    "link": "https://www.instagram.com/p/DhJQmJ6iKSY/",
    "alcance": 19,
-   "visualizacoes": 54,
+   "visualizacoes": 55,
    "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
@@ -4403,14 +4449,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Queimadura de sol na criança: o que fazer? ☀️ Dezembro Laranja é o mês de prevenção do câncer de pele.",
    "link": "https://www.instagram.com/p/Dga5pSmDPFX/",
-   "alcance": 22,
+   "alcance": 23,
    "visualizacoes": 48,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
-   "taxa_engajamento": 4.5,
+   "taxa_engajamento": 4.3,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Queimadura de sol na criança: o que fazer? ☀️ Dezembro Laranja é o mês de prevenção do câncer de pele.\n\nNa hora:\n✔️ saia do sol e vá para a sombra\n✔️ compressas frias e banho em água fresca\n✔️ ofereça bastante líquido\n\nNão faça: manteiga, pasta de dente ou receitas caseiras, e não estoure as bolhas.\n\n⚠️ Procure o pediatra se for um bebê com menos de 1 ano, se houver bolhas grandes ou em área extensa, ou febre, calafrios, vômitos ou criança muito abatida.\n\nPrevina: protetor a partir dos 6 meses, reaplicado a cada 2 horas, chapéu, roupa com proteção UV, sombra e nada de sol das 10h às 16h.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #dezembrolaranja #queimadurasolar #protetorsolar #verao #maternidade #dicasdepediatra"
@@ -7310,7 +7356,7 @@
    "story_hora": "18h",
    "aprovacao_post": "Aprovado",
    "aprovacao_story": "Aprovado",
-   "situacao": "Agendado"
+   "situacao": "Publicado"
   },
   {
    "id": "2026-12-25-reels-25-feliz-natal",
@@ -7415,12 +7461,402 @@
    "aprovacao_post": "Aprovado",
    "aprovacao_story": "Aprovado",
    "situacao": "Agendado"
+  },
+  {
+   "id": "2027-01-02-reels-31-calor-desidratacao",
+   "data": "2027-01-02",
+   "data_texto": "02/01",
+   "dia": "Sáb",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Calor e desidratação: sinais de alerta",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-03-reels-32-insolacao",
+   "data": "2027-01-03",
+   "data_texto": "03/01",
+   "dia": "Dom",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Insolação: como reconhecer e prevenir",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-04-reels-33-crianca-no-carro",
+   "data": "2027-01-04",
+   "data_texto": "04/01",
+   "dia": "Seg",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Nunca deixe a criança sozinha no carro",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-05-reels-34-crianca-perdida-praia",
+   "data": "2027-01-05",
+   "data_texto": "05/01",
+   "dia": "Ter",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Praia cheia: como evitar que a criança se perca",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-06-reels-35-agua-viva",
+   "data": "2027-01-06",
+   "data_texto": "06/01",
+   "dia": "Qua",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Queimadura de água-viva: o que fazer",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-07-reels-36-bicho-geografico",
+   "data": "2027-01-07",
+   "data_texto": "07/01",
+   "dia": "Qui",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Bicho geográfico",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-08-reels-37-conjuntivite",
+   "data": "2027-01-08",
+   "data_texto": "08/01",
+   "dia": "Sex",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Conjuntivite no verão",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-09-reels-38-assadura",
+   "data": "2027-01-09",
+   "data_texto": "09/01",
+   "dia": "Sáb",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Assadura no calor",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-10-reels-39-micose",
+   "data": "2027-01-10",
+   "data_texto": "10/01",
+   "dia": "Dom",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Micose: praia, piscina e calor",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-11-reels-40-escorpiao",
+   "data": "2027-01-11",
+   "data_texto": "11/01",
+   "dia": "Seg",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Picada de escorpião é emergência",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-12-reels-41-mordida-cachorro",
+   "data": "2027-01-12",
+   "data_texto": "12/01",
+   "dia": "Ter",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Criança e cachorro: como prevenir mordidas",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-13-reels-42-janelas-sacadas",
+   "data": "2027-01-13",
+   "data_texto": "13/01",
+   "dia": "Qua",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Janelas e sacadas: prevenção de quedas",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-14-reels-43-queimadura-cozinha",
+   "data": "2027-01-14",
+   "data_texto": "14/01",
+   "dia": "Qui",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Queimaduras na cozinha",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-15-reels-44-capacete",
+   "data": "2027-01-15",
+   "data_texto": "15/01",
+   "dia": "Sex",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Bicicleta e patinete: capacete sempre",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-16-reels-45-birra",
+   "data": "2027-01-16",
+   "data_texto": "16/01",
+   "dia": "Sáb",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Birra: como lidar",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-17-reels-46-brincar-movimento",
+   "data": "2027-01-17",
+   "data_texto": "17/01",
+   "dia": "Dom",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Férias: brincar e se movimentar",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-18-reels-47-sono-volta-aulas",
+   "data": "2027-01-18",
+   "data_texto": "18/01",
+   "dia": "Seg",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Ajustar o sono antes das aulas",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-19-reels-48-adaptacao-escolar",
+   "data": "2027-01-19",
+   "data_texto": "19/01",
+   "dia": "Ter",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Adaptação escolar",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-20-reels-49-vacinas-volta-aulas",
+   "data": "2027-01-20",
+   "data_texto": "20/01",
+   "dia": "Qua",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Vacinas em dia antes das aulas",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-21-reels-50-consulta-antes-aulas",
+   "data": "2027-01-21",
+   "data_texto": "21/01",
+   "dia": "Qui",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Consulta antes das aulas",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-22-reels-51-visao",
+   "data": "2027-01-22",
+   "data_texto": "22/01",
+   "dia": "Sex",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Visão: sinais de atenção",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-23-reels-52-audicao",
+   "data": "2027-01-23",
+   "data_texto": "23/01",
+   "dia": "Sáb",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Audição: sinais de atenção",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-24-reels-53-mochila",
+   "data": "2027-01-24",
+   "data_texto": "24/01",
+   "dia": "Dom",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Mochila pesada",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-25-reels-54-piolho",
+   "data": "2027-01-25",
+   "data_texto": "25/01",
+   "dia": "Seg",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Piolho na volta às aulas",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-26-reels-55-lavar-as-maos",
+   "data": "2027-01-26",
+   "data_texto": "26/01",
+   "dia": "Ter",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Lavar as mãos",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-27-reels-56-cafe-da-manha",
+   "data": "2027-01-27",
+   "data_texto": "27/01",
+   "dia": "Qua",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Café da manhã antes da escola",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-28-reels-57-sapinho",
+   "data": "2027-01-28",
+   "data_texto": "28/01",
+   "dia": "Qui",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Sapinho no bebê",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-29-reels-58-coto-umbilical",
+   "data": "2027-01-29",
+   "data_texto": "29/01",
+   "dia": "Sex",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Cuidados com o coto umbilical",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-30-reels-59-moleira",
+   "data": "2027-01-30",
+   "data_texto": "30/01",
+   "dia": "Sáb",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Moleira: o que é normal",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
+  },
+  {
+   "id": "2027-01-31-reels-60-hanseniase",
+   "data": "2027-01-31",
+   "data_texto": "31/01",
+   "dia": "Dom",
+   "hora": "18h",
+   "formato": "Reels",
+   "tema": "Dia Mundial contra a Hanseníase",
+   "story_hora": "18h",
+   "aprovacao_post": "Aguardando",
+   "aprovacao_story": "Aguardando",
+   "situacao": "Aguardando aprovação"
   }
  ],
  "resumo_programacao": {
-  "agendados": 9,
-  "aguardando_aprovacao": 0,
+  "agendados": 8,
+  "aguardando_aprovacao": 30,
   "sem_conteudo": 0,
-  "publicados": 54
+  "publicados": 55
  }
 }
