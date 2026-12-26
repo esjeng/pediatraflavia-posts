@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-25T06:06:11-03:00",
- "atualizado_em_texto": "25/12/26 06:06",
+ "atualizado_em": "2026-12-26T06:05:20-03:00",
+ "atualizado_em_texto": "26/12/26 06:05",
  "perfil": {
   "usuario": "pediatraflavia",
   "seguidores": 1332,
-  "publicacoes": 138
+  "publicacoes": 139
  },
  "resumo_30d": {
-  "alcance": 776,
-  "visualizacoes": 1663,
-  "contas_engajadas": 50,
-  "alcance_seguidores": 521,
-  "alcance_nao_seguidores": 257,
+  "alcance": 782,
+  "visualizacoes": 1617,
+  "contas_engajadas": 48,
+  "alcance_seguidores": 529,
+  "alcance_nao_seguidores": 255,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 3286,
-  "visualizacoes": 6981,
-  "contas_engajadas": 265,
-  "alcance_seguidores": 2142,
-  "alcance_nao_seguidores": 1146,
+  "alcance": 3311,
+  "visualizacoes": 7039,
+  "contas_engajadas": 266,
+  "alcance_seguidores": 2165,
+  "alcance_nao_seguidores": 1149,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 3325,
-  "visualizacoes": 7221,
-  "contas_engajadas": 265,
-  "alcance_seguidores": 2148,
-  "alcance_nao_seguidores": 1180,
+  "alcance": 3349,
+  "visualizacoes": 7219,
+  "contas_engajadas": 266,
+  "alcance_seguidores": 2170,
+  "alcance_nao_seguidores": 1182,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-06-29",
-   "alcance": 1,
-   "visualizacoes": 60,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 1,
-   "alcance_nao_seguidores": 1,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-06-30",
    "alcance": 0,
@@ -1644,11 +1635,20 @@
   },
   {
    "data": "2026-12-25",
-   "alcance": 0,
-   "visualizacoes": 0,
+   "alcance": 24,
+   "visualizacoes": 55,
+   "contas_engajadas": 1,
+   "alcance_seguidores": 23,
+   "alcance_nao_seguidores": 2,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-26",
+   "alcance": 1,
+   "visualizacoes": 3,
    "contas_engajadas": 0,
    "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 0,
+   "alcance_nao_seguidores": 1,
    "cliques_link_perfil": 0
   }
  ],
@@ -1656,7 +1656,7 @@
   {
    "cidade": "Belo Horizonte",
    "estado": "Minas Gerais",
-   "seguidores": 444
+   "seguidores": 439
   },
   {
    "cidade": "Montes Claros",
@@ -1666,12 +1666,12 @@
   {
    "cidade": "Vespasiano",
    "estado": "Minas Gerais",
-   "seguidores": 80
+   "seguidores": 79
   },
   {
    "cidade": "Contagem",
    "estado": "Minas Gerais",
-   "seguidores": 50
+   "seguidores": 49
   },
   {
    "cidade": "Lagoa Santa",
@@ -1686,17 +1686,17 @@
   {
    "cidade": "Cordeiro",
    "estado": "Rio de Janeiro",
-   "seguidores": 36
+   "seguidores": 35
   },
   {
    "cidade": "Nova Lima",
    "estado": "Minas Gerais",
-   "seguidores": 21
+   "seguidores": 26
   },
   {
    "cidade": "Pará",
    "estado": "Minas Gerais",
-   "seguidores": 20
+   "seguidores": 19
   },
   {
    "cidade": "Ribeirão das Neves",
@@ -1711,7 +1711,7 @@
   {
    "cidade": "Santa Luzia",
    "estado": "Minas Gerais",
-   "seguidores": 13
+   "seguidores": 14
   },
   {
    "cidade": "São José da Lapa",
@@ -1734,6 +1734,11 @@
    "seguidores": 10
   },
   {
+   "cidade": "Cantagalo",
+   "estado": "Rio de Janeiro",
+   "seguidores": 9
+  },
+  {
    "cidade": "Botumirim",
    "estado": "Minas Gerais",
    "seguidores": 8
@@ -1751,11 +1756,6 @@
   {
    "cidade": "Fortaleza",
    "estado": "Ceará",
-   "seguidores": 7
-  },
-  {
-   "cidade": "Cantagalo",
-   "estado": "Rio de Janeiro",
    "seguidores": 7
   },
   {
@@ -1869,12 +1869,12 @@
    "seguidores": 3
   },
   {
-   "cidade": "Uberaba",
-   "estado": "Minas Gerais",
+   "cidade": "Cabo Frio",
+   "estado": "Rio de Janeiro",
    "seguidores": 2
   },
   {
-   "cidade": "Coronel Fabriciano",
+   "cidade": "Ipatinga",
    "estado": "Minas Gerais",
    "seguidores": 2
   }
@@ -2288,6 +2288,10 @@
   {
    "data": "2026-12-25",
    "seguidores": 1332
+  },
+  {
+   "data": "2026-12-26",
+   "seguidores": 1332
   }
  ],
  "novos_seguidores": [
@@ -2686,26 +2690,26 @@
   {
    "data": "2026-12-24",
    "novos": 0
+  },
+  {
+   "data": "2026-12-25",
+   "novos": 0
   }
  ],
  "crescimento_seguidores": {
   "30d": {
    "horizonte_dias": 30,
    "seguidores_atual": 1332,
-   "novos_seguidores": 12,
+   "novos_seguidores": 10,
    "dias_com_novos": 30,
-   "data_inicio": "2026-11-25",
-   "seguidores_inicio": 1327,
-   "variacao": 5,
-   "variacao_pct": 0.38,
+   "data_inicio": "2026-11-26",
+   "seguidores_inicio": 1325,
+   "variacao": 7,
+   "variacao_pct": 0.53,
    "dias_com_total": 31,
    "periodo_completo": true,
-   "deixaram_de_seguir_estimado": 7,
+   "deixaram_de_seguir_estimado": 3,
    "serie": [
-    {
-     "data": "2026-11-25",
-     "seguidores": 1327
-    },
     {
      "data": "2026-11-26",
      "seguidores": 1325
@@ -2824,6 +2828,10 @@
     },
     {
      "data": "2026-12-25",
+     "seguidores": 1332
+    },
+    {
+     "data": "2026-12-26",
      "seguidores": 1332
     }
    ]
@@ -2837,7 +2845,7 @@
    "seguidores_inicio": 1325,
    "variacao": 7,
    "variacao_pct": 0.53,
-   "dias_com_total": 67,
+   "dias_com_total": 68,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 22,
    "serie": [
@@ -3107,6 +3115,10 @@
     },
     {
      "data": "2026-12-25",
+     "seguidores": 1332
+    },
+    {
+     "data": "2026-12-26",
      "seguidores": 1332
     }
    ]
@@ -3115,12 +3127,12 @@
    "horizonte_dias": 180,
    "seguidores_atual": 1332,
    "novos_seguidores": 38,
-   "dias_com_novos": 99,
+   "dias_com_novos": 100,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
    "variacao": 7,
    "variacao_pct": 0.53,
-   "dias_com_total": 67,
+   "dias_com_total": 68,
    "periodo_completo": false,
    "deixaram_de_seguir_estimado": 22,
    "serie": [
@@ -3391,11 +3403,25 @@
     {
      "data": "2026-12-25",
      "seguidores": 1332
+    },
+    {
+     "data": "2026-12-26",
+     "seguidores": 1332
     }
    ]
   }
  },
  "stories": [
+  {
+   "id": "18000661278108258",
+   "data": "2026-12-25",
+   "data_hora": "25/12/26 18:10",
+   "alcance": 12,
+   "visualizacoes": 14,
+   "respostas": 0,
+   "interacoes": 0,
+   "data_hora_iso": "2026-12-25T18:10:16-03:00"
+  },
   {
    "id": "18366354811221866",
    "data": "2026-12-24",
@@ -3941,9 +3967,9 @@
  "por_formato": [
   {
    "formato": "Reels",
-   "posts": 41,
-   "alcance_medio": 56,
-   "taxa_engajamento": 28.2
+   "posts": 42,
+   "alcance_medio": 55,
+   "taxa_engajamento": 28.0
   },
   {
    "formato": "Carrossel",
@@ -3968,15 +3994,15 @@
    "titulo": "Cuidar de uma criança doente já é um momento delicado.",
    "link": "https://www.instagram.com/reel/DXsP7eAAZaO/",
    "alcance": 512,
-   "visualizacoes": 738,
+   "visualizacoes": 740,
    "curtidas": 8,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 4,
    "interacoes": 12,
    "taxa_engajamento": 2.3,
-   "reels_tempo_medio_assistido": 5185,
-   "reels_taxa_pulo": 0.789,
+   "reels_tempo_medio_assistido": 5223,
+   "reels_taxa_pulo": 0.788,
    "legenda": "Cuidar de uma criança doente já é um momento delicado.\n\nO ambiente onde esse cuidado acontece faz toda a diferença.\n\nO atendimento pediátrico domiciliar permite que seu filho seja avaliado com calma, no lugar onde ele se sente mais seguro: em casa.\n\nMais do que praticidade, é sobre oferecer um cuidado mais atento, mais tranquilo e realmente individualizado.\n\n📲 Agendamentos pelo WhatsApp \n (31) 97125-1555"
   },
   {
@@ -4147,20 +4173,40 @@
    "tipo_instagram": "REELS",
    "titulo": "Prazer, eu sou a Dra. Flávia! 👋🩺",
    "link": "https://www.instagram.com/reel/DgDuf55h4Ck/",
-   "alcance": 125,
-   "visualizacoes": 189,
+   "alcance": 126,
+   "visualizacoes": 190,
    "curtidas": 24,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 25,
-   "taxa_engajamento": 20.0,
-   "reels_tempo_medio_assistido": 8189,
-   "reels_taxa_pulo": 0.504,
+   "taxa_engajamento": 19.8,
+   "reels_tempo_medio_assistido": 8135,
+   "reels_taxa_pulo": 0.508,
    "legenda": "Prazer, eu sou a Dra. Flávia! 👋🩺\n\nSou pediatra e atendo bebês e crianças no conforto da sua casa, em BH, Lagoa Santa e região. Sem trânsito, sem sala de espera e com o seu filho tranquilo no ambiente dele.\n\nAqui no perfil você encontra:\n✔️ dicas de saúde e cuidados do dia a dia\n✔️ mitos e verdades sobre a infância\n✔️ sinais de alerta: quando procurar o pediatra\n\nMe conta nos comentários: qual assunto você quer ver por aqui? 👇\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Agende sua consulta em casa pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #maedeprimeiraviagem #maternidade #dicasdepediatra"
   }
  ],
  "posts": [
+  {
+   "id": "17912422083671903",
+   "data": "2026-12-25",
+   "data_hora": "25/12/26 18:08",
+   "formato": "Reels",
+   "tipo_instagram": "REELS",
+   "titulo": "Feliz Natal! 🎄",
+   "link": "https://www.instagram.com/reel/DhYtTHEMyhC/",
+   "alcance": 9,
+   "visualizacoes": 13,
+   "curtidas": 0,
+   "comentarios": 0,
+   "salvamentos": 0,
+   "compartilhamentos": 0,
+   "interacoes": 0,
+   "taxa_engajamento": 0.0,
+   "reels_tempo_medio_assistido": 2988,
+   "reels_taxa_pulo": 0.778,
+   "legenda": "Feliz Natal! 🎄\n\nO melhor presente para as crianças não vem embrulhado: é tempo junto, sem pressa, uma história antes de dormir e muito colo.\n\nObrigada por confiar a saúde dos seus pequenos a mim em 2026. Que o seu Natal seja leve, cheio de afeto e com toda a família reunida. 💛\n\nCom carinho,\nDra. Flávia Lopes\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #feliznatal #natal #familia"
+  },
   {
    "id": "18225211198356194",
    "data": "2026-12-24",
@@ -4169,14 +4215,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Natal seguro: 5 cuidados em casa 🎄",
    "link": "https://www.instagram.com/p/DhWIxkciPnn/",
-   "alcance": 8,
-   "visualizacoes": 14,
-   "curtidas": 0,
+   "alcance": 14,
+   "visualizacoes": 26,
+   "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 0,
-   "taxa_engajamento": 0.0,
+   "interacoes": 1,
+   "taxa_engajamento": 7.1,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Natal seguro: 5 cuidados em casa 🎄\n\n1️⃣ árvore firme, com enfeites de vidro no alto\n2️⃣ pisca-pisca certificado e desligado ao dormir\n3️⃣ velas longe do alcance e das cortinas\n4️⃣ copos com bebida fora do alcance\n5️⃣ fitas, sacolas e embalagens recolhidas logo\n\n⚠️ Atenção: um gole de bebida alcoólica já pode intoxicar uma criança. Os copos esquecidos na mesa baixa são um risco real nas festas.\n\nFeliz Natal, com saúde e sem susto! 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #natal #natalseguro #dezembrovermelho #segurancainfantil"
@@ -4190,15 +4236,15 @@
    "titulo": "Vômito na criança: quando se preocupar? 🤢",
    "link": "https://www.instagram.com/reel/DhTjtN3OIiN/",
    "alcance": 18,
-   "visualizacoes": 30,
+   "visualizacoes": 31,
    "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 3,
    "taxa_engajamento": 16.7,
-   "reels_tempo_medio_assistido": 6698,
-   "reels_taxa_pulo": 0.778,
+   "reels_tempo_medio_assistido": 7670,
+   "reels_taxa_pulo": 0.737,
    "legenda": "Vômito na criança: quando se preocupar? 🤢\n\nEm casa:\n✔️ ofereça soro em pequenos goles, de pouco em pouco\n✔️ espere um pouco antes de oferecer comida\n✔️ bebê: mantenha o peito\n\n🚨 Sinais de alerta, procure atendimento:\n✔️ vômito verde ou com sangue\n✔️ não para nem líquido\n✔️ pouco xixi e boca seca\n✔️ criança muito sonolenta ou com dor de barriga forte\n✔️ vômito depois de bater a cabeça\n\nRemédio para vômito, só com orientação médica.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #vomito #saudeinfantil #desidratacao #gastroenterite"
   },
   {
@@ -4629,16 +4675,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Prazer, eu sou a Dra. Flávia! 👋🩺",
    "link": "https://www.instagram.com/reel/DgDuf55h4Ck/",
-   "alcance": 125,
-   "visualizacoes": 189,
+   "alcance": 126,
+   "visualizacoes": 190,
    "curtidas": 24,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 25,
-   "taxa_engajamento": 20.0,
-   "reels_tempo_medio_assistido": 8189,
-   "reels_taxa_pulo": 0.504,
+   "taxa_engajamento": 19.8,
+   "reels_tempo_medio_assistido": 8135,
+   "reels_taxa_pulo": 0.508,
    "legenda": "Prazer, eu sou a Dra. Flávia! 👋🩺\n\nSou pediatra e atendo bebês e crianças no conforto da sua casa, em BH, Lagoa Santa e região. Sem trânsito, sem sala de espera e com o seu filho tranquilo no ambiente dele.\n\nAqui no perfil você encontra:\n✔️ dicas de saúde e cuidados do dia a dia\n✔️ mitos e verdades sobre a infância\n✔️ sinais de alerta: quando procurar o pediatra\n\nMe conta nos comentários: qual assunto você quer ver por aqui? 👇\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Agende sua consulta em casa pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -5330,15 +5376,15 @@
    "titulo": "Cuidar de uma criança doente já é um momento delicado.",
    "link": "https://www.instagram.com/reel/DXsP7eAAZaO/",
    "alcance": 512,
-   "visualizacoes": 738,
+   "visualizacoes": 740,
    "curtidas": 8,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 4,
    "interacoes": 12,
    "taxa_engajamento": 2.3,
-   "reels_tempo_medio_assistido": 5185,
-   "reels_taxa_pulo": 0.789,
+   "reels_tempo_medio_assistido": 5223,
+   "reels_taxa_pulo": 0.788,
    "legenda": "Cuidar de uma criança doente já é um momento delicado.\n\nO ambiente onde esse cuidado acontece faz toda a diferença.\n\nO atendimento pediátrico domiciliar permite que seu filho seja avaliado com calma, no lugar onde ele se sente mais seguro: em casa.\n\nMais do que praticidade, é sobre oferecer um cuidado mais atento, mais tranquilo e realmente individualizado.\n\n📲 Agendamentos pelo WhatsApp \n (31) 97125-1555"
   },
   {
@@ -5909,15 +5955,15 @@
    "tipo_instagram": "REELS",
    "titulo": "Que Deus abençoe nosso novo ano! Que 2023 seja incrível como esse ano foi!",
    "link": "https://www.instagram.com/reel/Cm1mH5dhbO_/",
-   "alcance": 50,
-   "visualizacoes": 674,
+   "alcance": 51,
+   "visualizacoes": 675,
    "curtidas": 33,
    "comentarios": 2,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 35,
-   "taxa_engajamento": 70.0,
-   "reels_tempo_medio_assistido": 8956,
+   "taxa_engajamento": 68.6,
+   "reels_tempo_medio_assistido": 8953,
    "reels_taxa_pulo": 0.022,
    "legenda": "Que Deus abençoe nosso novo ano! Que 2023 seja incrível como esse ano foi!"
   },
@@ -6069,16 +6115,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Você sabia que existe a consulta domiciliar?",
    "link": "https://www.instagram.com/reel/ClfECrjPPKN/",
-   "alcance": 61,
-   "visualizacoes": 608,
+   "alcance": 62,
+   "visualizacoes": 610,
    "curtidas": 17,
    "comentarios": 2,
    "salvamentos": 1,
    "compartilhamentos": 0,
    "interacoes": 20,
-   "taxa_engajamento": 32.8,
-   "reels_tempo_medio_assistido": 9288,
-   "reels_taxa_pulo": 0.038,
+   "taxa_engajamento": 32.3,
+   "reels_tempo_medio_assistido": 9388,
+   "reels_taxa_pulo": 0.039,
    "legenda": "Você sabia que existe a consulta domiciliar?\n\nBenefícios:\n. Evita a espera em ambientes cheios;\n. Mantém a criança no seu ambiente e rotina;\n. Menos estresse para a criança;\n. Maior comodidade para toda a família.\n\nGostaria de agendar uma consulta domiciliar para seu filho? Basta me chamar no WhatsApp!\n\n#pediatriacomamor #pediatraadomicilio #consultadomiciliar #consultadomiciliarpediatrica #pediatra"
   },
   {
@@ -7369,7 +7415,7 @@
    "story_hora": "18h",
    "aprovacao_post": "Aprovado",
    "aprovacao_story": "Aprovado",
-   "situacao": "Agendado"
+   "situacao": "Publicado"
   },
   {
    "id": "2026-12-26-reels-26-ouvido-nadador",
@@ -7854,9 +7900,9 @@
   }
  ],
  "resumo_programacao": {
-  "agendados": 8,
+  "agendados": 7,
   "aguardando_aprovacao": 30,
   "sem_conteudo": 0,
-  "publicados": 55
+  "publicados": 56
  }
 }
