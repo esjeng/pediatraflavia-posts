@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-28T06:06:53-03:00",
- "atualizado_em_texto": "28/12/26 06:06",
+ "atualizado_em": "2026-12-29T06:05:29-03:00",
+ "atualizado_em_texto": "29/12/26 06:05",
  "perfil": {
   "usuario": "pediatraflavia",
-  "seguidores": 1335,
-  "publicacoes": 141
+  "seguidores": 1336,
+  "publicacoes": 142
  },
  "resumo_30d": {
-  "alcance": 802,
-  "visualizacoes": 1658,
-  "contas_engajadas": 47,
-  "alcance_seguidores": 541,
-  "alcance_nao_seguidores": 263,
+  "alcance": 797,
+  "visualizacoes": 1633,
+  "contas_engajadas": 46,
+  "alcance_seguidores": 535,
+  "alcance_nao_seguidores": 264,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 3382,
-  "visualizacoes": 7208,
-  "contas_engajadas": 271,
-  "alcance_seguidores": 2219,
-  "alcance_nao_seguidores": 1166,
+  "alcance": 3405,
+  "visualizacoes": 7250,
+  "contas_engajadas": 272,
+  "alcance_seguidores": 2238,
+  "alcance_nao_seguidores": 1170,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 3419,
-  "visualizacoes": 7391,
-  "contas_engajadas": 272,
-  "alcance_seguidores": 2224,
-  "alcance_nao_seguidores": 1198,
+  "alcance": 3441,
+  "visualizacoes": 7433,
+  "contas_engajadas": 273,
+  "alcance_seguidores": 2243,
+  "alcance_nao_seguidores": 1201,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-07-02",
-   "alcance": 1,
-   "visualizacoes": 0,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 1,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-07-03",
    "alcance": 0,
@@ -1644,6 +1635,15 @@
   },
   {
    "data": "2026-12-28",
+   "alcance": 23,
+   "visualizacoes": 42,
+   "contas_engajadas": 1,
+   "alcance_seguidores": 19,
+   "alcance_nao_seguidores": 4,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-29",
    "alcance": 0,
    "visualizacoes": 0,
    "contas_engajadas": 0,
@@ -1681,12 +1681,12 @@
   {
    "cidade": "São Paulo",
    "estado": "São Paulo",
-   "seguidores": 36
+   "seguidores": 37
   },
   {
    "cidade": "Cordeiro",
    "estado": "Rio de Janeiro",
-   "seguidores": 36
+   "seguidores": 35
   },
   {
    "cidade": "Nova Lima",
@@ -1724,14 +1724,14 @@
    "seguidores": 11
   },
   {
-   "cidade": "Sabará",
+   "cidade": "Pedro Leopoldo",
    "estado": "Minas Gerais",
    "seguidores": 10
   },
   {
-   "cidade": "Pedro Leopoldo",
+   "cidade": "Sabará",
    "estado": "Minas Gerais",
-   "seguidores": 10
+   "seguidores": 9
   },
   {
    "cidade": "Botumirim",
@@ -1814,6 +1814,11 @@
    "seguidores": 3
   },
   {
+   "cidade": "Cabo Frio",
+   "estado": "Rio de Janeiro",
+   "seguidores": 3
+  },
+  {
    "cidade": "Timóteo",
    "estado": "Minas Gerais",
    "seguidores": 3
@@ -1869,12 +1874,7 @@
    "seguidores": 3
   },
   {
-   "cidade": "Angra dos Reis",
-   "estado": "Rio de Janeiro",
-   "seguidores": 2
-  },
-  {
-   "cidade": "Coronel Fabriciano",
+   "cidade": "Araxá",
    "estado": "Minas Gerais",
    "seguidores": 2
   }
@@ -2300,6 +2300,10 @@
   {
    "data": "2026-12-28",
    "seguidores": 1335
+  },
+  {
+   "data": "2026-12-29",
+   "seguidores": 1336
   }
  ],
  "novos_seguidores": [
@@ -2710,26 +2714,26 @@
   {
    "data": "2026-12-27",
    "novos": 0
+  },
+  {
+   "data": "2026-12-28",
+   "novos": 0
   }
  ],
  "crescimento_seguidores": {
   "30d": {
    "horizonte_dias": 30,
-   "seguidores_atual": 1335,
+   "seguidores_atual": 1336,
    "novos_seguidores": 11,
    "dias_com_novos": 30,
-   "data_inicio": "2026-11-28",
+   "data_inicio": "2026-11-29",
    "seguidores_inicio": 1328,
-   "variacao": 7,
-   "variacao_pct": 0.53,
+   "variacao": 8,
+   "variacao_pct": 0.6,
    "dias_com_total": 31,
    "periodo_completo": true,
-   "deixaram_de_seguir_estimado": 4,
+   "deixaram_de_seguir_estimado": 3,
    "serie": [
-    {
-     "data": "2026-11-28",
-     "seguidores": 1328
-    },
     {
      "data": "2026-11-29",
      "seguidores": 1328
@@ -2849,21 +2853,25 @@
     {
      "data": "2026-12-28",
      "seguidores": 1335
+    },
+    {
+     "data": "2026-12-29",
+     "seguidores": 1336
     }
    ]
   },
   "90d": {
    "horizonte_dias": 90,
-   "seguidores_atual": 1335,
-   "novos_seguidores": 37,
+   "seguidores_atual": 1336,
+   "novos_seguidores": 36,
    "dias_com_novos": 90,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
-   "variacao": 10,
-   "variacao_pct": 0.75,
-   "dias_com_total": 70,
+   "variacao": 11,
+   "variacao_pct": 0.83,
+   "dias_com_total": 71,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 22,
+   "deixaram_de_seguir_estimado": 21,
    "serie": [
     {
      "data": "2026-10-16",
@@ -3144,21 +3152,25 @@
     {
      "data": "2026-12-28",
      "seguidores": 1335
+    },
+    {
+     "data": "2026-12-29",
+     "seguidores": 1336
     }
    ]
   },
   "180d": {
    "horizonte_dias": 180,
-   "seguidores_atual": 1335,
+   "seguidores_atual": 1336,
    "novos_seguidores": 41,
-   "dias_com_novos": 102,
+   "dias_com_novos": 103,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
-   "variacao": 10,
-   "variacao_pct": 0.75,
-   "dias_com_total": 70,
+   "variacao": 11,
+   "variacao_pct": 0.83,
+   "dias_com_total": 71,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 22,
+   "deixaram_de_seguir_estimado": 21,
    "serie": [
     {
      "data": "2026-10-16",
@@ -3439,11 +3451,25 @@
     {
      "data": "2026-12-28",
      "seguidores": 1335
+    },
+    {
+     "data": "2026-12-29",
+     "seguidores": 1336
     }
    ]
   }
  },
  "stories": [
+  {
+   "id": "17973138738226504",
+   "data": "2026-12-28",
+   "data_hora": "28/12/26 18:11",
+   "alcance": 8,
+   "visualizacoes": 11,
+   "respostas": 0,
+   "interacoes": 0,
+   "data_hora_iso": "2026-12-28T18:11:55-03:00"
+  },
   {
    "id": "18155969101480535",
    "data": "2026-12-27",
@@ -4019,14 +4045,14 @@
  "por_formato": [
   {
    "formato": "Reels",
-   "posts": 43,
-   "alcance_medio": 55,
-   "taxa_engajamento": 27.7
+   "posts": 44,
+   "alcance_medio": 54,
+   "taxa_engajamento": 27.6
   },
   {
    "formato": "Carrossel",
    "posts": 48,
-   "alcance_medio": 34,
+   "alcance_medio": 35,
    "taxa_engajamento": 28.1
   },
   {
@@ -4240,6 +4266,26 @@
  ],
  "posts": [
   {
+   "id": "18659038810041202",
+   "data": "2026-12-28",
+   "data_hora": "28/12/26 18:10",
+   "formato": "Reels",
+   "tipo_instagram": "REELS",
+   "titulo": "Diarreia no verão? Hidratação em primeiro lugar ☀️",
+   "link": "https://www.instagram.com/reel/Dhgb6t2BpGp/",
+   "alcance": 10,
+   "visualizacoes": 11,
+   "curtidas": 0,
+   "comentarios": 0,
+   "salvamentos": 0,
+   "compartilhamentos": 0,
+   "interacoes": 0,
+   "taxa_engajamento": 0.0,
+   "reels_tempo_medio_assistido": 2272,
+   "reels_taxa_pulo": 0.889,
+   "legenda": "Diarreia no verão? Hidratação em primeiro lugar ☀️\n\n✔️ ofereça soro de reidratação oral (do posto de saúde ou da farmácia) após cada evacuação\n✔️ mantenha o peito e a alimentação, em porções menores\n✔️ evite refrigerante, suco de caixinha e bebida isotônica\n\n🚨 Procure atendimento se houver sangue nas fezes, pouco xixi, boca seca, choro sem lágrima, criança muito sonolenta ou molinha, ou se ela vomitar tudo o que bebe.\n\nPrevina: mãos lavadas antes de comer, água filtrada ou fervida e alimentos bem lavados. Remédio para diarreia, só com orientação médica.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #diarreia #desidratacao #verao #saudeinfantil"
+  },
+  {
    "id": "18101081861694762",
    "data": "2026-12-27",
    "data_hora": "27/12/26 18:09",
@@ -4247,14 +4293,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Sorvete dá dor de garganta? 🍦 MITO!",
    "link": "https://www.instagram.com/p/Dhd2-jkEakh/",
-   "alcance": 15,
-   "visualizacoes": 58,
+   "alcance": 17,
+   "visualizacoes": 68,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 13.3,
+   "taxa_engajamento": 11.8,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Sorvete dá dor de garganta? 🍦 MITO!\n\nQuem causa a dor de garganta são vírus e bactérias, não o gelado. Sorvete e picolé podem até aliviar a dor quando a garganta está inflamada.\n\nO que protege de verdade:\n✔️ lavar as mãos com frequência\n✔️ copo e garrafinha só da criança\n✔️ vacinas em dia\n\nCom moderação: doce todo dia pesa nos dentes. Prefira picolé de fruta. 😉\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #mitoouverdade #sorvete #dordegarganta #verao"
@@ -4327,16 +4373,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Vômito na criança: quando se preocupar? 🤢",
    "link": "https://www.instagram.com/reel/DhTjtN3OIiN/",
-   "alcance": 19,
-   "visualizacoes": 32,
+   "alcance": 21,
+   "visualizacoes": 34,
    "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 15.8,
-   "reels_tempo_medio_assistido": 7354,
-   "reels_taxa_pulo": 0.75,
+   "taxa_engajamento": 14.3,
+   "reels_tempo_medio_assistido": 6776,
+   "reels_taxa_pulo": 0.773,
    "legenda": "Vômito na criança: quando se preocupar? 🤢\n\nEm casa:\n✔️ ofereça soro em pequenos goles, de pouco em pouco\n✔️ espere um pouco antes de oferecer comida\n✔️ bebê: mantenha o peito\n\n🚨 Sinais de alerta, procure atendimento:\n✔️ vômito verde ou com sangue\n✔️ não para nem líquido\n✔️ pouco xixi e boca seca\n✔️ criança muito sonolenta ou com dor de barriga forte\n✔️ vômito depois de bater a cabeça\n\nRemédio para vômito, só com orientação médica.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #vomito #saudeinfantil #desidratacao #gastroenterite"
   },
   {
@@ -4587,14 +4633,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Queimadura de sol na criança: o que fazer? ☀️ Dezembro Laranja é o mês de prevenção do câncer de pele.",
    "link": "https://www.instagram.com/p/Dga5pSmDPFX/",
-   "alcance": 27,
+   "alcance": 28,
    "visualizacoes": 48,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 1,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 7.4,
+   "taxa_engajamento": 7.1,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Queimadura de sol na criança: o que fazer? ☀️ Dezembro Laranja é o mês de prevenção do câncer de pele.\n\nNa hora:\n✔️ saia do sol e vá para a sombra\n✔️ compressas frias e banho em água fresca\n✔️ ofereça bastante líquido\n\nNão faça: manteiga, pasta de dente ou receitas caseiras, e não estoure as bolhas.\n\n⚠️ Procure o pediatra se for um bebê com menos de 1 ano, se houver bolhas grandes ou em área extensa, ou febre, calafrios, vômitos ou criança muito abatida.\n\nPrevina: protetor a partir dos 6 meses, reaplicado a cada 2 horas, chapéu, roupa com proteção UV, sombra e nada de sol das 10h às 16h.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #dezembrolaranja #queimadurasolar #protetorsolar #verao #maternidade #dicasdepediatra"
@@ -5047,14 +5093,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Picada de inseto: reação normal ou alergia? 🦟",
    "link": "https://www.instagram.com/p/DfX9GD-DIvF/",
-   "alcance": 34,
+   "alcance": 35,
    "visualizacoes": 69,
    "curtidas": 4,
    "comentarios": 0,
    "salvamentos": 0,
-   "compartilhamentos": 0,
-   "interacoes": 4,
-   "taxa_engajamento": 11.8,
+   "compartilhamentos": 2,
+   "interacoes": 6,
+   "taxa_engajamento": 17.1,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Picada de inseto: reação normal ou alergia? 🦟\n\nO estrófulo é uma reação alérgica exagerada à picada de insetos como mosquitos e pulgas, muito comum em crianças pequenas. Aparece como bolinhas avermelhadas e duras, que coçam muito, às vezes com uma bolhinha no meio, em surtos nas áreas expostas.\n\nPicada comum: vermelhidão pequena e coceira leve, que melhoram em 1 a 2 dias.\nEstrófulo: lesões maiores e mais duras, com muita coceira, que duram dias a semanas e surgem novas.\n\nComo cuidar:\n✔️ compressa fria para aliviar a coceira\n✔️ unhas curtas para não coçar e infeccionar\n✔️ banho morno com sabonete suave\n✔️ previna novas picadas: repelente adequado para a idade, telas e mosquiteiro\n\n💊 Antialérgico ou pomada, só com orientação do pediatra.\n\n🚨 Ligue 192 se, depois de uma picada, houver inchaço nos lábios, olhos ou língua, falta de ar ou chiado, ou manchas pelo corpo todo com vômitos, tontura ou desmaio. E procure o pediatra se a picada ficar quente, com pus, se a vermelhidão aumentar ou se vier febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #estrofulo #picadadeinseto #alergia #peledobebe #maedeprimeiraviagem #dicasdepediatra"
@@ -7546,7 +7592,7 @@
    "story_hora": "18h",
    "aprovacao_post": "Aprovado",
    "aprovacao_story": "Aprovado",
-   "situacao": "Agendado"
+   "situacao": "Publicado"
   },
   {
    "id": "2026-12-29-kit-viagem",
@@ -7992,9 +8038,9 @@
   }
  ],
  "resumo_programacao": {
-  "agendados": 5,
+  "agendados": 4,
   "aguardando_aprovacao": 30,
   "sem_conteudo": 0,
-  "publicados": 58
+  "publicados": 59
  }
 }
