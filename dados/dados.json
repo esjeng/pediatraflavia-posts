@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-29T06:05:29-03:00",
- "atualizado_em_texto": "29/12/26 06:05",
+ "atualizado_em": "2026-12-30T06:05:34-03:00",
+ "atualizado_em_texto": "30/12/26 06:05",
  "perfil": {
   "usuario": "pediatraflavia",
-  "seguidores": 1336,
-  "publicacoes": 142
+  "seguidores": 1334,
+  "publicacoes": 143
  },
  "resumo_30d": {
-  "alcance": 797,
-  "visualizacoes": 1633,
-  "contas_engajadas": 46,
-  "alcance_seguidores": 535,
-  "alcance_nao_seguidores": 264,
+  "alcance": 796,
+  "visualizacoes": 1650,
+  "contas_engajadas": 45,
+  "alcance_seguidores": 538,
+  "alcance_nao_seguidores": 260,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 3405,
-  "visualizacoes": 7250,
-  "contas_engajadas": 272,
-  "alcance_seguidores": 2238,
-  "alcance_nao_seguidores": 1170,
+  "alcance": 3433,
+  "visualizacoes": 7323,
+  "contas_engajadas": 274,
+  "alcance_seguidores": 2261,
+  "alcance_nao_seguidores": 1175,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 3441,
-  "visualizacoes": 7433,
-  "contas_engajadas": 273,
-  "alcance_seguidores": 2243,
-  "alcance_nao_seguidores": 1201,
+  "alcance": 3470,
+  "visualizacoes": 7506,
+  "contas_engajadas": 275,
+  "alcance_seguidores": 2266,
+  "alcance_nao_seguidores": 1207,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-07-03",
-   "alcance": 0,
-   "visualizacoes": 0,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 0,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-07-04",
    "alcance": 0,
@@ -1644,6 +1635,15 @@
   },
   {
    "data": "2026-12-29",
+   "alcance": 29,
+   "visualizacoes": 73,
+   "contas_engajadas": 2,
+   "alcance_seguidores": 23,
+   "alcance_nao_seguidores": 6,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-30",
    "alcance": 0,
    "visualizacoes": 0,
    "contas_engajadas": 0,
@@ -1696,7 +1696,7 @@
   {
    "cidade": "Pará",
    "estado": "Minas Gerais",
-   "seguidores": 19
+   "seguidores": 20
   },
   {
    "cidade": "Ribeirão das Neves",
@@ -1714,13 +1714,13 @@
    "seguidores": 13
   },
   {
-   "cidade": "São José da Lapa",
-   "estado": "Minas Gerais",
-   "seguidores": 12
-  },
-  {
    "cidade": "Rio de Janeiro",
    "estado": "Rio de Janeiro",
+   "seguidores": 11
+  },
+  {
+   "cidade": "São José da Lapa",
+   "estado": "Minas Gerais",
    "seguidores": 11
   },
   {
@@ -1874,8 +1874,8 @@
    "seguidores": 3
   },
   {
-   "cidade": "Araxá",
-   "estado": "Minas Gerais",
+   "cidade": "Lagos",
+   "estado": "Lagos State",
    "seguidores": 2
   }
  ],
@@ -1888,7 +1888,7 @@
   {
    "genero": "Feminino",
    "faixa_etaria": "18-24",
-   "seguidores": 12
+   "seguidores": 11
   },
   {
    "genero": "Feminino",
@@ -1898,12 +1898,12 @@
   {
    "genero": "Feminino",
    "faixa_etaria": "35-44",
-   "seguidores": 388
+   "seguidores": 387
   },
   {
    "genero": "Feminino",
    "faixa_etaria": "45-54",
-   "seguidores": 225
+   "seguidores": 226
   },
   {
    "genero": "Feminino",
@@ -1983,7 +1983,7 @@
   },
   {
    "faixa_etaria": "18-24",
-   "seguidores": 33
+   "seguidores": 32
   },
   {
    "faixa_etaria": "25-34",
@@ -1991,11 +1991,11 @@
   },
   {
    "faixa_etaria": "35-44",
-   "seguidores": 556
+   "seguidores": 555
   },
   {
    "faixa_etaria": "45-54",
-   "seguidores": 321
+   "seguidores": 322
   },
   {
    "faixa_etaria": "55-64",
@@ -2009,7 +2009,7 @@
  "publico_genero": [
   {
    "genero": "Feminino",
-   "seguidores": 882
+   "seguidores": 881
   },
   {
    "genero": "Masculino",
@@ -2304,6 +2304,10 @@
   {
    "data": "2026-12-29",
    "seguidores": 1336
+  },
+  {
+   "data": "2026-12-30",
+   "seguidores": 1334
   }
  ],
  "novos_seguidores": [
@@ -2717,27 +2721,27 @@
   },
   {
    "data": "2026-12-28",
+   "novos": 1
+  },
+  {
+   "data": "2026-12-29",
    "novos": 0
   }
  ],
  "crescimento_seguidores": {
   "30d": {
    "horizonte_dias": 30,
-   "seguidores_atual": 1336,
-   "novos_seguidores": 11,
+   "seguidores_atual": 1334,
+   "novos_seguidores": 12,
    "dias_com_novos": 30,
-   "data_inicio": "2026-11-29",
-   "seguidores_inicio": 1328,
-   "variacao": 8,
-   "variacao_pct": 0.6,
+   "data_inicio": "2026-11-30",
+   "seguidores_inicio": 1327,
+   "variacao": 7,
+   "variacao_pct": 0.53,
    "dias_com_total": 31,
    "periodo_completo": true,
-   "deixaram_de_seguir_estimado": 3,
+   "deixaram_de_seguir_estimado": 5,
    "serie": [
-    {
-     "data": "2026-11-29",
-     "seguidores": 1328
-    },
     {
      "data": "2026-11-30",
      "seguidores": 1327
@@ -2857,21 +2861,25 @@
     {
      "data": "2026-12-29",
      "seguidores": 1336
+    },
+    {
+     "data": "2026-12-30",
+     "seguidores": 1334
     }
    ]
   },
   "90d": {
    "horizonte_dias": 90,
-   "seguidores_atual": 1336,
-   "novos_seguidores": 36,
+   "seguidores_atual": 1334,
+   "novos_seguidores": 37,
    "dias_com_novos": 90,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
-   "variacao": 11,
-   "variacao_pct": 0.83,
-   "dias_com_total": 71,
+   "variacao": 9,
+   "variacao_pct": 0.68,
+   "dias_com_total": 72,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 21,
+   "deixaram_de_seguir_estimado": 24,
    "serie": [
     {
      "data": "2026-10-16",
@@ -3156,21 +3164,25 @@
     {
      "data": "2026-12-29",
      "seguidores": 1336
+    },
+    {
+     "data": "2026-12-30",
+     "seguidores": 1334
     }
    ]
   },
   "180d": {
    "horizonte_dias": 180,
-   "seguidores_atual": 1336,
-   "novos_seguidores": 41,
-   "dias_com_novos": 103,
+   "seguidores_atual": 1334,
+   "novos_seguidores": 42,
+   "dias_com_novos": 104,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
-   "variacao": 11,
-   "variacao_pct": 0.83,
-   "dias_com_total": 71,
+   "variacao": 9,
+   "variacao_pct": 0.68,
+   "dias_com_total": 72,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 21,
+   "deixaram_de_seguir_estimado": 24,
    "serie": [
     {
      "data": "2026-10-16",
@@ -3455,11 +3467,25 @@
     {
      "data": "2026-12-29",
      "seguidores": 1336
+    },
+    {
+     "data": "2026-12-30",
+     "seguidores": 1334
     }
    ]
   }
  },
  "stories": [
+  {
+   "id": "18114975475930359",
+   "data": "2026-12-29",
+   "data_hora": "29/12/26 18:11",
+   "alcance": 15,
+   "visualizacoes": 24,
+   "respostas": 1,
+   "interacoes": 1,
+   "data_hora_iso": "2026-12-29T18:11:09-03:00"
+  },
   {
    "id": "17973138738226504",
    "data": "2026-12-28",
@@ -4051,8 +4077,8 @@
   },
   {
    "formato": "Carrossel",
-   "posts": 48,
-   "alcance_medio": 35,
+   "posts": 49,
+   "alcance_medio": 34,
    "taxa_engajamento": 28.1
   },
   {
@@ -4251,20 +4277,40 @@
    "tipo_instagram": "REELS",
    "titulo": "Prazer, eu sou a Dra. Flávia! 👋🩺",
    "link": "https://www.instagram.com/reel/DgDuf55h4Ck/",
-   "alcance": 127,
-   "visualizacoes": 191,
+   "alcance": 128,
+   "visualizacoes": 193,
    "curtidas": 24,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 25,
-   "taxa_engajamento": 19.7,
-   "reels_tempo_medio_assistido": 8085,
-   "reels_taxa_pulo": 0.512,
+   "taxa_engajamento": 19.5,
+   "reels_tempo_medio_assistido": 8075,
+   "reels_taxa_pulo": 0.508,
    "legenda": "Prazer, eu sou a Dra. Flávia! 👋🩺\n\nSou pediatra e atendo bebês e crianças no conforto da sua casa, em BH, Lagoa Santa e região. Sem trânsito, sem sala de espera e com o seu filho tranquilo no ambiente dele.\n\nAqui no perfil você encontra:\n✔️ dicas de saúde e cuidados do dia a dia\n✔️ mitos e verdades sobre a infância\n✔️ sinais de alerta: quando procurar o pediatra\n\nMe conta nos comentários: qual assunto você quer ver por aqui? 👇\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Agende sua consulta em casa pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #maedeprimeiraviagem #maternidade #dicasdepediatra"
   }
  ],
  "posts": [
+  {
+   "id": "18157986013553760",
+   "data": "2026-12-29",
+   "data_hora": "29/12/26 18:09",
+   "formato": "Carrossel",
+   "tipo_instagram": "CAROUSEL_ALBUM",
+   "titulo": "Kit saúde da criança: o que não pode faltar na mala 🧳",
+   "link": "https://www.instagram.com/p/DhjAnSwjZn1/",
+   "alcance": 11,
+   "visualizacoes": 31,
+   "curtidas": 2,
+   "comentarios": 0,
+   "salvamentos": 0,
+   "compartilhamentos": 0,
+   "interacoes": 2,
+   "taxa_engajamento": 18.2,
+   "reels_tempo_medio_assistido": null,
+   "reels_taxa_pulo": null,
+   "legenda": "Kit saúde da criança: o que não pode faltar na mala 🧳\n\nDocumentos:\n✔️ caderneta de vacinação\n✔️ carteirinha do plano e documento da criança\n✔️ contato do pediatra salvo no celular\n\nNa necessaire:\n✔️ termômetro\n✔️ soro fisiológico para o nariz\n✔️ protetor solar e repelente adequados à idade\n✔️ remédios de uso contínuo, com a receita\n\n💡 Dica: veja antes onde fica o pronto-socorro infantil mais perto do destino.\n\nBoa viagem! 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #viagemcomcrianca #ferias #malademae #saudeinfantil"
+  },
   {
    "id": "18659038810041202",
    "data": "2026-12-28",
@@ -4273,16 +4319,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Diarreia no verão? Hidratação em primeiro lugar ☀️",
    "link": "https://www.instagram.com/reel/Dhgb6t2BpGp/",
-   "alcance": 10,
-   "visualizacoes": 11,
-   "curtidas": 0,
+   "alcance": 14,
+   "visualizacoes": 16,
+   "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
-   "interacoes": 0,
-   "taxa_engajamento": 0.0,
-   "reels_tempo_medio_assistido": 2272,
-   "reels_taxa_pulo": 0.889,
+   "interacoes": 1,
+   "taxa_engajamento": 7.1,
+   "reels_tempo_medio_assistido": 1950,
+   "reels_taxa_pulo": 0.929,
    "legenda": "Diarreia no verão? Hidratação em primeiro lugar ☀️\n\n✔️ ofereça soro de reidratação oral (do posto de saúde ou da farmácia) após cada evacuação\n✔️ mantenha o peito e a alimentação, em porções menores\n✔️ evite refrigerante, suco de caixinha e bebida isotônica\n\n🚨 Procure atendimento se houver sangue nas fezes, pouco xixi, boca seca, choro sem lágrima, criança muito sonolenta ou molinha, ou se ela vomitar tudo o que bebe.\n\nPrevina: mãos lavadas antes de comer, água filtrada ou fervida e alimentos bem lavados. Remédio para diarreia, só com orientação médica.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #diarreia #desidratacao #verao #saudeinfantil"
   },
   {
@@ -4294,7 +4340,7 @@
    "titulo": "Sorvete dá dor de garganta? 🍦 MITO!",
    "link": "https://www.instagram.com/p/Dhd2-jkEakh/",
    "alcance": 17,
-   "visualizacoes": 68,
+   "visualizacoes": 69,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
@@ -4313,16 +4359,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Dor de ouvido depois da piscina? Pode ser ouvido de nadador 👂",
    "link": "https://www.instagram.com/reel/DhbSaexqqe1/",
-   "alcance": 30,
-   "visualizacoes": 38,
+   "alcance": 31,
+   "visualizacoes": 39,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 6.7,
-   "reels_tempo_medio_assistido": 4116,
-   "reels_taxa_pulo": 0.793,
+   "taxa_engajamento": 6.5,
+   "reels_tempo_medio_assistido": 4154,
+   "reels_taxa_pulo": 0.767,
    "legenda": "Dor de ouvido depois da piscina? Pode ser ouvido de nadador 👂\n\nÉ uma inflamação no canal do ouvido causada pela água que fica parada ali. Dói ao mexer na orelha e pode coçar.\n\nPrevina:\n✔️ seque a orelha com a ponta da toalha\n✔️ incline a cabeça para a água sair\n✔️ nada de cotonete dentro do ouvido\n\n⚠️ Procure o pediatra se houver dor forte ou que não passa, secreção saindo do ouvido ou febre. Gotas só com orientação médica.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #ouvidodenadador #otite #piscina #verao #saudeinfantil"
   },
   {
@@ -4633,14 +4679,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Queimadura de sol na criança: o que fazer? ☀️ Dezembro Laranja é o mês de prevenção do câncer de pele.",
    "link": "https://www.instagram.com/p/Dga5pSmDPFX/",
-   "alcance": 28,
+   "alcance": 30,
    "visualizacoes": 48,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 1,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 7.1,
+   "taxa_engajamento": 6.7,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Queimadura de sol na criança: o que fazer? ☀️ Dezembro Laranja é o mês de prevenção do câncer de pele.\n\nNa hora:\n✔️ saia do sol e vá para a sombra\n✔️ compressas frias e banho em água fresca\n✔️ ofereça bastante líquido\n\nNão faça: manteiga, pasta de dente ou receitas caseiras, e não estoure as bolhas.\n\n⚠️ Procure o pediatra se for um bebê com menos de 1 ano, se houver bolhas grandes ou em área extensa, ou febre, calafrios, vômitos ou criança muito abatida.\n\nPrevina: protetor a partir dos 6 meses, reaplicado a cada 2 horas, chapéu, roupa com proteção UV, sombra e nada de sol das 10h às 16h.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #dezembrolaranja #queimadurasolar #protetorsolar #verao #maternidade #dicasdepediatra"
@@ -4813,16 +4859,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Prazer, eu sou a Dra. Flávia! 👋🩺",
    "link": "https://www.instagram.com/reel/DgDuf55h4Ck/",
-   "alcance": 127,
-   "visualizacoes": 191,
+   "alcance": 128,
+   "visualizacoes": 193,
    "curtidas": 24,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 25,
-   "taxa_engajamento": 19.7,
-   "reels_tempo_medio_assistido": 8085,
-   "reels_taxa_pulo": 0.512,
+   "taxa_engajamento": 19.5,
+   "reels_tempo_medio_assistido": 8075,
+   "reels_taxa_pulo": 0.508,
    "legenda": "Prazer, eu sou a Dra. Flávia! 👋🩺\n\nSou pediatra e atendo bebês e crianças no conforto da sua casa, em BH, Lagoa Santa e região. Sem trânsito, sem sala de espera e com o seu filho tranquilo no ambiente dele.\n\nAqui no perfil você encontra:\n✔️ dicas de saúde e cuidados do dia a dia\n✔️ mitos e verdades sobre a infância\n✔️ sinais de alerta: quando procurar o pediatra\n\nMe conta nos comentários: qual assunto você quer ver por aqui? 👇\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Agende sua consulta em casa pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -5153,16 +5199,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Feridinhas na boca, baba e recusa para comer? 👄 Pode ser estomatite!",
    "link": "https://www.instagram.com/reel/DfQOwewkRYN/",
-   "alcance": 35,
-   "visualizacoes": 47,
+   "alcance": 36,
+   "visualizacoes": 48,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 5.7,
-   "reels_tempo_medio_assistido": 6534,
-   "reels_taxa_pulo": 0.529,
+   "taxa_engajamento": 5.6,
+   "reels_tempo_medio_assistido": 6373,
+   "reels_taxa_pulo": 0.543,
    "legenda": "Feridinhas na boca, baba e recusa para comer? 👄 Pode ser estomatite!\n\nÉ uma inflamação na boca, com aftas ou feridinhas, muitas vezes causada por vírus e muito comum em crianças pequenas, principalmente quem vai para a creche.\n\nComo aliviar:\n✔️ alimentos frios e pastosos (iogurte, frutas amassadas, papinhas frias)\n✔️ evite comidas ácidas, salgadas ou quentes\n✔️ ofereça líquidos várias vezes ao dia\n\nPara evitar o contágio: lave as mãos com frequência e não compartilhe talheres, copos e chupetas.\n\n⚠️ Procure o pediatra se a criança não conseguir beber, fizer pouco xixi, tiver febre alta ou persistente ou estiver muito abatida.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #estomatite #saudeinfantil #creche #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -7605,7 +7651,7 @@
    "story_hora": "18h",
    "aprovacao_post": "Aprovado",
    "aprovacao_story": "Aprovado",
-   "situacao": "Agendado"
+   "situacao": "Publicado"
   },
   {
    "id": "2026-12-30-reels-28-telas-ferias",
@@ -8038,9 +8084,9 @@
   }
  ],
  "resumo_programacao": {
-  "agendados": 4,
+  "agendados": 3,
   "aguardando_aprovacao": 30,
   "sem_conteudo": 0,
-  "publicados": 59
+  "publicados": 60
  }
 }
