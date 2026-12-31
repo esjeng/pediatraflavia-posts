@@ -1,45 +1,36 @@
 {
- "atualizado_em": "2026-12-30T06:05:34-03:00",
- "atualizado_em_texto": "30/12/26 06:05",
+ "atualizado_em": "2026-12-31T06:06:12-03:00",
+ "atualizado_em_texto": "31/12/26 06:06",
  "perfil": {
   "usuario": "pediatraflavia",
-  "seguidores": 1334,
-  "publicacoes": 143
+  "seguidores": 1333,
+  "publicacoes": 144
  },
  "resumo_30d": {
-  "alcance": 796,
-  "visualizacoes": 1650,
-  "contas_engajadas": 45,
-  "alcance_seguidores": 538,
-  "alcance_nao_seguidores": 260,
+  "alcance": 686,
+  "visualizacoes": 1384,
+  "contas_engajadas": 41,
+  "alcance_seguidores": 475,
+  "alcance_nao_seguidores": 212,
   "cliques_link_perfil": 0
  },
  "resumo_90d": {
-  "alcance": 3433,
-  "visualizacoes": 7323,
-  "contas_engajadas": 274,
-  "alcance_seguidores": 2261,
-  "alcance_nao_seguidores": 1175,
+  "alcance": 3455,
+  "visualizacoes": 7384,
+  "contas_engajadas": 275,
+  "alcance_seguidores": 2275,
+  "alcance_nao_seguidores": 1183,
   "cliques_link_perfil": 0
  },
  "resumo_180d": {
-  "alcance": 3470,
-  "visualizacoes": 7506,
-  "contas_engajadas": 275,
-  "alcance_seguidores": 2266,
-  "alcance_nao_seguidores": 1207,
+  "alcance": 3492,
+  "visualizacoes": 7567,
+  "contas_engajadas": 276,
+  "alcance_seguidores": 2280,
+  "alcance_nao_seguidores": 1215,
   "cliques_link_perfil": 0
  },
  "diario": [
-  {
-   "data": "2026-07-04",
-   "alcance": 0,
-   "visualizacoes": 0,
-   "contas_engajadas": 0,
-   "alcance_seguidores": 0,
-   "alcance_nao_seguidores": 0,
-   "cliques_link_perfil": 0
-  },
   {
    "data": "2026-07-05",
    "alcance": 1,
@@ -1644,6 +1635,15 @@
   },
   {
    "data": "2026-12-30",
+   "alcance": 22,
+   "visualizacoes": 61,
+   "contas_engajadas": 1,
+   "alcance_seguidores": 14,
+   "alcance_nao_seguidores": 8,
+   "cliques_link_perfil": 0
+  },
+  {
+   "data": "2026-12-31",
    "alcance": 0,
    "visualizacoes": 0,
    "contas_engajadas": 0,
@@ -1666,7 +1666,7 @@
   {
    "cidade": "Vespasiano",
    "estado": "Minas Gerais",
-   "seguidores": 81
+   "seguidores": 82
   },
   {
    "cidade": "Contagem",
@@ -1681,7 +1681,7 @@
   {
    "cidade": "São Paulo",
    "estado": "São Paulo",
-   "seguidores": 37
+   "seguidores": 36
   },
   {
    "cidade": "Cordeiro",
@@ -1691,7 +1691,7 @@
   {
    "cidade": "Nova Lima",
    "estado": "Minas Gerais",
-   "seguidores": 23
+   "seguidores": 22
   },
   {
    "cidade": "Pará",
@@ -1706,12 +1706,12 @@
   {
    "cidade": "Betim",
    "estado": "Minas Gerais",
-   "seguidores": 15
+   "seguidores": 14
   },
   {
    "cidade": "Santa Luzia",
    "estado": "Minas Gerais",
-   "seguidores": 13
+   "seguidores": 12
   },
   {
    "cidade": "Rio de Janeiro",
@@ -1729,12 +1729,12 @@
    "seguidores": 10
   },
   {
-   "cidade": "Sabará",
+   "cidade": "Botumirim",
    "estado": "Minas Gerais",
    "seguidores": 9
   },
   {
-   "cidade": "Botumirim",
+   "cidade": "Sabará",
    "estado": "Minas Gerais",
    "seguidores": 8
   },
@@ -1774,11 +1774,6 @@
    "seguidores": 4
   },
   {
-   "cidade": "Teresina",
-   "estado": "Piauí",
-   "seguidores": 4
-  },
-  {
    "cidade": "Brasília",
    "estado": "Federal District",
    "seguidores": 4
@@ -1814,13 +1809,18 @@
    "seguidores": 3
   },
   {
+   "cidade": "Timóteo",
+   "estado": "Minas Gerais",
+   "seguidores": 3
+  },
+  {
    "cidade": "Cabo Frio",
    "estado": "Rio de Janeiro",
    "seguidores": 3
   },
   {
-   "cidade": "Timóteo",
-   "estado": "Minas Gerais",
+   "cidade": "Teresina",
+   "estado": "Piauí",
    "seguidores": 3
   },
   {
@@ -1859,13 +1859,13 @@
    "seguidores": 3
   },
   {
-   "cidade": "Sobral",
-   "estado": "Ceará",
+   "cidade": "Ibirité",
+   "estado": "Minas Gerais",
    "seguidores": 3
   },
   {
-   "cidade": "Taguatinga",
-   "estado": "Federal District",
+   "cidade": "Sobral",
+   "estado": "Ceará",
    "seguidores": 3
   },
   {
@@ -1874,9 +1874,9 @@
    "seguidores": 3
   },
   {
-   "cidade": "Lagos",
-   "estado": "Lagos State",
-   "seguidores": 2
+   "cidade": "Taguatinga",
+   "estado": "Federal District",
+   "seguidores": 3
   }
  ],
  "publico_genero_idade": [
@@ -1908,7 +1908,7 @@
   {
    "genero": "Feminino",
    "faixa_etaria": "55-64",
-   "seguidores": 69
+   "seguidores": 68
   },
   {
    "genero": "Feminino",
@@ -1999,7 +1999,7 @@
   },
   {
    "faixa_etaria": "55-64",
-   "seguidores": 91
+   "seguidores": 90
   },
   {
    "faixa_etaria": "65+",
@@ -2009,7 +2009,7 @@
  "publico_genero": [
   {
    "genero": "Feminino",
-   "seguidores": 881
+   "seguidores": 880
   },
   {
    "genero": "Masculino",
@@ -2308,6 +2308,10 @@
   {
    "data": "2026-12-30",
    "seguidores": 1334
+  },
+  {
+   "data": "2026-12-31",
+   "seguidores": 1333
   }
  ],
  "novos_seguidores": [
@@ -2726,26 +2730,26 @@
   {
    "data": "2026-12-29",
    "novos": 0
+  },
+  {
+   "data": "2026-12-30",
+   "novos": 0
   }
  ],
  "crescimento_seguidores": {
   "30d": {
    "horizonte_dias": 30,
-   "seguidores_atual": 1334,
+   "seguidores_atual": 1333,
    "novos_seguidores": 12,
    "dias_com_novos": 30,
-   "data_inicio": "2026-11-30",
+   "data_inicio": "2026-12-01",
    "seguidores_inicio": 1327,
-   "variacao": 7,
-   "variacao_pct": 0.53,
+   "variacao": 6,
+   "variacao_pct": 0.45,
    "dias_com_total": 31,
    "periodo_completo": true,
-   "deixaram_de_seguir_estimado": 5,
+   "deixaram_de_seguir_estimado": 6,
    "serie": [
-    {
-     "data": "2026-11-30",
-     "seguidores": 1327
-    },
     {
      "data": "2026-12-01",
      "seguidores": 1327
@@ -2865,21 +2869,25 @@
     {
      "data": "2026-12-30",
      "seguidores": 1334
+    },
+    {
+     "data": "2026-12-31",
+     "seguidores": 1333
     }
    ]
   },
   "90d": {
    "horizonte_dias": 90,
-   "seguidores_atual": 1334,
+   "seguidores_atual": 1333,
    "novos_seguidores": 37,
    "dias_com_novos": 90,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
-   "variacao": 9,
-   "variacao_pct": 0.68,
-   "dias_com_total": 72,
+   "variacao": 8,
+   "variacao_pct": 0.6,
+   "dias_com_total": 73,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 24,
+   "deixaram_de_seguir_estimado": 25,
    "serie": [
     {
      "data": "2026-10-16",
@@ -3168,21 +3176,25 @@
     {
      "data": "2026-12-30",
      "seguidores": 1334
+    },
+    {
+     "data": "2026-12-31",
+     "seguidores": 1333
     }
    ]
   },
   "180d": {
    "horizonte_dias": 180,
-   "seguidores_atual": 1334,
+   "seguidores_atual": 1333,
    "novos_seguidores": 42,
-   "dias_com_novos": 104,
+   "dias_com_novos": 105,
    "data_inicio": "2026-10-16",
    "seguidores_inicio": 1325,
-   "variacao": 9,
-   "variacao_pct": 0.68,
-   "dias_com_total": 72,
+   "variacao": 8,
+   "variacao_pct": 0.6,
+   "dias_com_total": 73,
    "periodo_completo": false,
-   "deixaram_de_seguir_estimado": 24,
+   "deixaram_de_seguir_estimado": 25,
    "serie": [
     {
      "data": "2026-10-16",
@@ -3471,11 +3483,25 @@
     {
      "data": "2026-12-30",
      "seguidores": 1334
+    },
+    {
+     "data": "2026-12-31",
+     "seguidores": 1333
     }
    ]
   }
  },
  "stories": [
+  {
+   "id": "18119380898169110",
+   "data": "2026-12-30",
+   "data_hora": "30/12/26 18:13",
+   "alcance": 7,
+   "visualizacoes": 9,
+   "respostas": 0,
+   "interacoes": 0,
+   "data_hora_iso": "2026-12-30T18:13:09-03:00"
+  },
   {
    "id": "18114975475930359",
    "data": "2026-12-29",
@@ -4071,15 +4097,15 @@
  "por_formato": [
   {
    "formato": "Reels",
-   "posts": 44,
-   "alcance_medio": 54,
-   "taxa_engajamento": 27.6
+   "posts": 45,
+   "alcance_medio": 53,
+   "taxa_engajamento": 27.3
   },
   {
    "formato": "Carrossel",
    "posts": 49,
    "alcance_medio": 34,
-   "taxa_engajamento": 28.1
+   "taxa_engajamento": 27.8
   },
   {
    "formato": "Imagem",
@@ -4197,7 +4223,7 @@
    "tipo_instagram": "REELS",
    "titulo": "Engasgo: o que fazer nos primeiros minutos 🆘 Salve este vídeo e compartilhe com quem cuida do seu filho.",
    "link": "https://www.instagram.com/reel/Dfah0CdjaYY/",
-   "alcance": 148,
+   "alcance": 149,
    "visualizacoes": 165,
    "curtidas": 3,
    "comentarios": 0,
@@ -4217,7 +4243,7 @@
    "tipo_instagram": "REELS",
    "titulo": "Bebê sem fazer cocô há dias? 👶 Pode ser normal!",
    "link": "https://www.instagram.com/reel/Df22ldlK88y/",
-   "alcance": 133,
+   "alcance": 134,
    "visualizacoes": 138,
    "curtidas": 2,
    "comentarios": 0,
@@ -4237,14 +4263,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Pediatra em casa: como funciona a consulta? 🏡🩺",
    "link": "https://www.instagram.com/p/DffrbEXjdCq/",
-   "alcance": 131,
-   "visualizacoes": 236,
+   "alcance": 132,
+   "visualizacoes": 238,
    "curtidas": 7,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 1,
    "interacoes": 9,
-   "taxa_engajamento": 6.9,
+   "taxa_engajamento": 6.8,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Pediatra em casa: como funciona a consulta? 🏡🩺\n\nÉ a consulta pediátrica completa, só que no conforto da sua casa, sem trânsito, sem sala de espera e com o bebê tranquilo no ambiente dele.\n\nNa consulta:\n✔️ exame físico completo, com calma\n✔️ avaliação do crescimento (peso, altura e perímetro da cabeça)\n✔️ acompanhamento do desenvolvimento\n✔️ tempo para todas as dúvidas: amamentação, sono, alimentação e vacinas\n\nIdeal para a primeira consulta do recém-nascido, a puericultura de rotina, a amamentação e as mudanças de fase, como a introdução alimentar.\n\n📲 Para agendar, é só chamar no WhatsApp (link na bio) e escolher o melhor dia e horário. Atendo em BH, Lagoa Santa e região.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #recemnascido #maedeprimeiraviagem #maternidade"
@@ -4257,16 +4283,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Febre: como medir a temperatura do jeito certo? 🌡️",
    "link": "https://www.instagram.com/reel/Dgin_cfqolj/",
-   "alcance": 129,
-   "visualizacoes": 138,
+   "alcance": 130,
+   "visualizacoes": 139,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
    "taxa_engajamento": 0.8,
-   "reels_tempo_medio_assistido": 2864,
-   "reels_taxa_pulo": 0.944,
+   "reels_tempo_medio_assistido": 3101,
+   "reels_taxa_pulo": 0.937,
    "legenda": "Febre: como medir a temperatura do jeito certo? 🌡️\n\nUse termômetro digital (nada de mercúrio). Mão na testa não é confiável!\n\nPasso a passo:\n✔️ seque a axila\n✔️ mantenha o braço junto ao corpo até o termômetro apitar\n✔️ não meça logo depois do banho ou com a criança muito agasalhada\n\nÉ febre quando a temperatura na axila chega a 37,8 °C ou mais.\n\n⚠️ Procure atendimento se for um bebê com menos de 3 meses com febre, se a febre durar mais de 3 dias ou se a criança estiver abatida, mesmo sem febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #febre #termometro #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -4277,20 +4303,40 @@
    "tipo_instagram": "REELS",
    "titulo": "Prazer, eu sou a Dra. Flávia! 👋🩺",
    "link": "https://www.instagram.com/reel/DgDuf55h4Ck/",
-   "alcance": 128,
-   "visualizacoes": 193,
+   "alcance": 129,
+   "visualizacoes": 194,
    "curtidas": 24,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 25,
-   "taxa_engajamento": 19.5,
-   "reels_tempo_medio_assistido": 8075,
-   "reels_taxa_pulo": 0.508,
+   "taxa_engajamento": 19.4,
+   "reels_tempo_medio_assistido": 8017,
+   "reels_taxa_pulo": 0.511,
    "legenda": "Prazer, eu sou a Dra. Flávia! 👋🩺\n\nSou pediatra e atendo bebês e crianças no conforto da sua casa, em BH, Lagoa Santa e região. Sem trânsito, sem sala de espera e com o seu filho tranquilo no ambiente dele.\n\nAqui no perfil você encontra:\n✔️ dicas de saúde e cuidados do dia a dia\n✔️ mitos e verdades sobre a infância\n✔️ sinais de alerta: quando procurar o pediatra\n\nMe conta nos comentários: qual assunto você quer ver por aqui? 👇\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Agende sua consulta em casa pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #maedeprimeiraviagem #maternidade #dicasdepediatra"
   }
  ],
  "posts": [
+  {
+   "id": "17926239834530038",
+   "data": "2026-12-30",
+   "data_hora": "30/12/26 18:11",
+   "formato": "Reels",
+   "tipo_instagram": "REELS",
+   "titulo": "Telas nas férias: quanto tempo por idade? 📱",
+   "link": "https://www.instagram.com/reel/DhllpDWidm-/",
+   "alcance": 12,
+   "visualizacoes": 18,
+   "curtidas": 1,
+   "comentarios": 0,
+   "salvamentos": 0,
+   "compartilhamentos": 0,
+   "interacoes": 1,
+   "taxa_engajamento": 8.3,
+   "reels_tempo_medio_assistido": 7816,
+   "reels_taxa_pulo": 0.583,
+   "legenda": "Telas nas férias: quanto tempo por idade? 📱\n\nO que a Sociedade Brasileira de Pediatria recomenda:\n✔️ menos de 2 anos: evitar\n✔️ 2 a 5 anos: até 1 hora por dia\n✔️ 6 a 10 anos: 1 a 2 horas por dia\n✔️ 11 a 18 anos: 2 a 3 horas por dia\n\nDicas:\n✔️ sem telas 1 a 2 horas antes de dormir\n✔️ refeição sem tela\n✔️ troque por brincadeira ao ar livre (com protetor e água!)\n\nSempre com supervisão de um adulto. 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #telas #tempodetela #ferias #sono #desenvolvimentoinfantil"
+  },
   {
    "id": "18157986013553760",
    "data": "2026-12-29",
@@ -4299,14 +4345,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Kit saúde da criança: o que não pode faltar na mala 🧳",
    "link": "https://www.instagram.com/p/DhjAnSwjZn1/",
-   "alcance": 11,
-   "visualizacoes": 31,
+   "alcance": 12,
+   "visualizacoes": 33,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 18.2,
+   "taxa_engajamento": 16.7,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Kit saúde da criança: o que não pode faltar na mala 🧳\n\nDocumentos:\n✔️ caderneta de vacinação\n✔️ carteirinha do plano e documento da criança\n✔️ contato do pediatra salvo no celular\n\nNa necessaire:\n✔️ termômetro\n✔️ soro fisiológico para o nariz\n✔️ protetor solar e repelente adequados à idade\n✔️ remédios de uso contínuo, com a receita\n\n💡 Dica: veja antes onde fica o pronto-socorro infantil mais perto do destino.\n\nBoa viagem! 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #viagemcomcrianca #ferias #malademae #saudeinfantil"
@@ -4319,16 +4365,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Diarreia no verão? Hidratação em primeiro lugar ☀️",
    "link": "https://www.instagram.com/reel/Dhgb6t2BpGp/",
-   "alcance": 14,
-   "visualizacoes": 16,
+   "alcance": 16,
+   "visualizacoes": 18,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
-   "taxa_engajamento": 7.1,
-   "reels_tempo_medio_assistido": 1950,
-   "reels_taxa_pulo": 0.929,
+   "taxa_engajamento": 6.2,
+   "reels_tempo_medio_assistido": 4070,
+   "reels_taxa_pulo": 0.813,
    "legenda": "Diarreia no verão? Hidratação em primeiro lugar ☀️\n\n✔️ ofereça soro de reidratação oral (do posto de saúde ou da farmácia) após cada evacuação\n✔️ mantenha o peito e a alimentação, em porções menores\n✔️ evite refrigerante, suco de caixinha e bebida isotônica\n\n🚨 Procure atendimento se houver sangue nas fezes, pouco xixi, boca seca, choro sem lágrima, criança muito sonolenta ou molinha, ou se ela vomitar tudo o que bebe.\n\nPrevina: mãos lavadas antes de comer, água filtrada ou fervida e alimentos bem lavados. Remédio para diarreia, só com orientação médica.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #diarreia #desidratacao #verao #saudeinfantil"
   },
   {
@@ -4339,14 +4385,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Sorvete dá dor de garganta? 🍦 MITO!",
    "link": "https://www.instagram.com/p/Dhd2-jkEakh/",
-   "alcance": 17,
-   "visualizacoes": 69,
+   "alcance": 19,
+   "visualizacoes": 72,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 11.8,
+   "taxa_engajamento": 10.5,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Sorvete dá dor de garganta? 🍦 MITO!\n\nQuem causa a dor de garganta são vírus e bactérias, não o gelado. Sorvete e picolé podem até aliviar a dor quando a garganta está inflamada.\n\nO que protege de verdade:\n✔️ lavar as mãos com frequência\n✔️ copo e garrafinha só da criança\n✔️ vacinas em dia\n\nCom moderação: doce todo dia pesa nos dentes. Prefira picolé de fruta. 😉\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #mitoouverdade #sorvete #dordegarganta #verao"
@@ -4359,14 +4405,14 @@
    "tipo_instagram": "REELS",
    "titulo": "Dor de ouvido depois da piscina? Pode ser ouvido de nadador 👂",
    "link": "https://www.instagram.com/reel/DhbSaexqqe1/",
-   "alcance": 31,
+   "alcance": 32,
    "visualizacoes": 39,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 6.5,
+   "taxa_engajamento": 6.2,
    "reels_tempo_medio_assistido": 4154,
    "reels_taxa_pulo": 0.767,
    "legenda": "Dor de ouvido depois da piscina? Pode ser ouvido de nadador 👂\n\nÉ uma inflamação no canal do ouvido causada pela água que fica parada ali. Dói ao mexer na orelha e pode coçar.\n\nPrevina:\n✔️ seque a orelha com a ponta da toalha\n✔️ incline a cabeça para a água sair\n✔️ nada de cotonete dentro do ouvido\n\n⚠️ Procure o pediatra se houver dor forte ou que não passa, secreção saindo do ouvido ou febre. Gotas só com orientação médica.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #ouvidodenadador #otite #piscina #verao #saudeinfantil"
@@ -4439,14 +4485,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "9, 18 e 24 meses: o que observar no desenvolvimento 👶",
    "link": "https://www.instagram.com/p/DhQ-8ZMAHRy/",
-   "alcance": 21,
-   "visualizacoes": 53,
+   "alcance": 22,
+   "visualizacoes": 54,
    "curtidas": 4,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 5,
-   "taxa_engajamento": 23.8,
+   "taxa_engajamento": 22.7,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "9, 18 e 24 meses: o que observar no desenvolvimento 👶\n\nNessas idades o pediatra olha com atenção especial para o desenvolvimento. Alguns marcos:\n\n9 meses: senta sem apoio, engatinha ou se arrasta, fala \"mamã\", \"papá\".\n18 meses: anda sozinho, aponta para mostrar o que quer, fala algumas palavras.\n24 meses: corre, junta duas palavras (\"quer água\") e entende pedidos simples.\n\n⚠️ Em qualquer idade, converse com o pediatra se a criança perder algo que já fazia, tiver pouco contato visual ou não atender pelo nome.\n\nCada criança tem o seu ritmo: os marcos são um guia, não uma prova. 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #desenvolvimentoinfantil #marcosdodesenvolvimento #primeirainfancia #puericultura"
@@ -4459,16 +4505,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Produto de limpeza não é brinquedo! ⚠️ Dezembro Vermelho",
    "link": "https://www.instagram.com/reel/DhOaF8tIy8j/",
-   "alcance": 18,
-   "visualizacoes": 25,
+   "alcance": 19,
+   "visualizacoes": 26,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 11.1,
-   "reels_tempo_medio_assistido": 6098,
-   "reels_taxa_pulo": 0.684,
+   "taxa_engajamento": 10.5,
+   "reels_tempo_medio_assistido": 5803,
+   "reels_taxa_pulo": 0.7,
    "legenda": "Produto de limpeza não é brinquedo! ⚠️ Dezembro Vermelho\n\nOs vilões mais comuns:\n✔️ remédios esquecidos na bolsa ou na mesa\n✔️ produtos de limpeza e cápsulas de lava-roupa\n✔️ produto guardado em garrafa de refrigerante\n\nPrevina: guarde no alto e trancado, sempre na embalagem original.\n\n🚨 Aconteceu? Não provoque vômito nem dê leite. Ligue para o Disque-Intoxicação 0800 722 6001 e leve a embalagem ao atendimento.\n\n📌 Salve o número!\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #dezembrovermelho #intoxicacao #segurancainfantil #primeirossocorros"
   },
   {
@@ -4499,14 +4545,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Viagem de carro nas férias? A cadeirinha certa para cada idade 🚗",
    "link": "https://www.instagram.com/p/DhJQmJ6iKSY/",
-   "alcance": 19,
-   "visualizacoes": 56,
+   "alcance": 20,
+   "visualizacoes": 57,
    "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 15.8,
+   "taxa_engajamento": 15.0,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Viagem de carro nas férias? A cadeirinha certa para cada idade 🚗\n\n✔️ Até 1 ano (até 13 kg): bebê conforto, de costas para o movimento\n✔️ De 1 a 4 anos (até 18 kg): cadeirinha com cinto próprio\n✔️ De 4 a 7 anos e meio (até 1,45 m): assento de elevação com o cinto do carro\n\nSempre:\n⚠️ até 10 anos, no banco de trás\n⚠️ nunca no colo, nem em trajeto curto\n⚠️ cinto bem justo: passa um dedo, não a mão\n\nSiga também o manual da cadeirinha e o peso indicado nela.\n\n📌 Salve antes de pegar a estrada!\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #cadeirinha #viagemcomcrianca #seguranca #ferias #dezembrovermelho"
@@ -4519,14 +4565,14 @@
    "tipo_instagram": "REELS",
    "titulo": "Pilha botão e ímãs: o perigo escondido nos presentes de Natal 🎁",
    "link": "https://www.instagram.com/reel/DhGrtPDy5mT/",
-   "alcance": 19,
+   "alcance": 20,
    "visualizacoes": 30,
    "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 15.8,
+   "taxa_engajamento": 15.0,
    "reels_tempo_medio_assistido": 6065,
    "reels_taxa_pulo": 0.6,
    "legenda": "Pilha botão e ímãs: o perigo escondido nos presentes de Natal 🎁\n\nEstão em brinquedos com luz e som, controles, balanças, chaves de carro e brinquedos com ímãs pequenos.\n\n⚠️ Por que é grave? Uma pilha botão engolida pode queimar o esôfago em poucas horas. Dois ou mais ímãs engolidos podem se atrair dentro do intestino.\n\n🚨 Engoliu ou suspeita que engoliu? Vá ao pronto-socorro agora, mesmo sem sintomas, e não provoque vômito.\n\nPrevina:\n✔️ só brinquedos com a tampa da pilha presa com parafuso\n✔️ pilhas novas e usadas longe do alcance\n\n📌 Mande para quem vai dar presente para crianças neste Natal!\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maedeprimeiraviagem #maternidade #dicasdepediatra #dezembrovermelho #pilhabotao #brinquedos #natal #segurancainfantil"
@@ -4599,14 +4645,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Ceia de fim de ano: cuidado com o engasgo! 🎄",
    "link": "https://www.instagram.com/p/DglM0M0jrsr/",
-   "alcance": 25,
-   "visualizacoes": 51,
+   "alcance": 26,
+   "visualizacoes": 52,
    "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 12.0,
+   "taxa_engajamento": 11.5,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Ceia de fim de ano: cuidado com o engasgo! 🎄\n\nAlimentos de risco antes dos 4 anos:\n⚠️ uva e tomate-cereja inteiros\n⚠️ castanhas, nozes e amendoim\n⚠️ pipoca e balas duras\n⚠️ salsicha em rodelas\n\nComo oferecer:\n✔️ corte uva e salsicha no comprido, em pedaços pequenos\n✔️ criança sentada, sem correr comendo\n✔️ sempre com um adulto por perto\n\nNa festa, deixe os petiscos longe do alcance dos pequenos. Engasgo grave? Ligue 192 e faça a manobra certa para a idade (veja o nosso Reels sobre engasgo no perfil).\n\n📌 Salve e envie para quem vai estar na ceia com as crianças!\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #engasgo #natal #segurancainfantil #festasdefimdeano #maternidade #dicasdepediatra"
@@ -4619,16 +4665,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Febre: como medir a temperatura do jeito certo? 🌡️",
    "link": "https://www.instagram.com/reel/Dgin_cfqolj/",
-   "alcance": 129,
-   "visualizacoes": 138,
+   "alcance": 130,
+   "visualizacoes": 139,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
    "taxa_engajamento": 0.8,
-   "reels_tempo_medio_assistido": 2864,
-   "reels_taxa_pulo": 0.944,
+   "reels_tempo_medio_assistido": 3101,
+   "reels_taxa_pulo": 0.937,
    "legenda": "Febre: como medir a temperatura do jeito certo? 🌡️\n\nUse termômetro digital (nada de mercúrio). Mão na testa não é confiável!\n\nPasso a passo:\n✔️ seque a axila\n✔️ mantenha o braço junto ao corpo até o termômetro apitar\n✔️ não meça logo depois do banho ou com a criança muito agasalhada\n\nÉ febre quando a temperatura na axila chega a 37,8 °C ou mais.\n\n⚠️ Procure atendimento se for um bebê com menos de 3 meses com febre, se a febre durar mais de 3 dias ou se a criança estiver abatida, mesmo sem febre.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #febre #termometro #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -4639,14 +4685,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Doença mãos-pés-boca: sinais e cuidados ✋🦶👄",
    "link": "https://www.instagram.com/p/DggDQoqkQmX/",
-   "alcance": 22,
-   "visualizacoes": 58,
+   "alcance": 23,
+   "visualizacoes": 59,
    "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 13.6,
+   "taxa_engajamento": 13.0,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Doença mãos-pés-boca: sinais e cuidados ✋🦶👄\n\nÉ uma virose comum em crianças pequenas, principalmente em creches. Passa por contato, saliva, secreções e fezes.\n\nSinais:\n✔️ febre e mal-estar\n✔️ aftas na boca, que doem para comer\n✔️ bolinhas nas mãos, nos pés e no bumbum\n\nCuidados: alimentos frios e pastosos, muita hidratação e mãos bem lavadas, inclusive depois de trocar fraldas. A volta à creche deve ser combinada com o pediatra.\n\n⚠️ Procure o pediatra se a criança não conseguir beber, fizer pouco xixi, tiver febre por mais de 3 dias ou estiver muito sonolenta ou irritada.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #maospesboca #virose #creche #saudeinfantil #maternidade #dicasdepediatra"
@@ -4679,14 +4725,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Queimadura de sol na criança: o que fazer? ☀️ Dezembro Laranja é o mês de prevenção do câncer de pele.",
    "link": "https://www.instagram.com/p/Dga5pSmDPFX/",
-   "alcance": 30,
+   "alcance": 32,
    "visualizacoes": 48,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 1,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 6.7,
+   "taxa_engajamento": 6.2,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Queimadura de sol na criança: o que fazer? ☀️ Dezembro Laranja é o mês de prevenção do câncer de pele.\n\nNa hora:\n✔️ saia do sol e vá para a sombra\n✔️ compressas frias e banho em água fresca\n✔️ ofereça bastante líquido\n\nNão faça: manteiga, pasta de dente ou receitas caseiras, e não estoure as bolhas.\n\n⚠️ Procure o pediatra se for um bebê com menos de 1 ano, se houver bolhas grandes ou em área extensa, ou febre, calafrios, vômitos ou criança muito abatida.\n\nPrevina: protetor a partir dos 6 meses, reaplicado a cada 2 horas, chapéu, roupa com proteção UV, sombra e nada de sol das 10h às 16h.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #dezembrolaranja #queimadurasolar #protetorsolar #verao #maternidade #dicasdepediatra"
@@ -4719,14 +4765,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Desfralde: 5 sinais de que é hora 🚽",
    "link": "https://www.instagram.com/p/DgVwIoCjD06/",
-   "alcance": 15,
-   "visualizacoes": 40,
+   "alcance": 16,
+   "visualizacoes": 41,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 13.3,
+   "taxa_engajamento": 12.5,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Desfralde: 5 sinais de que é hora 🚽\n\n1️⃣ fica seco por 2 horas ou mais\n2️⃣ avisa que fez ou que vai fazer\n3️⃣ mostra interesse pelo banheiro\n4️⃣ tenta tirar a roupa sozinho\n5️⃣ entende pedidos simples\n\nEm geral acontece entre 18 meses e 3 anos, e cada criança tem o seu tempo.\n\nDicas: penico ou redutor sem pressão, elogie as tentativas (escapes são normais!) e lembre que a noite costuma vir depois do dia.\n\nNa dúvida, converse com o pediatra na consulta. 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #desfralde #tirarafralda #desenvolvimentoinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
@@ -4739,14 +4785,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Banho depois de comer dá congestão? 🛁 MITO!",
    "link": "https://www.instagram.com/p/DgTLS4IkRY-/",
-   "alcance": 29,
-   "visualizacoes": 68,
+   "alcance": 30,
+   "visualizacoes": 70,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 1,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 10.3,
+   "taxa_engajamento": 10.0,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Banho depois de comer dá congestão? 🛁 MITO!\n\nNão existe \"congestão\" causada por banho depois de comer. A criança pode tomar banho e entrar na piscina sem precisar esperar horas.\n\nMas atenção: depois de uma refeição pesada, nadar forte pode dar desconforto. Na dúvida, prefira brincadeiras mais calmas logo após comer.\n\nO que importa de verdade na água:\n✔️ um adulto olhando o tempo todo, sem celular\n✔️ colete adequado: boia não é babá\n✔️ protetor solar, chapéu e muita água\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #mitoouverdade #piscina #segurancanaagua #verao #maternidade #dicasdepediatra"
@@ -4759,14 +4805,14 @@
    "tipo_instagram": "REELS",
    "titulo": "Cólica do bebê: o que ajuda de verdade? 👶",
    "link": "https://www.instagram.com/reel/DgQmiXDBcxV/",
-   "alcance": 22,
+   "alcance": 23,
    "visualizacoes": 26,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 9.1,
+   "taxa_engajamento": 8.7,
    "reels_tempo_medio_assistido": 3832,
    "reels_taxa_pulo": 0.762,
    "legenda": "Cólica do bebê: o que ajuda de verdade? 👶\n\nA cólica começa nas primeiras semanas e costuma melhorar até os 3 a 4 meses. O choro é forte e muitas vezes aparece no fim da tarde.\n\nO que ajuda:\n✔️ colo, contato pele a pele e balanço suave\n✔️ massagem na barriga e bicicletinha com as perninhas\n✔️ ambiente calmo, luz baixa e som suave\n\nEvite chás e remédios sem orientação. E cuide de você também: peça ajuda e reveze com alguém. 💛\n\n⚠️ Procure o pediatra se houver febre, vômitos, recusa para mamar, pouco ganho de peso ou choro diferente do habitual, que não acalma.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #colicadobebe #colica #recemnascido #maedeprimeiraviagem #maternidade #dicasdepediatra"
@@ -4859,16 +4905,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Prazer, eu sou a Dra. Flávia! 👋🩺",
    "link": "https://www.instagram.com/reel/DgDuf55h4Ck/",
-   "alcance": 128,
-   "visualizacoes": 193,
+   "alcance": 129,
+   "visualizacoes": 194,
    "curtidas": 24,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 25,
-   "taxa_engajamento": 19.5,
-   "reels_tempo_medio_assistido": 8075,
-   "reels_taxa_pulo": 0.508,
+   "taxa_engajamento": 19.4,
+   "reels_tempo_medio_assistido": 8017,
+   "reels_taxa_pulo": 0.511,
    "legenda": "Prazer, eu sou a Dra. Flávia! 👋🩺\n\nSou pediatra e atendo bebês e crianças no conforto da sua casa, em BH, Lagoa Santa e região. Sem trânsito, sem sala de espera e com o seu filho tranquilo no ambiente dele.\n\nAqui no perfil você encontra:\n✔️ dicas de saúde e cuidados do dia a dia\n✔️ mitos e verdades sobre a infância\n✔️ sinais de alerta: quando procurar o pediatra\n\nMe conta nos comentários: qual assunto você quer ver por aqui? 👇\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Agende sua consulta em casa pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -4899,14 +4945,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Andador ajuda o bebê a andar? 🚼 Mito!",
    "link": "https://www.instagram.com/p/Df-lAM9kR7M/",
-   "alcance": 16,
-   "visualizacoes": 53,
+   "alcance": 17,
+   "visualizacoes": 54,
    "curtidas": 6,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 1,
    "interacoes": 7,
-   "taxa_engajamento": 43.8,
+   "taxa_engajamento": 41.2,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Andador ajuda o bebê a andar? 🚼 Mito!\n\nO andador não ajuda o bebê a andar mais cedo e ainda é causa de acidentes graves, como quedas de escada. Por isso, a Sociedade Brasileira de Pediatria contraindica o uso.\n\nOs riscos:\n⚠️ quedas de escada e de degraus\n⚠️ alcance maior a fogão, tomadas e objetos quentes\n⚠️ tombos em tapetes e desníveis\n⚠️ pode estimular andar na ponta dos pés\n\nO que ajuda de verdade: tempo no chão (de bruços desde cedo, com supervisão), espaço seguro para rolar, sentar e engatinhar, móveis firmes para se apoiar e pés descalços em casa.\n\nProcure o pediatra se o bebê não senta sem apoio por volta dos 9 meses, não fica em pé com apoio por volta de 1 ano, não anda sozinho até 1 ano e meio ou perdeu algo que já fazia.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #andador #desenvolvimentoinfantil #segurancainfantil #mitoouverdade #maternidade #dicasdepediatra"
@@ -4919,14 +4965,14 @@
    "tipo_instagram": "REELS",
    "titulo": "Dor de ouvido à noite? 👂 Pode ser otite!",
    "link": "https://www.instagram.com/reel/Df8AMUoONMz/",
-   "alcance": 27,
+   "alcance": 28,
    "visualizacoes": 33,
    "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 11.1,
+   "taxa_engajamento": 10.7,
    "reels_tempo_medio_assistido": 5792,
    "reels_taxa_pulo": 0.714,
    "legenda": "Dor de ouvido à noite? 👂 Pode ser otite!\n\nA otite média costuma aparecer depois de um resfriado: a secreção fica presa atrás do tímpano. Quando a criança deita, a pressão aumenta e a dor piora, por isso ela acorda chorando.\n\nSinais comuns:\n✔️ mão na orelha ou puxa a orelha\n✔️ choro e irritação, principalmente ao deitar\n✔️ febre\n✔️ bebê que recusa mamar, porque sugar dói\n\nEnquanto isso: analgésico na dose orientada pelo pediatra e cabeceira um pouco mais alta. Nada de cotonete, óleo ou gotas caseiras no ouvido.\n\nE nem toda otite precisa de antibiótico! Muitas melhoram sozinhas. Quem decide é o pediatra, examinando o ouvido.\n\n⚠️ Procure o pediatra se for um bebê com menos de 6 meses, se a dor ou a febre não melhorarem em 48 horas, se sair secreção do ouvido ou se houver inchaço atrás da orelha.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #otite #dordeouvido #saudeinfantil #maedeprimeiraviagem #maternidade #dicasdepediatra"
@@ -4939,14 +4985,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Lancheira saudável: monte em 5 passos 🍎🥪",
    "link": "https://www.instagram.com/p/Df5bZ3qDd-i/",
-   "alcance": 24,
-   "visualizacoes": 70,
+   "alcance": 25,
+   "visualizacoes": 71,
    "curtidas": 6,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 6,
-   "taxa_engajamento": 25.0,
+   "taxa_engajamento": 24.0,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Lancheira saudável: monte em 5 passos 🍎🥪\n\n1️⃣ Uma fruta, inteira ou em pedaços\n2️⃣ Um carboidrato: pão integral, tapioca ou bolo caseiro simples\n3️⃣ Uma proteína: ovo cozido, queijo ou iogurte natural\n4️⃣ Água: garrafinha sempre na mochila\n5️⃣ Um toque colorido: palitos de cenoura, pepino ou tomatinho\n\nFora da lancheira: refrigerante, suco de caixinha, biscoito recheado, salgadinho, embutidos e achocolatado pronto.\n\nSegurança: use bolsa térmica com gelo reutilizável para iogurte e queijo, lave bem as frutas e corte uva e tomatinho em 4 para os pequenos.\n\n💡 Deixe a criança escolher entre 2 opções saudáveis, varie as frutas na semana e prepare na noite anterior.\n\n📌 Salve para montar a lancheira da semana!\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #lancheirasaudavel #alimentacaoinfantil #lancheescolar #maedeprimeiraviagem #maternidade #dicasdepediatra"
@@ -4959,7 +5005,7 @@
    "tipo_instagram": "REELS",
    "titulo": "Bebê sem fazer cocô há dias? 👶 Pode ser normal!",
    "link": "https://www.instagram.com/reel/Df22ldlK88y/",
-   "alcance": 133,
+   "alcance": 134,
    "visualizacoes": 138,
    "curtidas": 2,
    "comentarios": 0,
@@ -4979,16 +5025,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Bebê golfando depois de mamar? 🍼 Na maioria das vezes, é normal!",
    "link": "https://www.instagram.com/reel/Df0RzDFNIhj/",
-   "alcance": 28,
-   "visualizacoes": 44,
+   "alcance": 29,
+   "visualizacoes": 45,
    "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 10.7,
-   "reels_tempo_medio_assistido": 10548,
-   "reels_taxa_pulo": 0.667,
+   "taxa_engajamento": 10.3,
+   "reels_tempo_medio_assistido": 10280,
+   "reels_taxa_pulo": 0.677,
    "legenda": "Bebê golfando depois de mamar? 🍼 Na maioria das vezes, é normal!\n\nA \"válvula\" entre o estômago e o esôfago ainda está imatura. Por isso golfar é comum no primeiro ano e melhora sozinho com o tempo.\n\nÉ o refluxo normal quando o bebê ganha peso bem, fica tranquilo depois de golfar e mama bem.\n\nPode ajudar:\n✔️ fazer arrotar no meio e no fim da mamada\n✔️ manter no colo, em pé, por 20 a 30 minutos depois\n✔️ roupas folgadas, sem apertar a barriga\n\nNa hora de dormir: sempre de barriga para cima, no berço plano, mesmo golfando. Não eleve o colchão nem use travesseiros.\n\n⚠️ Procure o pediatra se o bebê não ganha peso, tem vômito em jato, verde ou com sangue, chora muito e recusa mamar, ou tem engasgos e falta de ar.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #refluxo #bebegolfando #amamentacao #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -4999,14 +5045,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Feriado sem bagunçar o sono 😴 4 dicas de rotina",
    "link": "https://www.instagram.com/p/Dfxs_ENDWyO/",
-   "alcance": 20,
-   "visualizacoes": 60,
+   "alcance": 21,
+   "visualizacoes": 61,
    "curtidas": 5,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 5,
-   "taxa_engajamento": 25.0,
+   "taxa_engajamento": 23.8,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Feriado sem bagunçar o sono 😴 4 dicas de rotina\n\n✔️ horários parecidos com os de sempre (até 1 hora de diferença)\n✔️ mantenha o ritual: banho, pijama, história e luz baixa\n✔️ ofereça as sonecas no horário, mesmo fora de casa\n✔️ menos telas à noite: desligue 1 hora antes de dormir\n\nVai viajar? Leve a naninha e objetos conhecidos, deixe o quarto escuro e silencioso, use a cadeirinha sempre e programe a estrada no horário da soneca.\n\nA rotina bagunçou? Volte aos poucos, 15 minutos por dia, aproveite a luz natural de manhã e tenha paciência: em 2 a 3 dias tudo volta ao normal.\n\nBom feriado! 💛\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #sonoinfantil #rotinadesono #feriado #maedeprimeiraviagem #maternidade #dicasdepediatra"
@@ -5079,14 +5125,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Pediatra em casa: como funciona a consulta? 🏡🩺",
    "link": "https://www.instagram.com/p/DffrbEXjdCq/",
-   "alcance": 131,
-   "visualizacoes": 236,
+   "alcance": 132,
+   "visualizacoes": 238,
    "curtidas": 7,
    "comentarios": 1,
    "salvamentos": 0,
    "compartilhamentos": 1,
    "interacoes": 9,
-   "taxa_engajamento": 6.9,
+   "taxa_engajamento": 6.8,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Pediatra em casa: como funciona a consulta? 🏡🩺\n\nÉ a consulta pediátrica completa, só que no conforto da sua casa, sem trânsito, sem sala de espera e com o bebê tranquilo no ambiente dele.\n\nNa consulta:\n✔️ exame físico completo, com calma\n✔️ avaliação do crescimento (peso, altura e perímetro da cabeça)\n✔️ acompanhamento do desenvolvimento\n✔️ tempo para todas as dúvidas: amamentação, sono, alimentação e vacinas\n\nIdeal para a primeira consulta do recém-nascido, a puericultura de rotina, a amamentação e as mudanças de fase, como a introdução alimentar.\n\n📲 Para agendar, é só chamar no WhatsApp (link na bio) e escolher o melhor dia e horário. Atendo em BH, Lagoa Santa e região.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n#pediatra #pediatrabh #pediatralagoasanta #pediatradomiciliar #consultaemcasa #puericultura #recemnascido #maedeprimeiraviagem #maternidade"
@@ -5099,14 +5145,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Dente nascendo dá febre? 🦷 Mito!",
    "link": "https://www.instagram.com/p/DfdGoSwEZsu/",
-   "alcance": 25,
-   "visualizacoes": 66,
+   "alcance": 26,
+   "visualizacoes": 69,
    "curtidas": 5,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 5,
-   "taxa_engajamento": 20.0,
+   "taxa_engajamento": 19.2,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Dente nascendo dá febre? 🦷 Mito!\n\nO nascimento dos dentes pode deixar a temperatura um pouquinho mais alta, mas febre de verdade (38 °C ou mais) não é causada pelo dente. Se o bebê tem febre, é preciso investigar outra causa.\n\nO que é normal na dentição:\n✔️ muita baba\n✔️ vontade de morder tudo\n✔️ gengiva inchada e mais irritação\n✔️ sono mais agitado por alguns dias\n\nPara aliviar: mordedor gelado (de geladeira, não de congelador), massagem na gengiva com o dedo limpo e muito colo. Evite colares de âmbar ou de dentição e géis anestésicos sem orientação.\n\n⚠️ Febre em bebê com menos de 3 meses, febre que dura mais de 2 a 3 dias, bebê muito abatido, diarreia ou pouco xixi pedem avaliação do pediatra.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #denticao #dentesdebebe #mitoouverdade #maedeprimeiraviagem #maternidade #dicasdepediatra"
@@ -5119,7 +5165,7 @@
    "tipo_instagram": "REELS",
    "titulo": "Engasgo: o que fazer nos primeiros minutos 🆘 Salve este vídeo e compartilhe com quem cuida do seu filho.",
    "link": "https://www.instagram.com/reel/Dfah0CdjaYY/",
-   "alcance": 148,
+   "alcance": 149,
    "visualizacoes": 165,
    "curtidas": 3,
    "comentarios": 0,
@@ -5159,16 +5205,16 @@
    "tipo_instagram": "REELS",
    "titulo": "Seu bebê de 6 meses já faz isso? 👶",
    "link": "https://www.instagram.com/reel/DfVYWqpjX8U/",
-   "alcance": 31,
-   "visualizacoes": 36,
+   "alcance": 32,
+   "visualizacoes": 37,
    "curtidas": 1,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 1,
-   "taxa_engajamento": 3.2,
-   "reels_tempo_medio_assistido": 2744,
-   "reels_taxa_pulo": 0.824,
+   "taxa_engajamento": 3.1,
+   "reels_tempo_medio_assistido": 3174,
+   "reels_taxa_pulo": 0.8,
    "legenda": "Seu bebê de 6 meses já faz isso? 👶\n\nAos 6 meses, a maioria dos bebês:\n✔️ rola de bruços para barriga para cima\n✔️ dá risada e reconhece quem é próximo\n✔️ faz sons e \"conversa\" com você\n✔️ leva objetos à boca\n✔️ apoia nas mãos quando está sentado\n\nLembre-se: cada bebê tem o seu ritmo, e prematuros devem ser avaliados pela idade corrigida.\n\n⚠️ Converse com o pediatra se o bebê perdeu algo que já fazia, não reage a sons ou não sorri nem olha nos seus olhos.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Consultas de puericultura no conforto da sua casa, em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #desenvolvimentoinfantil #bebe6meses #marcosdodesenvolvimento #maedeprimeiraviagem #maternidade #dicasdepediatra"
   },
   {
@@ -5179,14 +5225,14 @@
    "tipo_instagram": "CAROUSEL_ALBUM",
    "titulo": "Calor: sinais de desidratação e como hidratar 💧",
    "link": "https://www.instagram.com/p/DfSzeICjNs_/",
-   "alcance": 25,
-   "visualizacoes": 67,
+   "alcance": 26,
+   "visualizacoes": 70,
    "curtidas": 3,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 3,
-   "taxa_engajamento": 12.0,
+   "taxa_engajamento": 11.5,
    "reels_tempo_medio_assistido": null,
    "reels_taxa_pulo": null,
    "legenda": "Calor: sinais de desidratação e como hidratar 💧\n\nBebês e crianças perdem líquido mais rápido que os adultos, principalmente no calor ou com diarreia e vômitos.\n\nSinais de alerta:\n✔️ pouco xixi, fralda seca por muitas horas\n✔️ choro sem lágrimas e boca seca\n✔️ olhos fundos e moleira afundada no bebê\n✔️ muito sono ou irritação, criança \"molinha\"\n\nComo hidratar:\n👶 Até 6 meses, em aleitamento exclusivo: ofereça o peito mais vezes, sem água.\n🧒 Depois dos 6 meses: água ao longo do dia, sem esperar pedir, frutas ricas em água, roupa leve e sombra.\n\nCom diarreia ou vômitos, use soro de reidratação oral (da farmácia ou do posto de saúde), pouquinho e muitas vezes. Evite refrigerante, isotônico e suco industrializado.\n\n⚠️ Procure atendimento se a criança quase não fizer xixi, estiver muito sonolenta ou molinha, vomitar tudo o que bebe ou se for um bebê pequeno com diarreia.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #desidratacao #calor #verao #saudeinfantil #maedeprimeiraviagem #dicasdepediatra"
@@ -5199,14 +5245,14 @@
    "tipo_instagram": "REELS",
    "titulo": "Feridinhas na boca, baba e recusa para comer? 👄 Pode ser estomatite!",
    "link": "https://www.instagram.com/reel/DfQOwewkRYN/",
-   "alcance": 36,
+   "alcance": 37,
    "visualizacoes": 48,
    "curtidas": 2,
    "comentarios": 0,
    "salvamentos": 0,
    "compartilhamentos": 0,
    "interacoes": 2,
-   "taxa_engajamento": 5.6,
+   "taxa_engajamento": 5.4,
    "reels_tempo_medio_assistido": 6373,
    "reels_taxa_pulo": 0.543,
    "legenda": "Feridinhas na boca, baba e recusa para comer? 👄 Pode ser estomatite!\n\nÉ uma inflamação na boca, com aftas ou feridinhas, muitas vezes causada por vírus e muito comum em crianças pequenas, principalmente quem vai para a creche.\n\nComo aliviar:\n✔️ alimentos frios e pastosos (iogurte, frutas amassadas, papinhas frias)\n✔️ evite comidas ácidas, salgadas ou quentes\n✔️ ofereça líquidos várias vezes ao dia\n\nPara evitar o contágio: lave as mãos com frequência e não compartilhe talheres, copos e chupetas.\n\n⚠️ Procure o pediatra se a criança não conseguir beber, fizer pouco xixi, tiver febre alta ou persistente ou estiver muito abatida.\n\n❤️ Curta, compartilhe e siga @pediatraflavia para mais dicas!\n\n🩺 Atendimento pediátrico domiciliar em BH, Lagoa Santa e região. Agende pelo WhatsApp, link na bio.\n\n#pediatra #pediatrabh #pediatralagoasanta #estomatite #saudeinfantil #creche #maedeprimeiraviagem #maternidade #dicasdepediatra"
@@ -7664,7 +7710,7 @@
    "story_hora": "18h",
    "aprovacao_post": "Aprovado",
    "aprovacao_story": "Aprovado",
-   "situacao": "Agendado"
+   "situacao": "Publicado"
   },
   {
    "id": "2026-12-31-reels-29-reveillon",
@@ -8084,9 +8130,9 @@
   }
  ],
  "resumo_programacao": {
-  "agendados": 3,
+  "agendados": 2,
   "aguardando_aprovacao": 30,
   "sem_conteudo": 0,
-  "publicados": 60
+  "publicados": 61
  }
 }
